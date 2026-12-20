@@ -1,0 +1,99 @@
+/* Surface operations */
+body.planning #tools,body.planning #equipmentHint{display:none!important}
+#cityHUD{--p:clamp(14px,2.1vh,38px);--size:clamp(58px,6.3vw,114px);--strip:clamp(68px,8vh,115px);--citybar:max(var(--bt),var(--p));background:linear-gradient(180deg,#020a13d1,transparent 20%,transparent 76%,#060f18dc);font-size:clamp(13px,1.03vw,20px)}
+#cityHUD button{pointer-events:auto;border:none;transition:background .14s,color .14s;background:#061722d9;line-height:1.23;min-height:40px;text-align:center;box-shadow:inset 0 1px #bfd7de3d}
+#cityHUD button:hover{background:#274052f5}
+#cityHUD button.selected{color:#191c21;background:#ffb175;text-shadow:none}
+#cityTop,#cityRes,#cityModes,#cityView,#cityBottom,#cityTools,#cityPalette,#cityCensus{display:flex;align-items:center}
+#cityTop,#cityRes,#cityModes,#cityView,#cityBottom,#cityGoal,#cityMessage,#cityUnhide,#walkTip,#cityFix{position:absolute}
+#cityTop{left:var(--rim);top:var(--p);gap:2.4em}
+.districtName small{font-size:.72em;color:#ffd1a4;font-weight:650;letter-spacing:.23em}
+.districtName h2{font-size:1.45em;font-weight:550;letter-spacing:.05em}
+#cityCensus{gap:1.4em;font:500 1.16em var(--ui)}
+#cityCensus span,#cityRes span{display:inline-flex;gap:.42em;align-items:center;white-space:nowrap}
+#cityCensus .bad{color:#ff8b68}
+#cityCensus svg,#cityRes svg{width:1.16em;height:1.16em;color:#abdbe4}
+#cityRes{left:var(--rim);top:calc(var(--p) + 4.2em);font-size:.9em;gap:1.62em;color:#fae6c9}
+#cityModes{top:var(--p);right:var(--rim);gap:3px}
+#cityModes button{min-width:5.4em;padding:.7em .96em;display:flex;align-items:center;justify-content:center;gap:.62em}
+#cityModes button svg{width:1.32em;height:1.32em}
+#cityView{flex-direction:column;right:var(--rim);top:50%;gap:2px;transform:translateY(-50%)}
+#cityView button,#cityUnhide{display:grid;place-items:center;width:2.4em;height:2.4em;font-size:1.26em}
+#cityHUD #cityGoal{display:flex;align-items:flex-start;justify-content:center;flex-direction:column;gap:.46em;top:calc(var(--p) + 6.4em);left:var(--rim);width:max-content;max-width:min(39%,35em);padding:.82em 2.48em .82em 1em;text-align:left;line-height:1.48;background:linear-gradient(90deg,#001321df,#0d162986,transparent);border-left:3px solid #ff9855;box-shadow:none}
+#cityGoal b{display:flex;align-items:center;gap:.53em;font-weight:560;font-size:1.12em}
+#cityGoal svg{color:var(--warm)}
+#cityGoal small{font-size:.9em;color:#d1e4ea}
+#cityGoal.warning b{color:#ffbd86}
+#cityBottom{inset:auto var(--rim) var(--citybar);justify-content:center;gap:.59em;align-items:stretch}
+#cityPalette,#cityTools{align-items:stretch;gap:2px}
+#cityPalette{pointer-events:auto;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#ffb06c77 transparent;overscroll-behavior-x:contain;touch-action:pan-x}
+#cityBottom button{flex:1 0 auto;display:flex;align-items:center;justify-content:center;gap:.41em;height:var(--strip);font-size:.89em;flex-direction:column;text-align:center;position:relative;min-width:clamp(62px,5.28vw,128px);padding:0 .23em;border-top:2px solid transparent;box-shadow:inset 0 1px #a6cfdf3d}
+#cityBottom #cityPalette button{touch-action:pan-x}
+#cityBottom button.guide{border-top-color:#ffac6d}
+#cityBottom button.unavailable:not(.selected){color:#a6b3bc}
+#cityBottom button.unavailable:after{content:'';width:5px;height:5px;position:absolute;right:7px;top:8px;background:#f3caa1;border-radius:50%}
+#cityBottom button:not(.selected):disabled{color:#7b868c}
+#cityBottom svg{width:1.9em;height:1.9em}
+#cityBottom span{white-space:nowrap}
+#cityHUD #cityMessage{left:var(--rim);bottom:calc(var(--strip) + var(--citybar) + 16px);min-width:min(50%,27em);max-width:min(75%,60em);padding:.75em 2.2em .8em 1em;line-height:1.5;background:linear-gradient(90deg,#021221df,#07112495 80%,transparent);border-left:2px solid #a2dbe9}
+#cityMessage b{font-size:1.1em;font-weight:540;letter-spacing:.035em}
+#cityMessage>div{display:flex;gap:1.55em;align-items:center;flex-wrap:wrap}
+#cityMessage em{font-style:normal;color:#ffdb9e;display:flex;align-items:center;gap:.46em;font-size:.93em}
+#cityMessage span{font-size:.9em;color:#e1effb}
+#cityHUD #cityFix{top:61%;left:50%;transform:translate(-50%,-50%);padding:.93em 1.4em;color:white;background:linear-gradient(90deg,#128678 var(--progress),#9f4119 var(--progress));border:1px solid #fff6;touch-action:none}
+#walkTip{bottom:var(--bt);left:50%;transform:translateX(-50%);text-align:center;color:white}
+body.street :is(#cityBottom,#cityView,#cityRes,#cityMessage,.walkSwitch),#cityHUD.finished #cityBottom,body:not(.street) #cityModes .mapSwitch,#cityHUD #cityUnhide,body.cityPhoto #cityHUD>*{display:none!important}
+body.cityPhoto #cityHUD{background:none}
+body.cityPhoto.touch #cityHUD #cityUnhide{display:grid!important;right:var(--rt);top:var(--tp);opacity:.46}
+body.street #cityHUD #cityModes .walkSwitch{display:none}
+:lang(en) #cityBottom .plot span{font-size:.87em}
+@media(max-width:1079px),(max-height:560px){
+ #cityHUD{--p:var(--tp);--strip:57px;--citybar:var(--bt);--rim:var(--lt);font-size:12.5px}
+ #cityTop{gap:1.6em}
+ #cityCensus{gap:1.04em;font-size:1.04em}
+ #cityModes button{min-width:49px;padding:.56em}
+ .districtName h2{font-size:1.24em}
+ .districtName small{font-size:.68em}
+ #cityBottom{gap:.36em}
+ #cityBottom button{min-width:60px;font-size:11.5px;height:var(--strip)}
+ #cityBottom #cityTools button{min-width:44px}
+ #cityTools svg{width:1.42em;height:1.42em}
+ #cityPalette{scrollbar-width:none}
+ #cityHUD #cityMessage{bottom:calc(var(--strip) + var(--citybar) + 5px);max-width:84%;padding:.5em 1.6em .46em .75em}
+ #cityView{right:var(--rt)}
+ #cityView button{width:38px;height:38px;min-height:38px;font-size:15px}
+ #cityHUD #cityGoal{top:calc(var(--tp) + 5em);padding:.54em 1.65em .47em .6em;gap:.15em;max-width:36vw}
+ #cityRes{top:calc(var(--tp) + 3.33em);font-size:.92em}
+ #cityHUD #cityFix{top:55%}
+}
+@media(max-width:670px) and (orientation:portrait){
+ #cityHUD{--strip:62px;--citybar:var(--bt);font-size:13px}
+ .districtName{display:none}
+ #cityCensus{display:flex;flex-wrap:wrap;width:55vw;gap:.46em .7em;font-size:.95em}
+ #cityCensus span:first-child{width:100%}
+ #cityCensus svg{width:1.1em;height:1.1em}
+ #cityModes button{width:45px;padding:.36em .2em;flex-direction:column;gap:.3em;font-size:11px}
+ #cityRes{top:calc(var(--tp) + 4.76em);left:var(--lt);right:var(--rt);gap:.37em .9em;flex-wrap:wrap;line-height:1.53;font-size:.86em}
+ #cityHUD #cityGoal{top:calc(var(--tp) + 7.85em);max-width:76%;font-size:.94em}
+ #cityHUD #cityMessage{max-width:95%;width:calc(100% - var(--rt) - var(--lt));padding:.5em .59em .39em .57em;bottom:calc(var(--strip) + var(--bt) + 51px)}
+ #cityMessage>div{gap:.2em .83em}
+ #cityMessage em{font-size:.86em}
+ #cityBottom{flex-direction:column;gap:.32em}
+ #cityTools{gap:3px}
+ #cityBottom #cityTools button{flex:0 0 auto;height:39px;min-height:39px;padding-inline:.88em;gap:.43em;flex-direction:row}
+ #cityBottom button span{font-size:11.4px}
+ #cityView{top:46%}
+ body.street #walkTip{bottom:calc(var(--bt) + 132px);width:85%}
+}
+@media(max-height:455px){
+ #cityHUD{--strip:49px;--citybar:max(env(safe-area-inset-bottom),7px);font-size:11.7px;--p:max(env(safe-area-inset-top),7px)}
+ #cityBottom button{min-width:59px;gap:.29em;font-size:11px}
+ #cityBottom svg{width:1.6em;height:1.6em}
+ #cityView button{min-height:34px;height:34px;width:35px}
+ #cityHUD #cityGoal{max-width:37%;top:calc(var(--p) + 4.73em);font-size:11.5px}
+ #cityRes{top:calc(var(--p) + 3.36em)}
+ #cityHUD #cityMessage{font-size:11.6px}
+ #cityModes button{min-height:36px}
+ #cityCensus{gap:.67em}
+ #walkTip{max-width:45%;bottom:10px}
+}

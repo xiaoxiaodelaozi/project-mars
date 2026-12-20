@@ -1,0 +1,269 @@
+无人机补给工程队，从第二区起每轮少需一次手动回收。	Drones resupply crews. From district 2, collect one fewer part per phase.	ドローンが資材を運び、第2地区から各工程の手動回収が1回減る。
+提高无人机补给量，从第二区起每轮再减一次手动回收。	Improved drone supply removes one more part per phase from district 2.	補給効率が上がり、第2地区から手動回収がさらに1回減る。
+完成现场呼叫、接驳专列、出舱救援、交付样本、手动着陆或手动领航穿过 3 环。	Answer a call, run a train, recover a pod, deliver samples, land manually or steer through 3 rings.	現場要請、列車、船外救助、試料納品、手動着陸、手動でリング3個のいずれかを完了。
+着陆核心	Landing hub	着陸拠点
+主干道接到这里，先遣队自备 16 个床位。	Start your roads here. The advance team brought 16 beds.	ここから道路を延ばす。先遣隊が16人分の寝床を用意した。
+道路	Road	道路
+直线或拐弯连接到中心。可拖动连续铺设。	Connect to the hub. Drag to lay a continuous road.	拠点と接続。ドラッグで連続して敷設する。
+太阳能	Solar	太陽光
+发电 10 单位。	Generates 10 power.	電力を10供給。
+居住舱	Habitat	居住棟
+新建一个社区。入住需要水、氧气和食物。	Adds one neighborhood. Residents need water, oxygen and food.	居住区を1区画追加。入居には水と酸素、食料が必要。
+制氧厂	Oxygen	酸素工場
+为 3 个社区供氧。	Supplies oxygen to 3 neighborhoods.	3区画に酸素を供給。
+水循环	Water	水再生
+供水 4 个社区。建在冰层上可供 8 个。	Supplies 4 neighborhoods with water, or 8 if built on ice.	4区画に給水。氷床の上なら8区画。
+温室	Greenhouse	温室
+为 3 个社区提供食物，需要供水。	Feeds 3 neighborhoods. Needs water.	3区画に食料を供給。水が必要。
+采矿场	Mine	鉱山
+开采合金。建在矿脉上产量翻倍。	Produces alloy. Double output over a vein.	合金を生産。鉱脈上では産出量が2倍。
+燃料厂	Refinery	精製所
+使用水和矿石生产燃料，为发射场供油。	Turns water and ore into fuel for launch pads.	水と鉱石から燃料を作り、発射場に供給。
+开通移民航线，每座可接入 4 个社区，需燃料厂。	Opens the migration route for 4 neighborhoods. Needs a refinery.	4区画の移住航路を開通。精製所が必要。
+核电站	Reactor	原子炉
+发电 48 单位。需要带回矿石。	Generates 48 power. Requires ore from a rover expedition.	電力を48供給。探査車で持ち帰った鉱石が必要。
+轨道港	Spaceport	軌道港
+运力提升，接入 2 个社区。大规模跨星运输需要轨道港。	Increases flight capacity and connects 2 neighborhoods. Needed for mass transit.	輸送力が向上し2区画を接続。大規模輸送に必要。
+生态穹顶	Biodome	生態ドーム
+绿化城市并为 6 个社区供氧和食物，需要水和冰芯。	Greens the city. Feeds and oxygenates 6 neighborhoods. Needs water and ice cores.	都市を緑化し、6区画に食料と酸素を供給。水と氷芯が必要。
+气候塔	Climate	気候塔
+融冰、蓄水、恢复蓝天。需要遗迹资料。	Melts ice, stores water and clears the sky. Requires research records.	氷を溶かし水を蓄え、青空を取り戻す。遺跡の資料が必要。
+太空电梯	Sky lift	宇宙エレベーター
+让所有居民都能抵达。需要轨道港和旧城档案。	Opens the route for everyone. Needs a spaceport and both archives.	全員分の航路が開通。軌道港と2つの旧市街記録が必要。
+玄武岩谷	Basalt Valley	玄武岩の谷
+铁钛矿脉	Titaniferous iron	チタン鉄鉱脈
+勘探队在黑色岩层中找到了适合冶炼的矿石。	The scouts found smeltable ore beneath layers of black rock.	探査隊は黒い岩の層に、製錬に適した鉱石を見つけた。
+南极冰脊	Polar Ridge	南極氷稜
+地下冰层	Buried ice	地下氷床
+第一滴火星水，落进了一只从地球带来的搪瓷杯。	The first drop of Martian water lands in an enamel mug from Earth.	火星の水、最初の一滴は地球から持ってきたほうろうのマグに落ちた。
+旧城天文台	Old Observatory	旧市街天文台
+科研遗迹	Research ruins	研究所跡
+穹顶里还存着旧探险队的星图，背面有一份气候塔的图纸。	The old expedition left a star chart under the dome. On the back, plans for a climate tower.	ドームに残された探査隊の星図。その裏に気候塔の設計図があった。
+尘暴避难所	Storm Shelter	砂嵐避難所
+搜救信号	Distress signal	遭難信号
+六名测绘员走出避难所。接过热水后，他们在地图上多画了一圈。	Six surveyors emerge. Over hot water they draw another ring on the map.	避難所から6人の測量士が出てきた。白湯を受け取ると、地図にもう一つ輪を描いた。
+失落的车站	Lost Station	消えた駅
+旧城档案	Old city records	旧市街記録
+墙上的名册记录了第一批建造者。太空电梯会刻下他们的名字。	The first builders signed this wall. Their names will be etched into the sky lift.	壁には最初の建設者たちの名前がある。いずれ宇宙エレベーターに刻まれる名前だ。
+赤道中继站	Equatorial Relay	赤道中継局
+救援信标	Rescue beacon	救難ビーコン
+两名维修员卸下最后一台无线电。他们准备为新城重造一座电台。	Two technicians pack up the last radio. They plan to build a new station in town.	整備士2人が最後の無線機を取り外した。新しい街に放送局を作るという。
+曙光号残骸	Wreck of the Dawn	暁号の残骸
+废弃飞船	Derelict craft	廃船
+一块航行记录仪还在闪烁。备用发动机里有两份稀有矿物。	The flight recorder still blinks. Two rare minerals are lodged in the spare engine.	記録装置がまだ点滅している。予備エンジンの中から希少鉱物が2個見つかった。
+沙尘覆盖太阳能板	Dust on solar panels	太陽電池に砂が堆積
+氧气过滤器失效	Oxygen filter failure	酸素フィルター故障
+水泵冻结	Water pump frozen	ポンプ凍結
+温室病害	Greenhouse blight	温室で病害発生
+矿井断电	Mine blackout	鉱山で停電
+输油管泄漏	Fuel leak	燃料管の漏れ
+轨道港通讯中断	Spaceport signal lost	軌道港との通信途絶
+发射场液压故障	Launch pad hydraulics jammed	発射場の油圧装置故障
+超出建设范围	Outside the survey zone	建設範囲外
+这里没有建筑	Nothing to remove	建物がありません
+请先修复设备	Repair the equipment first	先に設備を修理
+请选择建筑	Select a building	建物を選択
+地块已占用	Plot occupied	使用中の土地
+等待更多居民抵达	Awaiting more arrivals	住民の到着を待とう
+驾驶火星车，交付样本获得矿石和冰芯	Deliver samples by rover for ore and ice cores	探査車で試料を納品し、鉱石と氷芯を入手
+驾驶火星车探索天文台和旧车站	Find the observatory and old station by rover	探査車で天文台と旧駅を調査
+建设物资不足，回收残骸或等待生产	Low supplies. Salvage debris or wait for production.	資材不足。残骸を回収するか生産を待とう。
+水循环机组	Water recycler	水再生ユニット
+增压气闸	Pressure lock	加圧エアロック
+蓄热电池	Thermal battery	蓄熱電池
+温室育苗箱	Seedling trays	育苗箱
+熔炼炉芯	Furnace core	溶鉱炉の炉心
+海藻培养罐	Algae tank	藻類培養槽
+通信阵列	Comm array	通信アンテナ
+首都站钟	Capital station clock	中央駅の時計
+点导航，推摇杆靠近燃料架，再点互动	Tap Nav, walk to the fuel rack, then tap Use.	ナビを押し、燃料棚に近づいて操作。
+靠近注入口，点互动接通管线	Approach the inlet and tap Use to connect.	注入口に近づき、操作で接続。
+点导航，按住校准	Tap Nav, then hold Align.	ナビで照準を合わせ、調整を長押し。
+点归位，再点互动发射第一班	Tap Home, then Use to launch.	帰還を押し、操作で初便を発射。
+点归位，再点互动送自己离开	Tap Home, then Use for your final flight.	帰還を押し、操作で最後の便に乗る。
+点导航，按住焊接完成维修	Tap Nav, then hold Weld to repair.	ナビを押し、溶接を長押しして修理。
+火箭已改装	Engine upgraded	機体改装完了
+点归位，再点互动发射	Tap Home, then Use to launch.	帰還して操作で発射。
+R 回到控制台	R to return to console	R で操作卓へ
+E 发射	E to launch	E で発射
+采矿改装火箭	Mine a new nozzle	採掘して機体を改装
+点此驾驶勘探车，再点导航寻找矿脉	Tap here to drive. Tap Nav to find ore.	ここから探査車へ。ナビで鉱脈を探す。
+M 驾驶勘探车	M to drive	M 探査車
+H 导航找矿	H to track ore	H 鉱脈を探す
+点瞄准，按住回收。收集 10 个解锁无人调度	Tap Aim and hold Collect. Take 10 to automate launches.	照準を押し、回収を長押し。10個で発射自動化。
+按住校准	Hold Align	調整を長押し
+按住焊接	Hold Weld	溶接を長押し
+按住	Hold	長押し
+锁定回收 +1	Targeted salvage +1	狙って回収 +1
+每完成一轮锁定回收，获得一枚电芯。	Complete a salvage quota to earn a power cell.	各工程の回収目標を達成すると電池を1個獲得。
+进入最后 178 米时接通磁轨，预留制动距离。	Engage the mag brake in the last 178 m. Allow room to stop.	残り178 m以内で磁気ブレーキを作動。制動距離に注意。
+磁轨制动中	Mag brake on	磁気制動中
+磁轨制动	Mag brake	磁気制動
+最后 178 米可用	Last 178 m only	残り178 mから使用可
+磁吸	Magnet	磁力
+磁吸采样	Pickup magnet	磁力回収
+着陆物资	Lander cargo	着陸物資
+正在牵引	Reeling in	牽引中
+自动牵引	Auto reel	自動牽引
+乘客护航	Escort	護衛
+领航信标	Guidance beacon	誘導ビーコン
+按住空格	Hold Space	スペース長押し
+火星着陆	Mars descent	火星着陸
+下降	Descent	降下
+横移	Drift	横移動
+辅助着陆	Assisted landing	着陸補助
+手动着陆	Manual landing	手動着陸
+正在复飞，重新对准平台	Going around. Realign with the pad.	再上昇中。着陸場に合わせ直そう。
+辅助驾驶中	Autopilot on	自動操縦中
+最高两星	Two stars max	星2つまで
+提升高度，移向着陆区	Gain altitude and move over the pad	上昇して着陸場の上へ
+推摇杆，让橙点进入圆圈	Move the orange dot inside the ring	スティックで橙の点を円の中へ
+WASD 平移，让橙点进入圆圈	WASD to move the orange dot into the ring	WASD で橙の点を円の中へ
+松开方向，减小横向漂移	Release movement to reduce drift	方向入力を離し、横移動を抑える
+松开制动，恢复下降	Release brake to descend	ブレーキを離して降下
+，降至 2.8 m/s 以下	 to slow below 2.8 m/s	で 2.8 m/s 未満に減速
+保持低速，轻触制动	Keep it slow. Tap brake gently.	低速を維持し、軽く制動。
+已对准，降至 10 米时制动	Aligned. Brake at 10 m.	位置良好。高度10 mで制動。
+着陆	Land	着陸
+把新一批设备送到火星着陆场	Fly fresh equipment to the Martian landing pad	火星の着陸場に新しい設備を届ける
+基地	Base	基地
+规划你的火星城市，铺路和接收移民	Build a city, lay roads and welcome arrivals	火星の街を計画し、道路を敷き住民を迎える
+首航后可建设火星殖民地	Build the colony after your first launch	初便発射後に火星基地を建設できる
+首航后可驾驶着陆舱	Fly the lander after your first launch	初便発射後に着陸船を操縦できる
+旧进度已保留，后续扩建请进入火星地表。	Progress kept. Build new housing on the surface.	記録を引き継ぎました。今後は地表で住居を増設できます。
+发现矿脉	Vein found	鉱脈発見
+点调查开采	Tap Scan to mine	調査を押して採掘
+发现信号	Signal found	信号検出
+点调查	Tap Scan	調査を押す
+E 调查并开采	E to mine	E 調査・採掘
+E 调查	E to scan	E 調査
+驶向标记，靠近后调查	Drive to the marker and scan	マーカーに近づいて調査
+点导航找矿，或沿金色路线收集样本	Tap Nav for ore or follow gold samples	ナビで鉱脈へ。金色の試料も回収可能。
+或沿金色路线收集样本	or follow the golden samples	または金色の試料を回収
+改装航班	Refitted flight	改装便
+人登机	aboard	人搭乗
+请重新加载后导入完整战役存档。	Reload before importing a full campaign.	再読み込み後に戦役の記録を読み込んでください。
+着陆成功	Touchdown	着陸成功
+勘探车已获得补给	Rover resupplied	探査車に補給完了
+回收完成，电芯已装配	Quota complete. Cells	回収完了。電池を装備
+合金 +	Alloy +	合金 +
+稀有矿物 +	Rare +	希少鉱物 +
+连击 ×	Chain ×	連続 ×
+精准 +35%	Precision +35%	精密 +35%
+喷口已满级	Nozzle at max level	ノズル最大レベル
+运力	Seats	定員
+稀有矿物	Rare minerals	希少鉱物
+M 返回甲板	M to return	M 甲板に戻る
+稀矿喷口	Alloy nozzle	希少鉱ノズル
+点熔制改装	Tap Forge to upgrade	鋳造で改装
+F 熔制稀矿喷口	F to forge nozzle	F でノズルを鋳造
+按住亮点或开采	Hold the spot or Mine	光点か採掘を長押し
+按住左键或空格开采	Hold left click or Space to mine	左クリックかスペース長押しで採掘
+长按亮点开采，或点瞄准辅助定位	Hold the bright spot or tap Aim for help	光点を長押し。照準で補助。
+瞄准亮点按住左键	Aim and hold left click	光点に合わせて左クリック長押し
+H 辅助定位	H to assist	H 照準補助
+E 收臂	E to retract	E 収納
+赤铁矿脉	Hematite	赤鉄鉱脈
+钛铁矿脉	Ilmenite	チタン鉄鉱脈
+橄榄石脉	Olivine	かんらん石脈
+冰晶矿脉	Ice crystals	氷晶脈
+铂族矿脉	Platinum vein	白金鉱脈
+蓝冰矿脉	Blue ice	青氷脈
+矿物已运回，返回甲板即可发射	Ore delivered. Return to the deck to launch.	鉱物を納品。甲板に戻って発射しよう。
+采矿臂已收回	Mining arm stowed	採掘アーム収納
+切换导航目标，靠近标记后调查。	Cycle navigation targets and scan at the marker.	ナビの目標を切り替え、マーカーの近くで調査。
+对准亮点，持续开采。精准命中可连击。	Mine the bright spots. Chain precise hits.	光点を狙って採掘。精密な命中で連続ボーナス。
+前往基地修复设备	Repair the colony	基地の設備を修理
+基地床位不足，前往地表建设	Build housing on Mars	火星で住居を増設
+手动回收	Hands-on salvage	手動回収
+现场出勤	Field missions	現場任務
+点基地，沿核心铺设道路	Tap Base. Lay roads from the hub.	基地から拠点に道路を接続。
+基地建设	Build on Mars	基地建設
+点瞄准，按住回收；也可驾车采矿	Aim and hold Collect, or drive to a vein	照準を押して回収を長押し、または探査車で採掘
+瞄准残骸	Aim at debris	残骸を狙う
+驾车采矿	Drive to a vein	探査車で採掘
+行动 → 专列、出舱或勘探	Actions → Train, EVA or rover	行動 → 列車、船外、探査車
+着陆物资已送达，采样范围扩大	Cargo delivered. Wider pickup range.	物資到着。回収範囲が拡大。
+轨道信标已就位，着陆无横风	Beacon online. No landing crosswind.	ビーコン作動。着陸時の横風なし。
+乘客护航，领航环扩大	Passenger escort widens flight rings	護衛によりリング拡大
+低温回收	Cold salvage	低温回収
+电芯	Cell	電池
+阅读并选择航线	Read and choose a route	手紙を読み航路を選択
+现场接力	Connected missions	任務の連携
+每轮瞄准不同残骸，或在矿脉上开采。无人机和连锁只产出资源。每个地区需要两次现场出勤，可以提前完成。	Aim at different pieces of debris or mine a vein. Drones and chains yield resources only. Complete two field missions in each district, at any time.	工程ごとに異なる残骸を狙うか、鉱脈で採掘。ドローンと連鎖の報酬は資源のみ。各地区で現場任務を2回、先に済ませてもよい。
+采完一处矿脉也算一次。	Finishing a vein also counts.	鉱脈を掘り終えても1回分になる。
+每轮回收组装一枚电芯，可用于专列制动、舱外牵引或火星车磁吸。救援和专列送来乘客，航班升空后扩大领航环。穿环点亮信标，帮助着陆。着陆货物扩大采样范围，交付样本可冷却回收器。	Finish a quota to power the train brake, EVA reel or rover magnet. Evacuees widen orbital rings after launch. Rings light landing beacons. Lander cargo extends rover pickup range. Deliver samples for coolant.	回収完了で磁気ブレーキ、船外牽引、探査車の磁力回収に使える電池を獲得。救助した乗客が出発するとリングが拡大。通過で着陸ビーコンが点灯し、着陸物資で探査車の回収範囲が広がる。試料納品で回収機を冷却。
+护航	Escort	護衛
+信标	Beacon	ビーコン
+冷却	Cooling	冷却
+每级提升基础运力 22%，整备缩短 0.5 秒。稀有矿物	Each level adds 22% of base seats and cuts turnaround by 0.5 s. Rare minerals	レベルごとに基本定員が22%増え、整備が0.5秒短縮。希少鉱物
+熔制	Forge	鋳造
+进入火星地表建设	Build on the surface	火星地表で建設
+铺路连接居住舱与生命保障设施。新增住房由你选址，人口会带来更高的社区容量。	Connect homes and life support by road. You choose where to build. Each neighborhood grows as the population rises.	居住棟と生命維持施設を道路でつなぐ。場所は自分で決める。人口が増えると区画ごとの定員も増える。
+亲手建设火星	Build your Mars colony	火星に街を築く
+首航后按 U 或点基地。在着陆核心旁建造太阳能和居住舱，沿道路接通水、氧气、温室、矿场、燃料厂和发射场。点左上角目标定位建议地块。拖动平移，滚轮或双指缩放，点步行进入街道。	After launch press U or tap Base. Place solar panels and homes beside the hub. Connect water, oxygen, a greenhouse, mine, refinery and launch pad by road. Tap the goal for a suggested plot. Drag to pan, pinch or scroll to zoom and select Walk to explore.	初便発射後に U または基地。拠点横に太陽光と居住棟を配置。水、酸素、温室、鉱山、精製所、発射場を道路でつなぐ。左上の目標で候補地へ。ドラッグで移動し、ホイールか2本指で拡大。歩行で街へ。
+每轮亲自瞄准不同残骸。Y 对准下一件，长按回收。完成一轮获得一枚电芯。每区还需两次现场行动，详情见行动簿。电芯可在专列、火星车或出舱时按 F 使用。	Aim at different debris each phase. Press Y to target, then hold Collect. Each quota earns a cell. Complete two field missions per district. See the log for details. F uses a cell on trains, in the rover or during EVA.	各工程で別々の残骸を狙う。Y で照準を合わせ、回収を長押し。目標達成で電池を獲得。各地区で現場任務を2回行う。詳細は行動記録へ。列車、探査車、船外で F を押すと電池を使用。
+N 进入着陆舱。WASD 横移到平台，轻按空格减速。触地时偏差不超过 9 米、下降不超过 2.8、漂移不超过 2.6 米每秒。H 切换辅助驾驶。辅助着陆有物资，手动着陆可计入出勤。	Press N to land. Move with WASD and tap Space to brake. Touch down within 9 m of center, descending at up to 2.8 m/s and drifting at up to 2.6 m/s. H toggles assist. Assisted landings deliver cargo. Manual landings also count as missions.	N で着陸へ。WASD で移動し、スペースで制動。中心から9 m以内、降下2.8 m/s以下、横移動2.6 m/s以下で着地。H で操縦補助。補助でも物資を納品でき、手動では現場任務にも加算。
+地表调查	Surface survey	地表調査
+驾驶火星车时用 H 选择目标。靠近冰层、遗迹或幸存者按 E 调查。送达样本还能带回矿石和冰芯。	Press H in the rover to cycle targets. Press E near ice, ruins or survivors to investigate. Sample deliveries also yield ore and ice cores.	探査車で H を押して目標を切り替え、氷床、遺跡、生存者に近づき E で調査。試料を納品すると鉱石と氷芯も入手。
+矿石	Ore	鉱石
+冰芯	Ice	氷芯
+火星殖民地	Mars colony	火星基地
+步行	Walk	歩行
+返回规划	Back to planning	計画に戻る
+规划	Plan	計画
+拉近视角	Zoom in	拡大
+拉远视角	Zoom out	縮小
+旋转地图	Rotate map	地図回転
+回到中心	Recenter	中央に戻す
+隐藏界面	Hide HUD	表示を隠す
+查看地块	Inspect plot	土地を見る
+查看	Inspect	確認
+撤销上一次建设	Undo last build	直前の建設を戻す
+撤销	Undo	戻す
+拆除并全额返还	Demolish for full refund	撤去し全額回収
+拆除	Remove	撤去
+主干道被围住了，拆除一处建筑，给道路留出入口。	Road blocked. Remove one building to make a path.	幹線道路が囲まれています。建物を1棟撤去して通路を開けましょう。
+道路未接通	No road	道路未接続
+向外铺路	Extend a road	道路を延ばす
+基地运转正常	Colony online	基地稼働中
+找到橙色信标，按住修复	Find the orange beacon and hold Repair	橙のビーコンを探し、修理を長押し
+点此定位缺口，沿虚线铺路	Tap to find the gap. Pave the dashed path.	タップで場所を確認。破線に沿って道路を敷く。
+需要拆除一处建筑，给道路留出入口	Remove a building to make room for a road	建物を1棟撤去して道路を通す
+沿着陆核心向外铺路，建筑紧邻道路	Extend roads from the hub. Build next to them.	拠点から道路を延ばし、その横に建設。
+城市已建成	City complete	都市完成
+点此选中并定位建议地块	Tap to select and locate a suggested plot	タップして候補地に移動
+本区目标	District target	地区目標
+点选建筑，全额返还材料。	Pick a building to reclaim all its materials.	建物を選び、資材を全て回収。
+人抵达后解锁	arrivals to unlock	人到着で解放
+地表勘测	Survey	地表調査
+点选建筑查看用途，拖动地面平移。	Select a building for details. Drag to pan.	建物を選んで詳細を確認。ドラッグで移動。
+冰层	Ice bed	氷床
+矿脉	Vein	鉱脈
+已接通	Connected	接続済み
+按住修复	Hold to repair	長押しで修理
+按住修复设备	Hold to repair equipment	長押しで設備を修理
+跟随橙色信标，靠近故障设施	Follow the orange beacon to the damaged facility	橙のビーコンを追って故障設備に近づく
+沿街道探索居民区	Explore the streets	街を歩いてみよう
+设施修复，恢复移民接收	Repair complete. Arrivals resumed.	修理完了。住民の受け入れ再開。
+需要稀有矿物	Rare minerals needed	希少鉱物が必要
+请在地表选址建设	Choose a plot on Mars	火星地表で建設地を選択
+归位	Home	帰還
+瞄准	Aim	照準
+焊接	Weld	溶接
+脉冲	Pulse	パルス
+手动	Manual	手動
+辅助	Assist	補助
+上浮	Rise	上昇
+下沉	Dive	下降
+收臂	Stow	収納
+开采	Mine	採掘
+调查	Scan	調査
+回收金色信标	Recover a gold beacon	金の信号機を回収
+用左键回收金色的通信信标。看台两侧也有残骸。	Use left click to salvage a gold beacon. More debris drifts on both sides of the deck.	金色の通信ビーコンを左クリックで回収。甲板の両側にも残骸が漂っている。
+平移	Move	移動
+空格	Space	スペース
+制动升高	Brake and rise	制動・上昇
+辅助驾驶	Autopilot	操縦補助
+打不开？切换兼容渲染	Trouble loading? Use compatibility mode	起動しない場合は互換表示へ
+切换兼容渲染	Use compatibility mode	互換表示に切替

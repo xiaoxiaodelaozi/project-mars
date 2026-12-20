@@ -1,0 +1,86 @@
+2087 年，地核失稳。你是赤道发射场最后一名指挥官。把 82 亿人送到火星，最后一个离开。	2087. Earth’s core is failing. You’re the last commander at the equator. Send 8.2 billion people to Mars. Leave last.	2087年、地核が不安定化。赤道発射場に残った最後の指揮官として、82億人を火星へ送り、最後に地球を離れよう。
+现场首航	Your first launch	初飛行
+按 H 对准下一个目标，WASD 移动，靠近按 E。取燃料芯、接入管线、瞄准火箭按住左键或空格，再回控制台点火。	Press H to face a target, move with WASD and press E nearby. Take a fuel cell, connect it to the inlet, aim at the rocket and hold the left button or Space. Return to the console to ignite.	Hで目標に向き、WASDで移動。近くでEを押す。燃料セルを取って接続し、ロケットを狙って左ボタンかスペースを長押し。発射卓で点火。
+发射第一班	First departure	初便の発射
+按 E 或点击点火。乘客飞行 8 秒抵达。研发新舰型，尽早安装无人调度。	Press E or tap Ignite. Passengers arrive after 8 s. Research new ships and install auto-dispatch early.	Eか点火ボタンで発射。8秒で到着。新型船を開発し、早めに自動管制を設置しよう。
+磁力回收与救援	Salvage and rescue	磁力回収と救助
+按住左键扫过空中的残骸，连续命中有额外收益。按 Z、X、C 升级工具。工程队默认自动建设，可在工业终端关闭。响应现场呼叫可以改进舰队。	Hold the left button and sweep over debris. Link hits to earn more. Z, X and C upgrade your tool. The crew builds automatically unless you switch them off in Factory. Answer field calls to improve the fleet.	左ボタン長押しで残骸をなぞり、連鎖で報酬増加。Z、X、Cで工具を強化。自動建設は工業端末で解除可能。現場の要請に応え船隊を改良しよう。
+建设与自动化	Construction and automation	建設と自動化
+升级三条生产线，扩建火星床位。	Improve all three lines and expand housing on Mars. 	3ラインを強化し火星の住居を増やす。
+按 Tab 打开行动轮盘。	Press Tab for field ops. 	Tabで行動メニューを開く。
+右下角可远程操作终端。	Use the bottom-right shortcuts to access terminals. 	右下から端末を遠隔操作。
+收集甲板四角的金色档案可增加产量。	Recover the four gold archives on deck to boost output.	甲板の四隅で金色の記録を拾うと増産。
+移动和交互	Movement and controls	移動と操作
+WASD 移动，Shift 奔跑，拖动鼠标或方向键环顾，Q 锁定鼠标，I 切换详细仪表，F8 隐藏或恢复全部界面。靠近控制台按 E。触屏用左下摇杆和右侧滑动。	Move with WASD, run with Shift, look by dragging or using the arrow keys. Q locks the mouse, I toggles instruments and F8 hides the interface. Press E at a console. On touchscreens, use the left stick and swipe on the right.	WASDで移動、Shiftで走る。ドラッグか矢印で視点移動。Qでマウス固定、Iで詳細計器、F8で表示切り替え。端末でE。タッチ操作は左下のスティックと右のスワイプ。
+快捷操作	Shortcuts	ショートカット
+1 至 5 打开终端。F 远程发射，R 回到发射台。P 暂停，Esc 释放鼠标或关闭面板。最后一班必须在发射台点火。	1–5 open terminals. F launches remotely. R returns you to the pad. P pauses. Esc releases the cursor or closes a panel. The final flight must launch from the pad.	1～5で端末、Fで遠隔発射、Rで発射台に戻る。Pで一時停止、Escでカーソル解放または画面を閉じる。最終便は発射台で点火。
+八章撤离行动	The eight chapters	全八章の避難
+按 J 查看工程。现场行动补充物资，供工程队疏散各地居民。按 B 收取章节来信。按 T 学习天赋。J 也会显示各地区的乘客心愿与纪念品，心愿可以跳过。旧版存档保留原进度，开启新行动可体验完整战役。	J opens your journal. Field work supplies the evacuation crews. B opens chapter mail and T opens talents. J also shows optional wishes and keepsakes. Old saves retain their progress. Start a new campaign to play all eight chapters.	Jで工事進捗を確認。現場で物資を集めて避難を進める。Bで章の手紙、Tで能力、Jで任意の願い事と記念品を確認。旧データは保持され、全八章は新規作戦から始められます。
+接驳专列	Shuttle train	連絡列車
+首航后按 K 发车。先按 E 打开车门，等乘客上车后按 W 加速。接近发射场时，根据预计停车位置按住 S 制动，停稳按 E 开门。停得越准，双倍生产时间越长。	Press K after your first launch. Open the doors with E. Once everyone is aboard, hold W to accelerate. Watch the stopping marker and hold S to brake. Press E at a standstill. Greater accuracy means more time at double output.	初便の後にK。Eで扉を開け、乗車後Wで加速。停車予測を見てS長押しで制動。停止後にEで開扉。正確なほど生産倍増が長くなる。
+亲自驾驶火星车	Driving on Mars	火星探査車
+首航后按 M 出发。WASD 驾驶，Shift 加速，沿金色样本前进。收集至少 4 件后经过蓝色门架。R 重置，M 返回。	After your first launch, press M. Steer with WASD and boost with Shift. Collect at least four gold samples, then drive under the blue arch. R resets the route, M returns to deck.	初飛行後にM。WASDで運転、Shiftで加速。金の試料を4個以上集め青いゲートへ。Rで経路をリセット、Mで帰還。
+出舱救援	EVA rescue	船外救助
+首航后按 L 进入太空。按 H 面向目标，WASD 推进，空格上浮，C 下沉，Shift 制动。接近太空舱按 E 连接磁索，再按 H 转向蓝色救援站，靠近按 E 交接。L 退出。	Press L after your first launch. H faces the target. WASD thrusts, Space rises, C descends and Shift brakes. Get close to the pod and press E. Turn back with H and tow it to the blue dock. Press E to transfer. L exits.	初飛行後にLで宇宙へ。Hで目標に向きWASDで推進。スペースで上昇、Cで下降、Shiftで制動。接近しEで接続、Hで青い基地に向き、近づいてEで引き渡す。Lで帰還。
+领航与连击	Escort and combos	先導と連鎖
+研发白鲸号后，按 G 进入轨道领航。用 WASD 飞过光环，每个光环让一班火箭运力翻倍。回收时每连击 8 次也会获得一次双倍班次。	Research Beluga, then press G. Fly through rings with WASD. Each ring doubles one flight’s capacity. Every eight consecutive salvage hits do the same.	白鯨号を開発してG。WASDでリングをくぐるごとに1便の定員が倍増。回収の8連鎖でも同じ効果。
+自动存档在本机。F11 或 Alt + Enter 切换全屏。离线最多推进 8 小时，不消耗限时时间。	Progress saves locally. Use F11 or Alt + Enter for full screen. Offline production lasts up to 8 hours and does not use mission time.	本機に自動保存。F11かAlt + Enterで全画面。オフライン生産は最大8時間で、制限時間を消費しません。
+自动存档于本浏览器。离线最多推进 8 小时，不消耗限时时间。更换浏览器、网址或清理数据前请先导出存档。	Progress saves in this browser. Offline production lasts up to 8 hours without using mission time. Export your save before switching browsers or sites, or clearing data.	ブラウザーに自動保存。オフライン生産は最大8時間、制限時間は減りません。ブラウザーやサイトの変更、データ消去の前に書き出してください。
+知道了	Understood	了解
+主音量	Master volume	全体音量
+环境音效	Ambient sound	環境音
+减少镜头晃动	Reduce camera motion	カメラの揺れを軽減
+视野	Field of view	視野角
+视角灵敏度	Look sensitivity	視点感度
+渲染质量	Graphics	画質
+低	Low	低
+中	Medium	中
+高	High	高
+语言	Language	言語	語言
+火星计划	Project Mars	火星計画	火星計畫
+进度自动保存在用户目录 ProjectMarsPort07 下，同时保留上一份备份。	Progress and the previous backup are stored in your ProjectMarsPort07 user folder. 	ユーザーフォルダーのProjectMarsPort07に自動保存し、直前のバックアップも残します。
+游戏自动保存在当前浏览器。	This browser stores your progress automatically. 	このブラウザーに自動保存されます。
+导出文件可用于备份和跨设备迁移。	Export to keep a backup or transfer to another device.	書き出したデータはバックアップや端末間の移行に使えます。
+本机无法写入。关闭前请务必导出存档。	Storage is unavailable. Export before closing.	保存できません。終了前に必ず書き出してください。
+导出存档	Export save	セーブを書き出す
+恢复上一次替换前的行动	Restore previous mission	置き換え前の作戦を復元
+导入后会替换本机的行动。已抵达火星	This will replace your local save. Arrivals on Mars	現在のデータが置き換わります。火星到着
+人，已发射	people. Departures	人、発射
+班。	flights.	便。
+确认导入	Import	読み込む
+地球失去联络	Earth went silent	地球との通信途絶
+最后一枚火箭降落了。82 亿人，全员抵达。	The last rocket has landed. All 8.2 billion people are here.	最後のロケットが着陸した。82億人、全員到着。
+四份档案已送入新建的地球博物馆。	All four archives are at the new Earth Museum.	四つの記録は新しい地球博物館に届きました。
+地核已崩溃。火星上的人们会记住每一班航船。下次行动可以优先升级生产线、引擎和地核稳定器。	Earth’s core collapsed. Mars will remember every flight. Next time, try upgrading production, engines and the stabilizer early.	地核が崩壊。火星の人々は全ての便を覚えています。次は生産設備、エンジン、地核安定器を早めに強化しましょう。
+踏上火星	Set foot on Mars	火星へ降り立つ
+去看看他们的新家	Visit their new home	みんなの新居へ
+保存我的纪念船票	Save souvenir ticket	記念搭乗券を保存
+抵达火星	Arrived on Mars	火星到着
+行动用时	Mission time	所要時間
+发射班次	Departures	発射便数
+最高连击	Best combo	最大連鎖
+领航过环	Gates cleared	通過リング
+勘探交付	Sample runs	探査納品
+文明记忆	Legacy	文明の記憶
+下次行动生产加成 +	Next mission output +	次回の生産 +
+沿海高架	Coastal Viaduct	沿岸高架
+风谷快线	Wind Valley Express	風の谷急行
+北极铁路	Arctic Railway	北極鉄道
+雨林栈桥	Rainforest Trestle	熱帯雨林鉄橋
+矿城环线	Mining Loop	鉱都環状線
+跨海电车	Ocean Tram	海上電車
+都会铁路	Metro Line	都会鉄道
+末班专列	Final Express	最終特急
+疏散专列	Evacuation special	避難専用列車
+车门开启	Doors open	ドア開放
+居民正在登车	Passengers boarding	乗客が乗車中
+前往蓝色站台停靠区	Stop inside the blue platform zone.	青いホームの停車範囲へ。
+按住 S 刹车，停稳后再开门	Hold S and stop before opening doors.	S長押しで止まり、ドアを開ける。
+到站误差	Stop error	停車誤差
+米	m	メートル
+乘客正在下车	Passengers leaving	乗客が降車中
+专列到达	Train arrived	列車到着
+协作加速 90 秒	90 s teamwork boost	連携加速90秒
+已越过站台	Platform missed	ホーム通過
+从进站信号处重新尝试	Retry from the entry signal.	進入信号からやり直す。
+终点	Finish	ゴール

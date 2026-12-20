@@ -1,0 +1,90 @@
+/* Both input layouts work on the same HUD and the same view. */
+body.pc.touch #tools[hidden],body.pc.touch #touchControls[hidden],body.pc.hybrid #tools[hidden],
+body.pc.photo #tools,body.pc.photo #touchControls,body.pc.photo #equipmentHint {display:none!important}
+body.pc.hybrid:not(.mainMenu):not(.planning):not(.photo) #tools:not([hidden]){display:flex!important;top:var(--tp);right:var(--rt)}
+body.pc.hybrid:not(.mainMenu) #tools button:not(#pauseButton){display:none!important}
+body.pc.hybrid #helpNow{right:calc(var(--rt) + 46px)}
+body.pc.hybrid #pauseButton{width:40px;height:40px}
+body.pc.touch.instruments #overview{display:contents}
+body.pc.touch.instruments #hud{--w:min(31vw,265px);--mini:11px}
+body.pc.touch.instruments #hud :is(#flightKeys,#heading),body.pc.touch.instruments #hud kbd{display:none}
+body.pc.touch.instruments #hud #population{position:absolute;top:var(--tp);left:var(--lt);display:grid;gap:.17em}
+body.pc.touch.instruments #hud .pops{display:flex;gap:.8em;flex-wrap:wrap;font-size:11px}
+body.pc.touch.instruments #hud #task{position:absolute;left:var(--lt);top:calc(var(--tp) + 5.95em);bottom:auto;width:var(--w)}
+body.pc.touch.instruments #hud #task button{padding:.51em .75em;background:linear-gradient(90deg,#041427c7,#07172933)}
+body.pc.touch.instruments #hud #resources{position:absolute;top:var(--tp);right:calc(var(--rt) + 50px);left:auto;display:flex;min-height:37px;transform:none;color:white;font-size:11.8px;background:#04122694;padding:.36em .55em}
+body.pc.touch.instruments #hud .resource small{display:block;white-space:nowrap;font-size:.94em}
+body.pc.touch.instruments #hud .resource{padding:0 .62em}
+body.pc.touch.instruments #hud .expedition{position:absolute;left:auto;right:var(--rt);top:calc(var(--tp) + 46px);font-size:11.35px;gap:.44em;max-width:33vw;width:var(--w)}
+body.pc.touch.instruments #hud :is(#route,#wish){padding:.44em .76em .45em .23em}
+body.pc.touch.instruments #hud #route strong,body.pc.touch.instruments #hud #wish b{margin:.05em 0}
+body.pc.touch.instruments #hud #orbitCall{padding:.54em .75em;font-size:1.03em}
+body.pc.touch.instruments #hud #harvest{position:absolute;bottom:calc(var(--bt) + 122px);left:var(--lt);min-width:0;width:var(--w);font-size:11px}
+body.pc.touch.instruments #hud #skillCards{top:var(--tp);bottom:auto;left:29%;transform:none;font-size:11px;width:max-content;max-width:30%;flex-direction:row}
+body.pc.touch.instruments #hud #skillCards small{display:none}
+body.pc.touch.instruments #hud #skillCards button{font-size:inherit;line-height:1.25;padding:.42em .55em}
+body.pc.touch.instruments #hud #clock{top:auto;bottom:var(--bt);left:50%;right:auto;transform:translateX(-50%)}
+body.pc.touch.instruments #hud #wire{top:auto;bottom:15%;max-width:31%;transform:translateX(-50%)}
+@media (orientation:landscape) and (min-width:570px) and (min-height:310px){
+ body.touch.pc.learning.prologue #hud #task .lesson :is(.lessonWhy,.checkpoints){display:flex}
+ body.touch.pc.learning.prologue #hud #task .lesson small{display:block}
+ body.touch.pc.learning.prologue #hud #task .lesson{gap:.3em}
+ body.touch.pc.learning.prologue #hud #task .lesson .checkpoints em{font-size:.89em}
+ body.touch.pc.learning.prologue #hud #task{width:clamp(235px,35vw,351px);max-width:40vw}
+}
+@media (orientation:landscape) and (max-height:510px) {
+ body.pc.touch.instruments #hud #harvest{bottom:calc(var(--bt) + 111px);font-size:10.7px;width:31vw}
+ body.pc.touch.instruments #hud .gauge{max-width:100%}
+ body.pc.touch.instruments #hud #harvest .dial{width:3.1em;height:3.1em}
+ body.pc.touch.instruments #hud :is(#wish span,#orbitCall){display:none}
+ body.pc.touch.instruments #hud .expedition{font-size:11px}
+ body.pc.touch.instruments #hud #resources{font-size:11px}
+ body.pc.touch.instruments #hud #task{font-size:11px}
+ body.pc.touch.instruments #hud #skillCards{left:calc(var(--lt) + 28vw);max-width:28%;top:calc(var(--tp) + 47px)}
+ body.pc.touch.instruments #hud #skillCards button{max-width:9em;padding:.26em .5em}
+ body.pc.touch.instruments #hud #clock{bottom:calc(var(--bt) + 44px)}
+}
+@media (orientation:portrait){
+ body.pc.touch.instruments #hud{--w:76vw}
+ body.pc.touch.instruments #hud #resources{font-size:11.4px;top:calc(var(--tp) + 73px);left:var(--lt);right:auto}
+ body.pc.touch.instruments #hud #task{top:calc(var(--tp) + 126px);max-width:83vw;bottom:auto}
+ body.pc.touch.instruments #hud .expedition{top:calc(var(--tp) + 197px);max-width:75vw}
+ body.pc.touch.instruments #hud #skillCards{left:var(--lt);top:auto;bottom:calc(var(--bt) + 255px);max-width:93vw}
+ body.pc.touch.instruments #hud #harvest{width:56vw;bottom:calc(var(--bt) + 191px)}
+ body.pc.touch.instruments #hud #clock{left:auto;right:var(--rt);top:calc(var(--tp) + 45px);bottom:auto;transform:none}
+}
+@media (orientation:portrait) and (max-height:740px) {
+ body.pc.touch.instruments #hud :is(#orbitCall,#wish span){display:none}
+ body.pc.touch.instruments #hud .expedition{top:calc(var(--tp) + 178px)}
+ body.pc.touch.instruments #hud #skillCards{bottom:calc(var(--bt) + 236px)}
+ body.pc.touch.instruments #hud #harvest{bottom:calc(var(--bt) + 177px)}
+}
+@media (orientation:landscape) and (max-height:354px){
+ body.pc.touch.instruments #hud #wish{display:none}
+ body.pc.touch.instruments #hud #harvest .dial{display:none}
+ body.pc.touch.instruments #hud #task button span{display:none}
+}
+body.pc.touch .setting .flex{flex-wrap:wrap;justify-content:flex-end}
+body.pc.touch.instruments #hud #harvest .gauge{width:auto;flex:1;max-width:215px}
+body.pc.touch.instruments #hud #harvest .gauge>div{gap:.25em}
+body.pc.touch.instruments #hud #harvest .gauge>div span{font-size:10.5px}
+body.pc.touch.instruments #hud #harvest .gauge strong:empty{display:none}
+body.pc.touch.instruments #hud #waypoint.edge span{white-space:nowrap}
+@media (orientation:landscape) and (max-height:354px){
+ body.pc.touch.instruments #hud #waypoint.edge span{bottom:96%}
+ body.pc.touch.instruments #hud #harvest{bottom:calc(var(--bt) + 104px);width:37vw}
+ body.pc.touch.instruments #hud .expedition{top:calc(var(--tp) + 39px)}
+ body.pc.touch.instruments #hud .expedition .where small{display:none}
+}
+@media (orientation:portrait) {
+ body.pc.touch.instruments #hud #harvest{width:59vw}
+ body.pc.touch.instruments #hud #harvest .dial{width:3.5em;height:3.5em}
+}
+@media (orientation:portrait) and (max-width:370px){
+ body.pc.touch.instruments #hud #harvest .dial{display:none}
+}
+#arrivalHUD button.townShot,#cityModes button.streetShot,body.cityPhoto.touch #touchControls{display:none!important}
+body.touch #arrivalHUD button.townShot{display:grid!important;place-items:center;width:40px;height:40px;right:var(--rt);top:calc(var(--pad) + 46px);padding:0}
+body.touch.street #cityHUD #cityModes button.streetShot{display:grid!important;place-items:center;min-width:38px;width:38px;min-height:38px;padding:0}
+body.touch #panel .talent{-webkit-touch-callout:none}
+body.touch #panel .decision kbd{display:none}

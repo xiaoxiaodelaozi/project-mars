@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 421,
+    "voice": {
+      "text": "点火！修正航向，稳住！",
+      "speaker": "Ryan",
+      "instruct": "说标准普通话，成年男指挥官的中低音，紧急情况下发出果断有力的指令，沉着冷静，吐字清楚。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 1.9737,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

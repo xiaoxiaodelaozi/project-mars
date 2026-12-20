@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 71,
+    "voice": {
+      "text": "地球上，还剩一个人。",
+      "speaker": "Ryan",
+      "instruct": "说标准普通话，成熟稳重的男人，深沉而温暖的中低音，语气自然，像电影里的对白。低声地自言自语，疲惫又释然。稍作停顿，轻声说出最后几个字，克制地流露出情感。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 3.2547,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

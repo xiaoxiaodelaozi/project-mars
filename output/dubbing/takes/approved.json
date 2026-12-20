@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 875,
+    "voice": {
+      "text": "批准起飞。一路平安。",
+      "speaker": "Ryan",
+      "instruct": "说标准普通话，成熟稳重的男人，深沉而温暖的中低音，语气自然，像电影里的对白。第一句沉着利落，短暂停顿后，更轻、更温柔地向同伴告别。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 1.9685,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

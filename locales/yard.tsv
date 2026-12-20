@@ -1,0 +1,82 @@
+完成现场呼叫、专列、地球救援、出舱作业、样本交付、手动着陆、两星发射或手动领航穿过 3 环。	Answer a call, run a train, rescue people, work outside the station, deliver samples, land manually, earn two launch stars or pilot through 3 rings.	現場要請、列車、地球救助、船外活動、試料輸送、手動着陸、星2の打ち上げ、手動でのリング3個通過のどれかを完了。
+回收卫星	Recover the satellite	衛星を回収
+修复接口	Repair the coupling	接続部を修理
+运送货舱	Deliver the cargo pod	貨物艇を輸送
+失联卫星	Lost satellite	通信途絶衛星
+受损接口	Broken coupling	破損した接続部
+运输舱	Cargo pod	貨物艇
+轨道船坞	Orbital dock	軌道ドック
+轨道工程	Construction	軌道建設
+轨道补给	Orbital resupply	軌道補給
+轨道救援	Orbital rescue	軌道救助
+舱外作业	Spacewalk	船外活動
+运输舱已对接	Cargo pod docked	貨物艇が接続
+拖回船坞	Tow back to dock	ドックまで牽引
+锁紧	Lock	固定
+旋转	Turns	回転
+永久设施	Modules	常設設備
+推摇杆	Push stick	スティック
+点工程	Tap Build	建設をタップ
+双倍生产 75 秒	Double production for 75 s	75秒間生産量が2倍
+章开放	 to unlock	章で開放
+请先阅读火星来信	Read the letter from Mars first	先に火星からの手紙を読む
+接收下一次作业	Accept another job	次の作業を受ける
+点返回，继续撤离	Tap Back to resume evacuation	戻るをタップして避難再開
+返回甲板，继续撤离	Return to deck and resume evacuation	デッキに戻り避難再開
+点锁紧，固定这一圈	Tap Lock to secure this ring	固定でこのリングをロック
+锁紧当前触点	Lock this contact	この接点を固定
+点箭头，将橙色触点对准顶部	Tap the arrows to put the orange contact at the top	矢印でオレンジの接点を上に合わせる
+按 A 或 D，将橙色触点对准顶部	A / D to put the orange contact at the top	A / D でオレンジの接点を上に合わせる
+交付拖挂物	Hand off the load	牽引物を引き渡す
+接上维修夹	Attach repair clamp	修理クランプを装着
+送往轨道船坞	Tow to the orbital dock	軌道ドックまで牽引
+靠近顶部有灯的圆形接口	Approach the round port with the light on top	上にライトがある円形ポートへ接近
+请先把拖挂物送回对接口	Deliver your load to the dock first	先に牽引物をドックへ
+已松开固定夹	Clamp released	クランプを解除
+救援频道已接通	Rescue channel connected	救助回線に接続
+下一项轨道工程在第	Next project in chapter 	次の軌道建設は第
+工程频道已接通	Construction channel connected	建設回線に接続
+卫星已回收	Satellite recovered	衛星を回収
+合金与科研入库	Alloy and research received	合金と研究データを入手
+精准校准	Perfect alignment	精密調整
+额外电芯 +1	Bonus cell +1	追加セル +1
+接口已修复	Coupling repaired	接続部を修理
+运输舱交接完成	Cargo pod handed off	貨物艇を引き渡した
+已完成本章轨道工程	All projects in this chapter complete	この章の軌道建設は完了
+将橙色触点转到顶部卡口	Rotate the orange contact to the top notch	オレンジの接点を上の溝に合わせる
+先接近菱形信标	Approach the diamond beacon first	先にひし形の標識に近づく
+运输舱已挂接，推进至船坞	Cargo secured. Thrust toward the dock.	貨物艇を連結。ドックへ前進
+卫星已挂接，推进至船坞	Satellite secured. Thrust toward the dock.	衛星を連結。ドックへ前進
+扩建轨道船坞	Expand the orbital dock	軌道ドックを拡張
+出舱后切换到工程频道，完成三次作业获得永久升级。	Switch to construction during a spacewalk. Finish all three tasks to earn a permanent upgrade.	船外で建設回線に切り替え、3つの作業を完了して恒久強化を獲得。
+出舱，按 R 切换至工程	Spacewalk, then R to build	船外へ出て R で建設へ
+点此出舱，再点工程	Tap to go outside, then tap Build	船外へ出て建設をタップ
+可选任务	Optional	任意任務
+轨道作业完成	Orbital work complete	軌道作業完了
+锁紧接口	Lock the coupling	接続部を固定
+从外到内依次旋转三圈，对准顶部卡口，再锁紧。辅助对准也能完成。	Rotate each ring from the outside in. Align each contact with the top notch and lock it. Assist is available.	外から順にリングを回し、接点を上の溝に合わせて固定。補助も使用可能。
+旋转，或按 H 辅助对准	Rotate, or H to align	回転、または H で自動調整
+点锁紧	Tap Lock	固定をタップ
+点箭头旋转，或点辅助	Tap arrows or Assist	矢印か補助をタップ
+拖回卫星，修复接口，最后把运输舱送入船坞。每次交付都会保存进度。	Tow the satellite, repair the coupling and deliver a cargo pod. Each completed step is saved.	衛星を牽引、接続部を修理、最後に貨物艇を輸送。各段階で進捗を保存。
+推进至目标	Thrust toward target	目標へ前進
+磁索已连接，点导航转向救援站	Tether attached. Tap Nav to face the rescue station.	磁気索を接続。ナビで救助ステーションを向く
+点导航，向前推摇杆接近太空舱	Tap Nav and push forward to approach the capsule	ナビをタップしてスティックを前に倒し、カプセルに接近
+快速船坞	Rapid dock	高速ドック
+每班整备缩短 0.5 秒	−0.5 s turnaround per flight	便ごとの準備時間 −0.5 秒
+转运舱	Transfer module	中継モジュール
+所有火箭运力提高 15%	+15% seats on all rockets	全ロケットの定員 +15%
+离心环	Centrifuge	遠心リング
+工程机械臂每轮代送一个零件	Robotic arm delivers one part per cycle	ロボットアームが各工程に部品を1個供給
+卫星	Satellite	衛星
+修复	Repair	修理
+货舱	Cargo	貨物
+第 2、4、6 章开放新设施。按 L 出舱，按 R 切换工程。拖回卫星，对准船坞后锁紧三层接口，再运回货舱。建成后所有航班受益。	Modules unlock in chapters 2, 4 and 6. Press L to go outside, then R to build. Retrieve a satellite, lock three rings at the dock and tow in a cargo pod. Every flight benefits.	第2・4・6章で設備を開放。L で船外へ出て R で建設に切替。衛星を牽引し、ドックのリング3枚を固定、貨物艇を輸送。全便に効果が適用されます。
+继续	Next	続行
+松开	Release	解除
+工程	Build	建設
+辅助对准	Auto-align	調整補助
+切换任务	Switch job	作業切替
+显卡连接中断，已切换兼容画面。进度保留。	Graphics interrupted. Compatibility view active, progress retained.	描画が中断されたため互換表示に切替。進捗は保持されます。
+三维画面已恢复	3D view restored	3D表示に復帰しました
+

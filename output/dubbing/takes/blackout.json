@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 651,
+    "voice": {
+      "text": "七号台！这边停电了！",
+      "speaker": "Serena",
+      "instruct": "年轻女救援队员，普通话。周围突然一片漆黑，赶紧呼叫队友。喊声有些颤抖，先呼叫对方，停一小下，把事情说清楚。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 2.287,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

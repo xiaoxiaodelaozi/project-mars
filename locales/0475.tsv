@@ -1,0 +1,185 @@
+无法写入浏览器，请在设置中导出存档。	Storage unavailable. Export your save from Settings.	保存できません。設定からセーブを書き出してください。
+已从上一个存档副本恢复进度。	Restored the previous backup.	バックアップから復元しました。
+本机存档异常，请从设置导入有效的备份。	Save damaged. Import a backup in Settings.	データが破損しています。設定からバックアップを読み込んでください。
+完整行动已保留。当前设备使用独立的轻量存档。	Campaign preserved. Lite mode uses a separate save.	本編の進行は保持されます。軽量版は別のデータを使います。
+离线生产	Offline production	オフライン生産
+新增抵达	New arrivals	新たな到着
+人	people	人
+静音	Mute	消音
+开启声音	Unmute	消音解除
+查看报告	View report	報告を見る
+继续旧版行动	Resume legacy mission	旧作戦の続き
+继续撤离	Continue	続きから
+开始撤离	Begin evacuation	避難開始
+新建八章战役	Start campaign	全八章を始める
+新的行动	New mission	新しい作戦
+行动模式	Mission mode	作戦モード
+通过	Gates	通過
+橙点是你，飞向青色圆环	You are the orange dot. Fly through the cyan ring.	橙の点が自機。水色の輪をくぐる。
+样本	Samples	試料
+增压	Boost	加速
+路线	Route	経路
+样本 +1	Sample +1	試料 +1
+驶过蓝色门架交付样本	Drive through the blue arch to deliver.	青いゲートを通り納品する。
+还需要	Still need	あと
+个样本	samples	個の試料
+沿金色路线收集至少 4 个样本	Follow the gold markers. Collect at least 4 samples.	金色の道に沿い、試料を4個以上集める。
+发射场	Launch site	発射場
+正中站台	On target	停車位置ぴったり
+超出	Overshoot	超過
+提前	Short by	手前
+开门接乘客	Open doors to board	ドアを開ける
+乘客上车中	Boarding	乗車中
+乘客下车中	Disembarking	降車中
+开门送乘客登机	Open doors for transfer	ドアを開けて乗客を送る
+制动距离不足	Too late to brake	制動距離不足
+按住 S	Hold S	S長押し
+按住 S 刹车至停稳	Hold S until stopped	停止までS長押し
+即将到站，准备按 S 制动	Approaching station. Prepare to brake with S.	まもなく到着。Sで制動の準備。
+加速出发	Accelerate	加速して出発
+保持前进	Keep going	前進を続ける
+停车预测进入青色区时刹车	Brake when the marker enters the cyan zone.	停車予測が水色の範囲に入ったら制動。
+先按 B 确认下一条航线	Press B to confirm the next route first.	先にBで次の経路を確認。
+首航后可驾驶接驳专列	Rail duty opens after your first launch.	初飛行後、連絡列車を運転できます。
+所有地区都已通车	All regions linked	全地域が開通済み
+到访	Visited	訪問
+距离	Distance	距離
+已经到访	Already visited	訪問済み
+新的回忆	New memory	新たな記憶
+所有人都到家了	Everyone is home.	みんなが帰ってきた。
+按 H 面向「	H　Face 「	Hで向く「
+聆听「	Listen to 「	耳を傾ける「
+救援站	Rescue station	救援基地
+太空舱	Capsule	カプセル
+拖回对接口	Tow to dock	ドックへ牽引
+找回漂流舱	Find the capsule	漂流カプセルを探す
+已救回	Rescued	救助
+舱	pods	機
+交接乘客	Transfer passengers	乗客を引き渡す
+连接磁索	Attach tether	磁気索をつなぐ
+拖往蓝色对接口	Tow to the blue dock	青いドックへ牽引
+靠近后按 E	Press E when close	近づいてE
+接近目标	Approach target	目標へ接近
+按 E 连接磁索	Press E to attach tether	Eで磁気索を接続
+完成首航后，可出舱执行救援任务。	Finish your first launch to begin EVA rescue.	初飛行後に船外救助が可能になります。
+需要先完成第一次点火。	Finish your first launch first.	まず最初の打ち上げを完了してください。
+研发白鲸号后开启轨道领航	Research Beluga to unlock pilot duty.	白鯨号を開発すると軌道先導が解放。
+领航艇正在整备。	The pilot ship is preparing.	先導艇は整備中です。
+班已升空，	launched,	便が離陸し、
+人飞往火星。	passengers bound for Mars.	人が火星へ向かっています。
+请回到发射控制台按 E，送自己离开。	Return to launch control and press E to leave Earth.	発射卓へ戻り、Eで地球を出発してください。
+按住鼠标拖动即可转向。	Drag the mouse to turn.	ドラッグで向きを変えます。
+按住鼠标左键，扫过空中的残骸。按 Z、X、C 升级回收器。	Hold the left button and sweep over debris. Upgrade with Z, X or C.	左ボタンを押しながら残骸をなぞる。Z・X・Cで回収機を強化。
+对准菱形目标，按住鼠标左键或空格。	Aim at the diamond and hold left mouse or Space.	ひし形を狙い、左ボタンかスペースを長押し。
+沿着菱形标记移动，靠近后按 E。	Walk to the diamond and press E.	ひし形に近づいてE。
+靠近控制台或金色档案，按 E 交互	Approach a console or gold archive and press E.	端末か金色の記録に近づいてE。
+章节完成 · 按 B 收信	Chapter complete · B to read mail	章完了・Bで便りを読む
+地区疏散完成	Region evacuated	地域避難完了
+收到「	Received 「	受領「
+· 工程交付	· Work delivered	・工事完了
+火星确认收到乘客。	Mars confirms arrival.	火星より到着確認。
+最后一班，允许起飞。	Last flight, cleared for takeoff.	最終便、離陸を許可します。
+地球剩余人口	Left on Earth	地球に残る人
+再见，地球。	Goodbye, Earth.	さよなら、地球。
+欢迎回家，指挥官。	Welcome home, Commander.	おかえりなさい、指揮官。
+· 双倍	· Double	・倍増
+领航艇整备	Pilot ready in	先導艇整備
+撤离进度	Evacuated	避難進捗
+地核失稳	Core failure	地核崩壊
+双倍	2× output	倍増
+驾驶接驳专列	Drive shuttle train	連絡列車を運転
+前往	Go to	行き先
+接乘客	to collect passengers	乗客を迎える
+发射最后一枚火箭	Launch the last rocket	最後のロケットを発射
+点火发射	Ignite	点火発射
+拾取文明档案	Recover archive	文明記録を拾う
+全员到齐，只差你了	Everyone’s here but you.	あとはあなただけ。
+· 自动	· Auto	・自動
+请先导出存档	Export your save first.	先にセーブを書き出してください。
+已升级	upgraded	を強化
+号」已部署，单班载客	」 deployed · Capacity	号」を配備、定員
+校准成功，所有生产线 35 秒内产量翻倍。	Calibrated. Double production for 35 seconds.	調整完了。35秒間、全生産量が倍増。
+偏离信号，再试一次。	Missed. Try again.	信号がずれました。再挑戦できます。
+当前窗口未开放全屏，可用浏览器全屏键。	Use your browser’s full-screen shortcut.	ブラウザーの全画面キーを使ってください。
+当前浏览器不支持网页全屏。	Full screen is not supported here.	全画面に対応していません。
+未能生成船票，请重试。	Couldn’t create the ticket. Try again.	搭乗券を作れませんでした。再試行してください。
+存档已导入。	Save imported.	読み込みました。
+该存档需要电脑版 3D 模式，已保留当前进度。	This save requires desktop 3D mode. Progress preserved.	PCの3Dモードが必要です。現在の進行は保持しました。
+不是有效的火星计划存档，原进度已保留。	Invalid Project Mars save. Progress preserved.	無効なセーブです。現在の進行は保持しました。
+鼠标转向	Mouse look	マウス視点
+拖动视角	Drag to look	ドラッグ視点
+锁定鼠标	Lock mouse	マウス固定
+浏览器未开放鼠标锁定，拖动即可转向。	Mouse lock unavailable. Drag to turn.	マウス固定は使用不可。ドラッグで視点を変更。
+送达	Delivered	納品
+下一条路线已规划	Next route ready	次の経路を設定
+轨道领航结束，通过	Flight complete. Gates cleared	先導終了、通過
+个光环。	gates.	個のリング。
+心愿达成	Wish granted	願いを達成
+退出游戏	Quit	ゲーム終了
+完整战役	Full campaign	全章作戦
+发射系统未能启动，请用系统浏览器打开。	Could not start. Try your system browser.	起動できません。標準ブラウザーをお試しください。
+切换轻量模式	Open Lite	軽量版に切り替え
+发射控制	Launch control	発射制御
+工业制造	Foundry	工業生産
+火星基地	Mars habitat	火星基地
+能源中枢	Power hub	電力中枢
+文明档案	Earth archive	文明記録
+取出燃料芯	Collect the fuel cell	燃料セルを取る
+靠近橙色补给架，按 E 取出燃料芯	Go to the orange rack. Press E to take a cell.	橙の棚に近づき、Eで燃料セルを取る。
+提取燃料芯	Take cell	セルを取る
+接入燃料管线	Connect the fuel line	燃料配管につなぐ
+带着燃料芯走到注入口，按 E 接通管线	Carry the cell to the inlet. Press E to connect.	注入口まで運び、Eで配管につなぐ。
+接入管线	Connect	配管に接続
+锁定航线	Lock the course	航路を固定
+将准星移到火箭上的信标，按住左键校准	Aim at the rocket beacon and hold left mouse.	ロケットの信標を狙い、左ボタン長押し。
+按住左键校准	Hold left mouse to align	左長押しで調整
+首航点火	First ignition	初便点火
+回到控制台旁，按 E 发射第一班	Return to launch control and press E.	発射卓へ戻り、Eで初便を発射。
+聚束线圈	Focus coil	集束コイル
+提高切割速度，扩大吸附角度	Cut faster with a wider beam.	切断速度と吸着角度を上げる。
+分流电弧	Arc splitter	分岐アーク
+每级多吸取一个相邻残骸	Link one extra fragment per rank.	強化ごとに隣の残骸を1個多く回収。
+蜂群协议	Drone swarm	群制御
+部署一架自动采集无人机	Deploy one salvage drone.	自動回収ドローンを1機配備。
+失联的工程师	Missing engineer	不明の技師
+前往后方接驳桥解救工程师	Rescue the engineer on the bridge behind you.	後方の連絡橋で技師を救助。
+扶起工程师	Help engineer up	技師を起こす
+冷却管破裂	Coolant leak	冷却管破損
+对准西侧冒烟的阀门，按住左键焊接	Aim at the smoking valve to the west. Hold left mouse.	西の煙を出す弁を狙い、左長押しで溶接。
+按住左键焊接	Hold left mouse to weld	左長押しで溶接
+救生舱断电	Capsule blackout	救命艇停電
+去接驳桥取出救生舱电池	Fetch the battery on the transfer bridge.	連絡橋で電池を回収。
+取出应急电池	Take emergency battery	予備電池を取る
+大气采样	Atmospheric sample	大気採取
+瞄准空中的蓝色探针，按住左键扫描	Aim at the blue probe in the sky. Hold left mouse.	空の青い探査機を狙い、左長押しでスキャン。
+按住左键扫描	Hold left mouse to scan	左長押しでスキャン
+撤离医疗队	Evacuate medics	医療班の避難
+前往接驳桥西侧救援医务员	Help the medic on the west side of the bridge.	橋の西側にいる医療員を助ける。
+扶起医务员	Help medic up	医療員を起こす
+天线过载	Antenna overload	アンテナ過負荷
+对准东侧的红色天线，按住左键修复	Aim at the east antenna in red. Hold left mouse.	東の赤いアンテナを狙い左長押しで修理。
+按住左键修复	Hold left mouse to repair	左長押しで修理
+供电恢复	Restore power	電力復旧
+把应急电池插入能源中枢	Install the battery at the power hub.	電力中枢に予備電池を取り付ける。
+安装电池	Install battery	電池を取り付ける
+最后一人	Last person	最後の一人
+返回控制台按 E，发射最后一枚火箭	Return to the console. Press E to launch the final rocket.	発射卓へ戻り、Eで最後のロケットを発射。
+点火离开	Ignite and leave	点火して出発
+应急电池已取出，送往能源中枢	Battery collected. Carry it to the power hub.	予備電池を回収。電力中枢へ。
+工程师接管调度，自动发射已开启	Engineer on duty. Auto-launch enabled.	技師が着任し自動発射が有効に。
+施工无人机上线，火星自动扩建	Construction drones will now expand Mars automatically.	建設ドローンが火星の住居を自動増設。
+救援成功，双倍生产 35 秒	Rescue complete. Double output for 35 s.	救助完了。35秒間生産倍増。
+新舰入列 ·	New ship ·	新型船・
+号	-class	号
+火星新增居住区	New housing on Mars	火星に居住区を増設
+无人调度上线 · 自动发射	Dispatch online · Auto-launch	管制起動・自動発射
+施工无人机上线 · 自动扩建	Drones online · Auto-build	ドローン起動・自動増設
+合金熔炉	Alloy furnace	合金炉
+燃料精炼厂	Fuel refinery	燃料精製所
+轨道实验室	Orbital lab	軌道研究所
+升至	upgraded to	が
+级	level	級
+整备时间缩短 1 秒	Turnaround shortened by one second.	整備を1秒短縮。
+加装扩展客舱	Extra cabin installed	拡張客室を設置
+加速一班	Flight boosted	増強1便
+偏离航道	Off course	航路逸脱

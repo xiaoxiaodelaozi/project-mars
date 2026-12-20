@@ -1,0 +1,112 @@
+#rescueHUD{background:linear-gradient(180deg,#040a16ab,transparent 26%,transparent 72%,#02050e99);text-shadow:0 2px 6px #03101c;color:var(--paper);font-size:var(--display);pointer-events:none}
+#rescueHUD .driveStats{top:var(--pad);max-width:44%}
+#rescueVitals{font:500 1.1em var(--ui);margin-top:.48em;color:#95eedf}
+#streets{position:absolute;top:var(--pad);right:var(--rim);width:clamp(100px,min(21vh,16vw),224px);height:auto;background:#061421bc;border:1px solid #dce8f65c;border-top:2px solid #f3c087}
+#routePin,#dispatchHint,#generator,#handoff{position:absolute;left:50%;transform:translateX(-50%);text-align:center}
+#routePin{top:var(--pad);display:flex;align-items:center;gap:1em;min-height:44px;justify-content:center;padding:.51em 1.1em;background:#061421b3;border-bottom:2px solid var(--ice);line-height:1.08}
+#routePin i{font:600 1.51em var(--number);color:var(--ice)}
+#routePin strong{font:500 1.16em var(--number)}
+#dispatchHint{bottom:calc(var(--pad) + 3.59em);padding:.59em 1.31em;background:#071421d9;border-bottom:2px solid #ffbf80;max-width:76%;font-size:1.09em;width:max-content;line-height:1.4}
+#dispatchHint.ready{border-color:#90ffdf;background:#093636ed}#dispatchHint.warn{border-color:#ff774e}
+#generator{top:55%;width:min(410px,51vw);padding:1.12em;background:#041222d9}
+#generator div{background:#71665c;position:relative;height:14px;margin:.2em}
+#generator i,#generator b{display:block;position:absolute;background:#74efc8;width:28.4%;height:100%}
+#generator b{margin-top:-7px;background:#fff;box-shadow:0 0 7px #000;height:28px;width:5px}
+#rescueHUD.done>:not(#handoff),#rescueHUD:not(.done) #handoff{display:none}
+#handoff{top:47%;transform:translate(-50%,-50%);background:linear-gradient(121deg,#061825f7,#05131cd9);border-top:3px solid var(--ice);text-align:left;display:flex;flex-direction:column;gap:.81em;width:min(90vw,32em);padding:2em;line-height:1.4}
+#handoff small{color:var(--warm);font-size:1em}#handoff strong{font-size:1.68em;font-weight:520}
+#handoff em{color:#ffc286;font-style:normal}#handoff p{margin:.09em 0;padding:1.27em 0;border-block:1px solid #b3d4ff42;color:#fff1d4}
+#handoff svg{display:inline-block;width:1.15em;height:1.15em;vertical-align:middle}
+.touch.pc #rescueHUD{font-size:13px}
+.touch.pc #dispatchHint{bottom:calc(var(--bt) + 57px);font-size:1em;max-width:42%}
+.touch.pc #streets{top:var(--tp);right:calc(var(--rt) + 48px);width:clamp(78px,26vh,117px)}
+.touch.pc #routePin{top:var(--tp);padding:.41em .69em;min-height:35px}
+@media(orientation:portrait){
+ .touch.pc #streets{right:var(--rt);top:calc(var(--tp) + 51px);width:23vw}
+ .touch.pc #routePin{top:calc(var(--tp) + 1px);font-size:12px;left:64%}
+ .touch.pc #rescueHUD .driveStats{max-width:48%}
+ .touch.pc #dispatchHint{bottom:calc(var(--bt) + 215px);max-width:80%}
+ .touch.pc #generator{width:77%}
+}
+@media(max-height:520px){
+ #handoff{top:43%;padding:.85em 1.3em;gap:.43em;width:min(70vw,37em);font-size:12px}
+ #handoff p{padding:.69em 0}
+ .touch.pc #rescueHUD{font-size:12px}
+ .touch.pc #rescueHUD .driveStats h2{font-size:1.67em}
+ .touch.pc #rescueHUD .driveStats{max-width:37%}
+}
+#orders .wishFoot svg{width:1.24em;height:1.24em;vertical-align:middle}
+@media(orientation:landscape){body.touch.pc .wheel{grid-template-columns:repeat(6,1fr)}}
+#ascentHUD{background:linear-gradient(180deg,#02081985,transparent 23%,transparent 67%,#02081875);text-shadow:0 2px 5px #02051d;color:var(--paper);font-size:var(--display);pointer-events:none}
+#flightDesk{position:absolute;top:var(--pad);left:var(--rim);width:max-content;max-width:40%;display:grid;gap:.46em}
+#flightLabel{font:500 1.08em var(--number)}
+#flightElapsed{font:500 2.8em/1 var(--number);letter-spacing:-.035em}
+#pilotTask{font:500 1.31em var(--ui);margin:0}
+#pilotChain{display:flex;gap:.3em;width:9.2em}
+#pilotChain i{background:#778a96;height:.32em;flex:1}
+#pilotChain .hit{background:#75f7e5}
+#pilotChain .now{background:#ffb969}
+#pilotChain .skip{background:#5c656b}
+#engineDial,#attitude,#flightResults{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+#engineDial{width:min(32em,48vw);background:repeating-linear-gradient(90deg,#b2cdd122 0 1px,#111d2300 1px 5%),#031522d6;border-block:1px solid #97adb7;box-shadow:0 0 0 .55em #06142786;height:1.6em}
+#engineDial i,#engineDial b{position:absolute;height:100%;width:31%;background:#50eacb99;border-inline:2px solid #81f0da}
+#engineDial b{width:4px;background:#fff4b2;box-shadow:0 0 8px #1c0516;top:-.48em;height:calc(100% + .96em);border:none}
+#attitude{--radius:5.25vmin;--aqua:#a3f7ec;width:calc(var(--radius)*2);height:calc(var(--radius)*2)}
+#attitude div,#attitude b{position:absolute;inset:0;border-radius:50%;border:2px solid var(--aqua);box-shadow:0 0 12px #041826c4,inset 0 0 18px #03121d89}
+#attitude b{border:none;inset:-8px;box-shadow:none;background:conic-gradient(var(--aqua) var(--progress),#0006 var(--progress));mask:radial-gradient(closest-side,transparent calc(100% - 5px),#000 calc(100% - 4px))}
+#attitude:after,#attitude:before{position:absolute;content:"";left:50%;top:50%;width:calc(100% + 4.5vmin);border-inline:1.72vmin solid var(--aqua);height:2px;transform:translate(-50%,-50%);filter:drop-shadow(0 2px 1px #00182b)}
+#attitude:before{transform:translate(-50%,-50%) rotate(90deg)}
+#courseDot{position:absolute;left:50%;top:50%;width:clamp(12px,2vmin,22px);aspect-ratio:1;border-radius:50%;background:#ff8031;border:2px solid #ffedb9;box-shadow:0 0 0 2px #371606,0 0 16px #ff6829;translate:-50% -50%}
+#attitude.holding div{background:#34d6c04d}
+#attitude.locked #courseDot{background:#bdf9f2;border-color:#fff;box-shadow:0 0 6px #0008}
+#flightOrder{position:absolute;left:50%;top:var(--pad);transform:translateX(-50%);text-align:center;width:max-content;max-width:64%;font-size:1.08em}
+#pilotResult{background:#081429dc;line-height:1.68;padding:.2em .68em;color:#fde7bd}
+#commandLine{font-weight:550;margin-top:.5em;padding:.48em 1.1em;border-bottom:2px solid #ffb562;background:#051427e8}
+#commandLine.lit{border-color:#90ffdf;background:#093636ee}
+#flightResults{display:flex;gap:.72em;flex-direction:column;align-items:center;text-align:center;width:max-content;max-width:85%;padding:1.52em 2em;background:linear-gradient(90deg,#061423e8,#00101ed4);border-top:2px solid #85f0e3}
+#flightResults small{font-size:1.13em;color:#ffbc76}
+#flightResults strong{font:500 2em var(--number)}
+.touch.pc #ascentHUD{font-size:13px}
+.touch.pc #flightDesk{left:var(--lt);top:var(--tp);gap:.29em;max-width:57%}
+.touch.pc #flightOrder{top:var(--tp);max-width:50%;font-size:1em}
+@media(max-height:520px){
+ .touch.pc #ascentHUD{font-size:12px}
+ .touch.pc #flightElapsed{font-size:2em}
+ .touch.pc #pilotTask{font-size:1.11em}
+ .touch.pc #flightOrder{top:var(--tp);max-width:41%}
+}
+@media(orientation:portrait){
+ .touch.pc #flightOrder{top:auto;bottom:29%;max-width:85%}
+ .touch.pc #engineDial{width:76vw}
+}
+#yardStats{position:absolute;top:var(--pad);right:var(--rim);max-width:44%;padding:.73em 1.1em;background:#021327ba;border-right:2px solid #f3b373;color:#ffde9c;font-size:1.04em;text-align:right}
+#evaHUD.sealing .driveStats{max-width:31%}
+#evaHUD.sealing #evaAction{bottom:calc(var(--pad) + 2.7em)}
+#evaHUD.complete #yardStats{color:#a4ffea;border-color:#a4ffea}
+#evaHUD.complete .driveStats{background:#06182bbb;padding:1em 1.43em}
+#touchControls .channel{min-height:42px;min-width:49px;width:auto;height:auto;left:calc(var(--lt) + clamp(99px,23vh,134px) + .91em);right:auto;padding:.75em .9em;bottom:calc(var(--base) + 49px);border-radius:3px;border-color:#ffbe84}
+#touchControls .ringTurn{font:500 27px var(--ui)}
+.touch.pc #yardStats{top:var(--tp);right:calc(var(--rt) + 48px);font-size:12px;padding:.51em .62em;max-width:38%;line-height:1.38}
+.touch.pc #evaHUD .driveStats{max-width:41%}
+.touch.pc #evaHUD.sealing #evaAction{bottom:calc(var(--bt) + 12px);max-width:45%;font-size:12px}
+@media(orientation:portrait){
+ .touch.pc #yardStats{right:var(--rt);max-width:88%;top:calc(var(--tp) + 103px);font-size:12px}
+ .touch.pc #evaHUD .driveStats{max-width:75%}
+ .touch.pc #evaHUD.sealing #evaAction{bottom:calc(var(--bt) + 208px);max-width:89%}
+ #touchControls .channel{left:var(--lt);bottom:calc(var(--base) + 47px)}
+ #touchControls[data-mode=eva]:not(.coupling) .channel{bottom:var(--bt);left:calc(var(--lt) + 22%)}
+ body.touch.pc #evaHUD:not(.sealing) #evaAction{bottom:calc(var(--bt) + 103px + var(--btn,54px)*3);max-width:89%}
+}
+@media(max-height:480px){
+ .touch.pc #evaHUD .driveStats h2{font-size:1.51em}
+ .touch.pc #evaHUD .driveStats{max-width:32%}
+ .touch.pc #evaHUD.sealing #evaAction{max-width:43%;bottom:calc(var(--bt) + 6px)}
+}
+#evaHUD.hasCell #yardStats{top:calc(var(--pad) + 2.2em)}
+.touch.pc #evaHUD.hasCell #yardStats{top:calc(var(--tp) + 2.3em)}
+@media(orientation:portrait){
+ .touch.pc #evaHUD.hasCell #yardStats{top:calc(var(--tp) + 103px)}
+}
+body:has(#evaHUD.sealing:not([hidden])) #toast{opacity:0}
+
+

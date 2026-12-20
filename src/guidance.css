@@ -1,0 +1,131 @@
+/* On-foot instructions. Keep a single verb in the interaction zone. */
+#helpNow,#guideCue,#breadcrumb{position:absolute}
+#helpNow{z-index:2;right:var(--rim);top:var(--pad);margin-top:-.4em;min-height:2.51em;display:flex;align-items:center;gap:.47em;padding:.24em .72em .24em .39em;font-weight:530;background:#091a27a8;color:#dcecf1;border:1px solid #d3e6ef36;border-radius:3px}
+#helpNow:hover{background:#0e2537}
+#helpNow kbd{height:1.66em;font-size:.94em;background:#eff3f1;color:#0f1d29;border:0;text-shadow:none}
+body.instruments #helpNow,body.quiet #hud :is(#guideCue,#helpNow,#breadcrumb){display:none}
+#guideCue{z-index:2;left:50%;bottom:10.8%;transform:translateX(-50%);display:flex;gap:.8em;align-items:center;justify-content:center;max-width:46%;width:max-content;background:linear-gradient(100deg,#060e1bf2,#091929e8);border:1px solid #c6daed45;border-bottom:2px solid #ff9c57;padding:.55em 1.12em .56em .56em;color:#fff;font:500 clamp(16px,1.25vw,26px)/1.36 var(--ui);letter-spacing:.04em;border-radius:4px}
+#guideCue.ready{border-bottom-color:#89ede0}
+#guideCue kbd,.moreNow kbd{display:grid;background:#ffb375;color:#1c2021;border:1px solid #ffd0a8;box-shadow:0 3px 0 #a24a22;min-width:2.28em;height:2.07em;font-size:1em;padding:0 .48em .03em;text-shadow:none}
+#guideCue.ready kbd{background:#92efe2;border-color:#c1fff6;box-shadow:0 3px 0 #257b81}
+#guideCue:hover{background:#0a2e43}
+body.learning.pc #hud #task{left:var(--rim);bottom:calc(var(--pad) + 2.5em);width:min(30vw,29em);top:auto;pointer-events:auto;z-index:1}
+body.learning.pc #hud #task .lesson{position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:center;padding:.88em 1.11em .98em 1.27em;border-left:3px solid #ffac62;background:linear-gradient(112deg,#051322ed 0%,#061424ba 67%,#06142463 100%);line-height:1.52;font-size:clamp(14px,1.08vw,22px);gap:.24em;color:#f9f5ed}
+body.learning.pc #hud #task .lesson small{font-size:.84em;color:#ffc187;letter-spacing:.14em;font-weight:540}
+body.learning.pc #hud #task .lesson b{font-weight:560;font-size:1.31em;line-height:1.24;letter-spacing:.03em}
+body.learning.pc #hud #task .lesson .lessonWhy{color:#daebf8;font-size:.94em}
+body.learning.pc #hud #task .lesson .lessonTouch{display:none}
+body.learning.pc.prologue #hud #task{top:var(--pad);bottom:auto;width:clamp(328px,28vw,550px)}
+body.learning.pc.prologue #hud #task .lesson{gap:.48em}
+body.learning.pc #hud #task .lesson .checkpoints{display:flex;gap:.47em;margin-top:.46em}
+#task .checkpoints em{flex:1 1 auto;letter-spacing:.017em;font-size:.82em;font-weight:500;font-style:normal;color:#c6cfd6;border-top:2px solid #adbcca7a;padding-top:.31em}
+#task .checkpoints em.done{color:#9deeeb;border-color:#80eedd}
+#task .checkpoints em.now{color:#ffc389;border-color:#ffab5d}
+body.learning.pc #hud #fieldInfo{bottom:var(--pad);font-size:1em;left:var(--rim);color:#ffddab;text-shadow:0 1px 3px #000}
+body.learning.pc.prologue #hud #fieldInfo{display:none}
+body.learning.pc #hud #contextHint,body.learning.pc #hud #statusLine,body.learning.pc #hud #interact,body.learning.pc #orders .orderHint{display:none}
+body.learning.pc #hud #waypoint{pointer-events:none}
+body.learning.pc #hud #waypoint span{background:#081827d9;padding:.38em .67em;font-size:1.03em;border-radius:3px;bottom:calc(100% + .81em);white-space:normal;width:max-content;max-width:16.7em}
+body.learning.pc #hud #waypoint i{outline:1px solid #06101db0;outline-offset:3px}
+body.learning.pc #hud #waypoint.edge i{width:1.51em;height:1.57em}
+body.learning.pc #wire{width:32%;top:var(--pad)}
+body.learning.pc #wire span{padding:.31em 1.25em;background:linear-gradient(90deg,#04111dd9,#04111d96)}
+body.learning.pc #clock{top:calc(var(--pad) + 4em)}
+body.learning.pc #hud #orders{top:calc(var(--pad) + 7.25em)}
+body.learning.pc #hud #orders:has(.workbar){top:calc(var(--pad) + 3.9em)}
+body.learning.pc #hud #clock:not(:empty)~#fieldUI #orders,body.learning.pc #hud:has(#clock:not(:empty)) #orders{top:calc(var(--pad) + 6.84em)}
+#breadcrumb{inset:0;pointer-events:none}
+#breadcrumb i{position:absolute;width:clamp(34px,3.7vw,88px);height:clamp(15px,1.3vw,30px);background:#ffa353;clip-path:polygon(0 66%,50% 0,100% 66%,100% 98%,50% 38%,0 98%)}
+#breadcrumb i:nth-child(2n){animation-delay:-.45s}
+#breadcrumb i:nth-child(3n){animation-delay:-.91s}
+body.pc.learning:not(.touch) #clock{position:absolute;top:calc(var(--pad) + 3.26em)}
+@keyframes guideBlink{0%,100%{box-shadow:0 0 0 2px #ffce90,0 0 0 6px #ffab531f}55%{box-shadow:0 0 0 2px #fff7c2,0 0 0 10px #ffb75f4d}}
+@keyframes guideTrail{0%,100%{opacity:.92}50%{opacity:.42}}
+@keyframes guidePush{0%,12%,100%{translate:0 0}51%,75%{translate:0 -24px}}
+body.touch.pc #touchControls .teachControl{border-color:#fff9df!important;outline:2px solid #ffc771;outline-offset:2px;background-color:#794426bf}
+body.touch.pc #touchControls #stick.teachControl{background-color:#193647b5}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.stillHUD) #breadcrumb i{animation:guideTrail 1.33s ease-in-out infinite}
+ body.touch.pc:not(.stillHUD) #touchControls .teachControl{animation:guideBlink 1.6s ease-in-out infinite}
+ body.touch.pc:not(.stillHUD) #touchControls #stick.teachControl:not(.steering)>div{animation:guidePush 1.63s ease-in-out infinite}
+}
+#panel[data-page=help] .body{line-height:1.57}
+#panel[data-page=help] header{padding-block:1.1em}
+.lessonNow{background:linear-gradient(118deg,#122e42e6,#0a202eaa);border-left:3px solid #ffb270;padding:1em 1.31em;display:grid;gap:.44em}
+.lessonNow small{color:#ffc48f;letter-spacing:.14em}
+.lessonNow p,#panel .lessonNote{color:#d7e4ee;font-size:.97em}
+.lessonNow .moreNow{display:flex;align-items:center;gap:.77em;color:#ffcb95;margin-top:.5em;min-height:42px}
+.lessonNow .moreNow svg{width:1.4em;height:1.4em}
+#panel .lessonNote{margin:1em 0 1.6em;padding-bottom:1em;border-bottom:1px solid #d1e5f428}
+.journey{list-style:none;margin:0 0 1em;padding:0}
+.journey li{display:flex;gap:1em;padding:.81em 0}
+.journey li>i{font:550 1.13em var(--number);color:#ffc278;margin-top:.18em;min-width:1.4em}
+.journey li b{font-weight:550}
+.journey li p{color:#c4d5df;font-size:.94em;line-height:1.62;margin-top:.22em}
+.journey li.passed>i{color:#91efe1}
+#cityHUD #cityModes :is(.planHelp,.planPause){min-width:39px;padding:.52em;display:grid;place-items:center}
+#cityHUD #cityModes .planPause{display:none}
+body.touch #cityHUD #cityModes .planPause{display:grid}
+@media(max-width:1080px){
+ #guideCue{bottom:7%;max-width:34%;font-size:15px;gap:.55em}
+ body.learning.pc #hud #task .lesson{font-size:13px}
+}
+body.touch.pc #hud #helpNow{right:calc(var(--rt) + 46px);top:var(--tp);margin:0;min-height:39px;text-align:center;padding:.32em .68em}
+body.touch.pc #hud #helpNow kbd{display:none}
+body.touch.pc #hud #helpNow span{font-size:12.5px}
+body.touch.pc.learning #hud #task,body.touch.pc.learning.prologue #hud #task{top:var(--tp);width:33vw;max-width:33vw;left:var(--lt);bottom:auto}
+body.touch.pc.learning:not(.prologue) #hud #task{top:calc(var(--tp) + 4.14em)}
+body.touch.pc.learning #hud #task .lesson{font-size:12px;line-height:1.36;gap:.28em;padding:.49em .73em .58em .76em}
+body.touch.pc.learning #hud #task .lesson small{font-size:.9em}
+body.touch.pc.learning #hud #task .lesson b{font-size:1.19em}
+body.touch.pc.learning #hud #task .lesson .lessonTouch{display:block;font-size:1.06em;color:#9cf6ea}
+body.touch.pc.learning #hud #task .lesson :is(.checkpoints,.lessonWhy){display:none}
+body.touch.pc.learning #hud #orders{top:calc(var(--tp) + 46px)!important;right:var(--rt);width:29%;max-width:29%}
+body.touch.pc.learning #hud #orders .wishFoot{display:none}
+body.touch.pc.learning #hud #clock{right:calc(var(--rt) + 114px);top:var(--tp);max-width:20vw}
+body.touch.pc.learning #hud #waypoint span{font-size:12px;max-width:9.5em}
+body.touch.pc.learning #hud #skillCards{bottom:calc(var(--bt) + 132px);top:auto;max-width:33%}
+@media(orientation:portrait){
+ body.touch.pc.learning #hud #task,body.touch.pc.learning.prologue #hud #task{top:calc(var(--tp) + 48px);width:calc(100% - var(--lt) - var(--rt));max-width:none}
+ body.touch.pc.learning #hud #task .lesson{font-size:13px;padding:.64em 1em;gap:.27em}
+ body.touch.pc.learning.prologue #hud #task .lesson :is(.checkpoints,.lessonWhy){display:flex}
+ body.touch.pc.learning #hud #task .lesson .checkpoints em{font-size:.91em}
+ body.touch.pc.learning #hud #orders{top:calc(var(--tp) + 153px)!important;max-width:74%;width:74%}
+ body.touch.pc.learning #hud #wire{display:none}
+ body.touch.pc.learning #hud #clock{top:auto;bottom:calc(var(--bt) + 192px);max-width:47vw;right:var(--rt)}
+ body.touch.pc.learning #hud #skillCards{left:var(--lt);bottom:calc(var(--bt) + 202px);max-width:94%}
+}
+@media(max-height:425px) and (orientation:landscape){
+ body.touch.pc.learning #hud #task .lesson small{display:none}
+ body.touch.pc.learning #hud #task .lesson{font-size:12px}
+ body.touch.pc.learning #hud #skillCards{max-width:35%;bottom:calc(var(--bt) + 111px)}
+ body.touch.pc.learning #hud #wire{display:none}
+ body.touch.pc.learning #hud #waypoint.edge span{bottom:calc(100% + .35em)}
+}
+body.pc.learning #hud #task button.callOffer{display:flex;align-items:center;gap:.56em;margin-top:.18em;width:max-content;max-width:100%;padding:.56em 1.25em .56em .89em;color:#ffe4bf;background:#051a2ad4;font-size:.92em;line-height:1.38;min-height:36px}
+body.pc.learning #hud #task .callOffer svg{width:1.11em;height:1.11em;position:static}
+body.pc.learning #hud #task .callOffer:hover{background:#193652}
+#buildMark{position:absolute;z-index:1;pointer-events:none;transform:translate(-50%,-50%);display:grid;place-items:center;width:clamp(22px,4.47vh,63px);aspect-ratio:1;color:white;background:#0b2633a1;border:2px solid #b0fff6;box-shadow:0 0 0 4px #07343778;border-radius:50%;font-size:clamp(18px,3.5vh,49px);font-weight:400;line-height:1}
+#buildMark span{display:block;line-height:1;translate:0 -.03em;text-shadow:none}
+#buildMark small{position:absolute;top:-2.34em;font-weight:550;background:#071d2ce8;padding:.39em .67em .42em;white-space:nowrap;color:#d9fff8;font-size:clamp(12px,1.68vh,24px)}
+#buildMark.waiting {background:#35190fb3;border-color:#ffb472}
+#buildMark.waiting small{color:#ffbb89}
+body:not(.stillHUD) #buildMark{animation:guideBlink 2s infinite}
+@media(prefers-reduced-motion:reduce){body #buildMark{animation:none!important}}
+@media(max-height:520px){
+ body.touch.pc.learning #hud #task button.callOffer{min-height:33px;padding:.18em .55em}
+ #cityHUD #cityModes :is(.planHelp,.planPause){min-width:36px;padding:.16em}
+}
+@media(orientation:portrait){
+ body.touch.pc.learning #hud:has(.callOffer) #orders{top:calc(var(--tp) + 188px)!important}
+ #cityHUD #cityModes .planHelp{display:none}
+}
+@media(orientation:landscape) and (max-width:745px){#cityHUD #cityModes .planHelp{display:none}}
+body.touch.pc.learning #hud #task button.lesson.teachControl{outline:1.5px solid #ffbb7f;outline-offset:0;background:linear-gradient(90deg,#492610ed,#071627dc)}
+body.touch.pc.learning #hud #task button.lesson.teachControl:after{content:'›';position:absolute;right:.45em;top:50%;transform:translateY(-50%);font:500 1.8em var(--ui);color:#ffbb7f}
+body.touch.pc.learning #hud #task button.lesson.teachControl{padding-right:2em}
+body.touch.pc.learning #hud #task button.lesson.teachControl .lessonTouch{color:#ffcd90}
+#cityHUD.enough #cityGoal{border-color:#7fe5d3}
+#cityHUD.enough #cityGoal b{color:#92f6de}
+#cityHUD.enough [data-act=plan-exit]{color:#bff9ea;box-shadow:inset 0 0 0 1px #8affe4;background:#073735ec}
+#panel[data-page=help] .rowbtn svg{width:1.25em;height:1.25em;display:none}

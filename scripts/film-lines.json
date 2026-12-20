@@ -1,0 +1,200 @@
+[
+  [
+    "call",
+    "Pad Seven, can you hear me?",
+    "第7発射台、聞こえますか？",
+    "七號臺，聽得到我嗎？"
+  ],
+  [
+    "earth",
+    "8.2 billion people still need a way off Earth.",
+    "地球にはまだ82億人が残っている。",
+    "地球上還有 82 億人等著撤離。"
+  ],
+  [
+    "seat",
+    "Our first flight has just one seat.",
+    "だが、最初の便には一席しかない。",
+    "但第一班只有一個座位。"
+  ],
+  [
+    "go",
+    "I’ll go first.",
+    "私が行く。",
+    "我先去。"
+  ],
+  [
+    "go",
+    "I’m an engineer.",
+    "エンジニアだから、",
+    "我是工程師"
+  ],
+  [
+    "go",
+    "I’ll get the oxygen running.",
+    "酸素を出せるようにして",
+    "我去啟動製氧機"
+  ],
+  [
+    "go",
+    "I’ll wait for you.",
+    "待ってるね。",
+    "等你們。"
+  ],
+  [
+    "approved",
+    "Cleared for launch. Safe travels.",
+    "発射を許可する。無事でな。",
+    "准許升空。一路平安。"
+  ],
+  [
+    "next",
+    "Can we take more on the next flight?",
+    "次はもう少し乗せられそう？",
+    "下一班能多載幾個人嗎？"
+  ],
+  [
+    "rover",
+    "Take the rover out for ore.",
+    "探査車で鉱石を探そう。",
+    "開車去找礦"
+  ],
+  [
+    "rover",
+    "We need a new nozzle.",
+    "ノズルを交換するんだ。",
+    "得換個新噴嘴。"
+  ],
+  [
+    "drill",
+    "Aim at the glint.",
+    "光っている所を狙え。",
+    "瞄準那道光。"
+  ],
+  [
+    "drill",
+    "Drill!",
+    "掘れ！",
+    "開鑽！"
+  ],
+  [
+    "upgrade",
+    "New nozzle’s in.",
+    "ノズル、交換したよ。",
+    "新噴嘴裝好了"
+  ],
+  [
+    "upgrade",
+    "We can take 15 this time!",
+    "今度は15人乗れる！",
+    "這班能載 15 個人！"
+  ],
+  [
+    "blackout",
+    "Pad Seven! We’ve lost power!",
+    "第7発射台！ 停電です！",
+    "七號臺！這裡停電了！"
+  ],
+  [
+    "power",
+    "Convoy, hold here.",
+    "車列はそこで待機。",
+    "車隊先別動。"
+  ],
+  [
+    "power",
+    "I’ll get the power back on.",
+    "変電所で電源を戻す。",
+    "我去變電所恢復供電。"
+  ],
+  [
+    "wait",
+    "Wait! One more truck back there!",
+    "待って！ 後ろにもう一台！",
+    "等等！後面還有一輛車！"
+  ],
+  [
+    "follow",
+    "I see you. Stay close!",
+    "見えた。ついてこい！",
+    "看到了，跟緊我！"
+  ],
+  [
+    "pilot",
+    "Ignition!",
+    "点火！",
+    "點火！"
+  ],
+  [
+    "pilot",
+    "Correct course. Hold steady!",
+    "軌道修正。そのまま！",
+    "修正航向，穩住！"
+  ],
+  [
+    "handover",
+    "Station, she’s all yours.",
+    "軌道ステーション、あとは頼む。",
+    "軌道站，交給你了。"
+  ],
+  [
+    "station",
+    "Copy. Satellite recovered.",
+    "了解。衛星を回収した。",
+    "收到，衛星已回收。"
+  ],
+  [
+    "station",
+    "Coupling locked.",
+    "接続部、固定完了。",
+    "接頭已鎖緊。"
+  ],
+  [
+    "station",
+    "Cargo module docked.",
+    "貨物船の接続を確認。",
+    "貨艙對接完成。"
+  ],
+  [
+    "dock",
+    "We can launch the next one early.",
+    "次の便は早く出せそうだ。",
+    "下一班能提早出發了。"
+  ],
+  [
+    "light",
+    "Pad Seven, can you see that light?",
+    "第7発射台、あの明かりが見える？",
+    "七號臺，看得到那盞燈嗎？"
+  ],
+  [
+    "road",
+    "All we had here was a road.",
+    "あの頃、ここには道が一本あっただけ。",
+    "那時候，這裡只有一條路。"
+  ],
+  [
+    "road",
+    "Now there are homes on both sides.",
+    "今は両側に、みんなの家が並んでる。",
+    "現在，路兩旁都住滿人了。"
+  ],
+  [
+    "one",
+    "One person left on Earth.",
+    "地球に残っているのは、あと一人。",
+    "地球上，還剩一個人。"
+  ],
+  [
+    "home",
+    "Commander…",
+    "司令官……",
+    "指揮官……"
+  ],
+  [
+    "home",
+    "Time to come home.",
+    "もう帰っておいで。",
+    "該你回家了。"
+  ]
+]

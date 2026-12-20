@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 617,
+    "voice": {
+      "text": "新喷口装好了，这趟能带十五个人。",
+      "speaker": "Vivian",
+      "instruct": "温柔、清澈的普通话女声，像真实的电影对白。平静地告诉搭档一个好消息，略带笑意，音量适中，连贯自然。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 3.5749,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

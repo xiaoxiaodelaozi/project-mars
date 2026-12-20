@@ -1,0 +1,22 @@
+#panel .chooseLocale{padding-block:.92em;font-size:1.18em}
+#panel .chooseLocale.current{color:#ffb978}
+.translatedLogo{font:800 min(8vw,13vh)/.98 var(--ui);display:block;letter-spacing:.035em;color:#fff5e6;white-space:nowrap}
+html:not(:lang(zh-CN)) h1 svg{display:none}
+:lang(en) .enTitle{display:none}
+:lang(en) .translatedLogo{font:850 min(6.35vw,10vh)/.94 var(--number);letter-spacing:.032em}
+:lang(en) .translatedLogo b{font-size:1.54em;color:#ff9c66;font-weight:760}
+:lang(en) :is(#panel h2,.actions button,.actions small,.wheelMid,.setting,.resource,#railAdvice){letter-spacing:.012em}
+:lang(en) #task button{font-size:.93em}
+:lang(en) .wheel button{font-size:.84em}
+:lang(en) .slot span{letter-spacing:0;font-size:.95em}
+:lang(en) .missionNav button{gap:.67em;font-size:.92em}
+:lang(en) #fieldInfo{font-size:.82em}
+:lang(en) #panel .money{gap:.76em}
+:lang(en) #panel .tabs button{gap:.26em}
+:lang(en) #talentDetail div{gap:.77em}
+:lang(en) .treeGuide{letter-spacing:0}
+:lang(en) .atlas{grid-template-columns:26% 1fr}
+:lang(en) #panel .decision{letter-spacing:0}
+:lang(en) #panel .decision small{font-size:.84em}
+:lang(en) .hud .resource{letter-spacing:0}
+@media (min-width:901px){:lang(en) #panel:not([data-page=wheel],[data-page=journal],[data-page=talent],[data-page=letter],[data-page=result]){width:clamp(542px,46vw,940px)}}

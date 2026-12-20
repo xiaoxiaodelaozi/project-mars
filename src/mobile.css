@@ -1,0 +1,129 @@
+/* Touch edition and narrow windows */
+:root{--lt:max(env(safe-area-inset-left),16px);--tp:max(env(safe-area-inset-top),15px);--rt:max(env(safe-area-inset-right),16px);--bt:max(env(safe-area-inset-bottom),14px)}
+:is(.touch,.lite) #world,.touch #hud,.touch #stick{touch-action:none}
+body.touch #keys{display:none}
+.touch #stick{pointer-events:auto;position:absolute;display:grid;place-items:center;bottom:calc(79px + var(--bt));left:var(--lt);border:1px solid #d4f3ff73;background:#07182970;box-shadow:inset 0 0 0 10px #07172931;width:clamp(92px,25vw,131px);aspect-ratio:1;border-radius:50%}
+#stick div{width:44%;height:44%;border:1px solid #dbf1ffad;border-radius:100%;box-shadow:0 2px 8px #02102c50;background:#c1e3ff66}
+.touch #interact{left:auto;transform:none;right:var(--rt);bottom:calc(80px + var(--bt));min-width:118px;max-width:58%;text-align:right}
+.touch #interact button{min-height:49px;padding:.79em 1.22em;font-size:15px;box-shadow:0 3px 15px #0314224d}
+.touch #interact kbd,.touch #dock sup{display:none}
+.touch #interact small{font-size:12px}
+.touch #dock{position:absolute;left:var(--lt);right:var(--rt);bottom:var(--bt);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;background:#061729c4;border-top:1px solid #bcddf64d;padding:2px 0;max-width:570px;margin:auto}
+.touch #dock button{font-size:13px;min-height:51px;height:4.48em;min-width:0;flex-direction:column;gap:.28em}
+.touch #dock svg{width:1.45em;height:1.45em}
+.touch #tools button{width:38px;height:38px}
+.touch #tools{gap:6px;right:var(--rt);top:var(--tp)}
+.touch #panel button{min-height:42px}
+.touch #panel input[type=range]{min-height:34px}
+@media (max-width:960px),(max-height:550px){
+ #panel{--gut:22px;margin:0 auto;width:min(550px,94vw);max-height:92vh}
+ #panel header{padding-block:.87em .74em}
+ #panel .body{padding-block:1.1em 1.24em}
+ #panel .tabs{padding-block:.23em}
+ #panel .x{height:36px;width:36px}
+ #panel header h2{font-size:1.56em}
+ #panel .setting{padding:.5em 0}
+ #panel[data-page=pause]{min-width:336px}
+ #toast{font-size:13px;max-width:min(83%,480px)}
+ .touch #overview,body:not(.ops) #overview{left:var(--lt);top:var(--tp);font-size:12px;gap:1em}
+ .touch #leftCount,body:not(.ops) #leftCount{font-size:24px}
+ .touch #task,body:not(.ops) #task{max-width:240px}
+ .touch #clock,body:not(.ops) #clock{top:calc(var(--tp) + 3.5em);right:var(--rt);font-size:12px}
+ .touch #resources,body:not(.ops) #resources{right:calc(124px + var(--rt));left:auto;transform:none;top:var(--tp);font-size:12px}
+ .touch #wire,body:not(.ops) #wire{top:calc(56px + var(--tp));max-width:45%;font-size:12px}
+ #message{font-size:18px}
+}
+@media(max-width:720px) and (orientation:portrait){
+ #title{background:linear-gradient(0deg,#041021 0%,#0a1829ef 14%,#051321a6 32%,transparent 65%),linear-gradient(180deg,#041223cf,transparent 24%)}
+ .hero{position:absolute;inset:calc(4.4% + var(--tp)) var(--rt) calc(7% + var(--bt)) var(--lt);width:auto;display:flex;flex-direction:column;justify-content:space-between;align-items:center;transform:none;font-size:clamp(15px,2.2vh,23px)}
+ .wordmark{width:min(76vw,40vh,400px)}
+ .enTitle{font-size:.72em;margin-top:.84em}
+ .actions{font-size:1em;gap:.36em;width:min(62vw,315px);margin:0 auto 1.56em;padding:0 0 0 1.28em}
+ .actions button{font-size:1.02em;min-height:44px;color:#e9f0fb}
+ :lang(en) .translatedLogo{font:700 min(9vw,4.5vh)/.98 var(--number);display:flex;align-items:baseline;justify-content:center;gap:.37em}
+ html:not(:lang(zh-CN)):not(:lang(en)) .translatedLogo{font-size:min(14vw,9vh);text-align:center}
+ :lang(en) .translatedLogo b{font-size:1.22em}
+ :lang(en) .translatedLogo br{display:none}
+ #localeMenu{bottom:var(--bt);right:var(--rt);min-height:43px;font-size:14px;padding-right:0;letter-spacing:.01em}
+ #edition{left:var(--lt);bottom:calc(10px + var(--bt));font-size:12px;gap:.52em;max-width:54%;letter-spacing:0;align-items:flex-start}
+ #edition i,#editionLabel{display:none}
+ #overview,body:not(.ops) #overview,.touch #overview{width:calc(100% - var(--lt) - var(--rt));display:contents}
+ #population{position:absolute;left:var(--lt);top:var(--tp);font-size:12px}
+ #population #leftCount,body:not(.ops) #leftCount{font-size:22px;margin:.22em 0}
+ #population .pops{gap:1.08em;font-size:11px}
+ #population .pops span{gap:.3em}
+ #tools{right:var(--rt);top:var(--tp);gap:.4em}
+ .touch #tools button{width:36px;height:36px}
+ .touch #clock,body:not(.ops) #clock{top:calc(43px + var(--tp));font-size:11px}
+ .touch #resources,body:not(.ops) #resources{left:var(--lt);top:calc(78px + var(--tp));right:auto;display:flex;font-size:11px;gap:0;padding:.28em .39em;background:#0514226b}
+ .touch .resource,body:not(.ops) .resource{display:flex;justify-content:center;padding:0 .72em;flex-direction:column;flex:1}
+ .resource small{font-size:10px}
+ .touch #task,body:not(.ops) #task{position:absolute;left:var(--lt);top:calc(126px + var(--tp));width:calc(100% - var(--lt) - var(--rt));max-width:340px;font-size:12px}
+ #task button{padding:.37em .86em;font-size:1em}
+ #task b{display:block}
+ .touch #wire,body:not(.ops) #wire{width:94vw;max-width:94vw;top:auto;bottom:calc(203px + var(--bt));font-size:12px}
+ .touch #wire span{padding:.5em 1.08em}
+ #toast{top:28%;width:max-content;max-width:91vw;padding:.72em 1em}
+ #shade{background:#041123a8}
+ #panel,#panel:is([data-page=pause],[data-page=letter],[data-page=result]){width:100%;min-width:0;--gut:clamp(13px,4.4vw,23px);font-size:14px;margin:0;border:none;max-height:calc(100% - var(--tp) - var(--bt))}
+ #panel .offer{gap:.7em}
+ #panel .tabs{gap:.14em}
+ #panel .tabs button{flex-direction:column;justify-content:center;font-size:12px}
+ #panel .tabs svg{width:1.54em;height:1.54em}
+ #panel .wallet{gap:.15em}
+ #panel .money{gap:.66em;font-size:12px}
+ #panel .smallbtn{min-width:4em;padding:.45em .77em}
+ #panel .setting{font-size:1em}
+ #panel .body{padding-bottom:max(23px,var(--bt))}
+ #panel input[type=range]{min-width:125px}
+ #panel .choice{min-height:82px}
+ #panel .score{font-size:2.57em}
+ #panel[data-page=pause]{padding-left:7vw}
+ #panel[data-page=pause] .rowbtn,#panel[data-page=pause] .primary{min-height:52px}
+ .touch #dock button{font-size:12px}
+ .touch #stick{bottom:calc(70px + var(--bt))}
+ .touch #interact{bottom:calc(71px + var(--bt))}
+ #keys{display:none}
+ #cinema #message{font-size:16px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #title{background:linear-gradient(90deg,#061528eb,transparent 71%)}
+ .hero{left:8%;top:46%;width:min(43vw,66vh);font-size:clamp(13px,3.6vh,18px)}
+ .actions{margin-top:7vh;gap:0}
+ .actions button{padding:.26em .98em;min-height:2.42em;letter-spacing:.1em}
+ #localeMenu{bottom:var(--bt);right:var(--rt);font-size:13px}
+ #edition{bottom:3%;left:6%;font-size:11px}
+ #panel{max-height:97%;max-width:90%;font-size:13px}
+ #panel header{padding-block:.4em}
+ #panel .x{min-height:34px;width:36px}
+ #panel header h2{font-size:1.37em}
+ #panel header .label{display:none}
+ #panel .body{padding-block:.61em 1em}
+ #panel .money{font-size:11px}
+ .touch #overview,.touch #population{font-size:11px}
+ .touch #resources{font-size:11px;right:calc(var(--rt) + 116px)}
+ .resource small{display:none}
+ .touch #resources .resource{padding:0 7px}
+ .touch #tools button{width:33px;height:33px}
+ .touch #task{width:190px}
+ .touch #task button{font-size:11.4px;line-height:1.32}
+ .touch #clock{top:calc(34px + var(--tp))}
+ .touch #wire{top:auto;bottom:73px;width:38%;left:51%;font-size:11.8px}
+ .touch #wire span{padding:.44em 1em}
+ .touch #stick{width:min(28vh,109px);bottom:var(--bt);left:var(--lt)}
+ .touch #dock{left:50%;right:auto;transform:translateX(-50%);max-width:51%;width:347px;font-size:12px}
+ .touch #dock button{font-size:12px;height:47px;min-height:43px}
+ .touch #interact{right:var(--rt);bottom:var(--bt);max-width:22%;min-width:0;font-size:11px}
+ .touch #interact button{font-size:12px;min-height:44px;padding:.7em}
+ .touch #interact small{font-size:10px}
+ #toast{top:21%;font-size:12px}
+}
+@media(max-width:380px) and (orientation:portrait){
+ .touch #tools{gap:.24em}
+ .touch #tools button{width:32px;height:32px}
+ .touch #clock{font-size:10px}
+ .touch #interact button{font-size:13px}
+ .touch #wire,body:not(.ops) #wire{bottom:calc(172px + var(--bt))}
+ .touch .pops svg{display:none}
+}
+

@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 121,
+    "voice": {
+      "text": "下一班能提前走了。",
+      "speaker": "Ryan",
+      "instruct": "说标准普通话，成熟稳重的男人，深沉而温暖的中低音，语气自然，像电影里的对白。温和一笑，终于能松口气了，语气亲切，简洁。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 2.2946,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

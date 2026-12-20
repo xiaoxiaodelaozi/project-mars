@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 1211,
+    "voice": {
+      "text": "接口锁紧，货舱对接完成。",
+      "speaker": "Dylan",
+      "instruct": "年轻男航天员，专业、清晰的标准普通话。第一句干脆，稍微停顿，确认检查无误之后用轻快、自信的口吻报告成果。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 2.3747,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

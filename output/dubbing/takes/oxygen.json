@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 306,
+    "voice": {
+      "text": "我是工程师，得先去把氧气机打开。",
+      "speaker": "Vivian",
+      "instruct": "成年女性，清澈温暖的中低音，自然亲切的普通话，有真实的呼吸感。很自然地解释自己的决定。稍快、有把握，后半句带着轻轻的笑意。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 3.323,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

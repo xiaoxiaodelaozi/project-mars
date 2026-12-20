@@ -1,0 +1,25 @@
+# Reproducible source, not a copy of the developer's work directory.
+/node_modules/
+/output/
+/release/
+/mars-port07/
+/incomplete.lock
+/AGENTS.md
+.playwright-cli/
+__pycache__/
+.env
+.env.*
+.npmrc
+.pypirc
+*.log
+*.bak
+*.tmp
+*.pyc
+*.pem
+*.key
+*.safetensors
+/SteamPipe-local/
+ProjectMarsData/
+evacuation.json*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,50 @@
+﻿[Script Info]
+Title: Project Mars • Port 07
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Radio,Yu Gothic,67,&H00FAFBFF,&H0069DDFD,&H28120906,&H800C0906,-1,0,0,0,100,100,1.3,0,1,2.75,1.7,5,30,30,0,1
+Style: Credit,Yu Gothic,39,&H00D5D1C8,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,0,0,5,25,25,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.32,0:00:03.74,Radio,,0,0,0,,{\pos(960,919)\fad(65,65)\blur0.22}第7発射台、聞こえますか？
+Dialogue: 0,0:00:03.81,0:00:07.85,Radio,,0,0,0,,{\pos(960,779)\fad(65,65)\blur0.22}地球にはまだ{\1c&H77C2FF&}82億人{\1c&HFAFBFF&}が残っている。
+Dialogue: 0,0:00:07.92,0:00:11.36,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}だが、最初の便には{\1c&H77C2FF&}一席{\1c&HFAFBFF&}しかない。
+Dialogue: 0,0:00:11.43,0:00:12.59,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}私が行く。
+Dialogue: 0,0:00:12.62,0:00:14.20,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}エンジニアだから、
+Dialogue: 0,0:00:14.23,0:00:16.23,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}酸素を出せるようにして
+Dialogue: 0,0:00:16.26,0:00:17.39,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}待ってるね。
+Dialogue: 0,0:00:17.47,0:00:19.75,Radio,,0,0,0,,{\pos(960,919)\fad(65,65)\blur0.22}発射を許可する。無事でな。
+Dialogue: 0,0:00:23.70,0:00:26.31,Radio,,0,0,0,,{\pos(960,757)\fad(65,65)\blur0.22}次はもう少し乗せられそう？
+Dialogue: 0,0:00:26.63,0:00:28.32,Radio,,0,0,0,,{\pos(960,757)\fad(65,65)\blur0.22}探査車で鉱石を探そう。
+Dialogue: 0,0:00:28.35,0:00:30.12,Radio,,0,0,0,,{\pos(960,757)\fad(65,65)\blur0.22}ノズルを交換するんだ。
+Dialogue: 0,0:00:30.79,0:00:32.62,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}光っている所を狙え。
+Dialogue: 0,0:00:32.65,0:00:33.72,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}掘れ！
+Dialogue: 0,0:00:35.64,0:00:37.19,Radio,,0,0,0,,{\pos(960,752)\fad(65,65)\blur0.22}ノズル、交換したよ。
+Dialogue: 0,0:00:37.22,0:00:39.53,Radio,,0,0,0,,{\pos(960,752)\fad(65,65)\blur0.22}今度は{\1c&H77C2FF&}15人{\1c&HFAFBFF&}乗れる！
+Dialogue: 0,0:00:40.13,0:00:42.47,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}第7発射台！ 停電です！
+Dialogue: 0,0:00:42.71,0:00:44.18,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}車列はそこで待機。
+Dialogue: 0,0:00:44.21,0:00:46.02,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}変電所で電源を戻す。
+Dialogue: 0,0:00:47.83,0:00:50.03,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}待って！ 後ろにもう一台！
+Dialogue: 0,0:00:50.41,0:00:52.37,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}見えた。ついてこい！
+Dialogue: 0,0:00:52.98,0:00:54.22,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}点火！
+Dialogue: 0,0:00:54.25,0:00:56.47,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}軌道修正。そのまま！
+Dialogue: 0,0:00:58.05,0:01:00.17,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}軌道ステーション、あとは頼む。
+Dialogue: 0,0:01:00.44,0:01:03.12,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}了解。衛星を回収した。
+Dialogue: 0,0:01:03.15,0:01:05.35,Radio,,0,0,0,,{\pos(960,755)\fad(65,65)\blur0.22}接続部、固定完了。
+Dialogue: 0,0:01:05.38,0:01:07.33,Radio,,0,0,0,,{\pos(960,755)\fad(65,65)\blur0.22}貨物船の接続を確認。
+Dialogue: 0,0:01:07.40,0:01:10.01,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}次の便は早く出せそうだ。
+Dialogue: 0,0:01:10.09,0:01:13.34,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}第7発射台、あの明かりが見える？
+Dialogue: 0,0:01:13.62,0:01:17.21,Radio,,0,0,0,,{\pos(960,718)\fad(65,65)\blur0.22}あの頃、ここには道が一本あっただけ。
+Dialogue: 0,0:01:17.24,0:01:21.50,Radio,,0,0,0,,{\pos(960,914)\fad(65,65)\blur0.22}今は両側に、みんなの家が並んでる。
+Dialogue: 0,0:01:22.09,0:01:25.66,Radio,,0,0,0,,{\pos(960,750)\fad(65,65)\blur0.22}地球に残っているのは、あと{\1c&H77C2FF&}一人{\1c&HFAFBFF&}。
+Dialogue: 0,0:01:25.92,0:01:27.97,Radio,,0,0,0,,{\pos(960,836)\fad(65,65)\blur0.22}司令官……
+Dialogue: 0,0:01:28.00,0:01:30.08,Radio,,0,0,0,,{\pos(960,836)\fad(65,65)\blur0.22}もう帰っておいで。
+Dialogue: 0,0:01:30.25,0:01:33.89,Credit,,0,0,0,,{\pos(960,939)\fad(340,450)}ゲームプレイ映像　·　中国語音声はAI合成

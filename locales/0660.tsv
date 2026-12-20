@@ -1,0 +1,144 @@
+亿	×100M	億
+万	×10K	万
+限时	Timed	時間制限
+自由	Free	自由
+发射	Launch	発射
+工业	Factory	工業
+火星	Mars	火星
+能源	Power	電力
+档案	Log	記録
+升级	Upgrade	強化
+最高级	Max rank	最高レベル
+全部建成	Complete	建設完了
+已启用	Enabled	有効
+已开启	On	オン
+已关闭	Off	オフ
+回到发射台，亲手点火离开地球	Return to the pad and leave Earth under your own power.	発射台に戻り、自分で点火して地球を離れる。
+第一次点火	First launch	最初の点火
+点击点火发射，送出首名乘客	Ignite to send the first passenger to Mars.	点火して最初の乗客を送る。
+飞向火星	To Mars	火星へ
+首航已出发，等待着陆信号	Flight One is on its way. Wait for touchdown.	最初の便は飛行中。着陸を待つ。
+解锁「	Unlock 「	解放「
+研发新舰型，单次运送	Research a new ship. Capacity	新型船を開発。定員
+扩建火星基地	Expand Mars housing	火星基地を拡張
+剩余	Remaining	残り
+个床位，前往火星终端	beds. Visit Mars.	床。火星端末へ。
+自动发射	Auto-launch	自動発射
+安装无人调度，让下一班自动点火	Install auto-dispatch for the next launch.	次の便に向け自動管制を設置。
+恢复航班	Resume flights	運航再開
+启动自动发射或手动安排下一班	Enable auto-launch or dispatch a flight manually.	自動発射を有効にするか手動で次の便を出す。
+强化生产线	Improve production	生産強化
+提高合金、燃料与科研产量	Raise alloy, fuel and research output.	合金・燃料・研究の生産量を増やす。
+解锁自动扩建	Automate construction	自動建設を解放
+让无人机提前为乘客建好住所	Send drones to prepare housing in advance.	乗客のためにドローンで住居を用意する。
+最后一班航班	Final departure	最終便
+等待乘客全部到达火星	Wait for everyone to reach Mars.	全員が火星に到着するまで待つ。
+升级引擎	Improve engines	エンジン強化
+缩短每班的整备时间	Shorten turnaround time.	整備時間を短縮。
+加装客舱	Add cabins	客室増設
+每次发射多运送 25% 的基础载客量	Add 25% of base capacity per flight.	基本定員の25%分を追加。
+校准反应堆	Calibrate reactor	原子炉を調整
+对准信号，让所有生产线暂时翻倍	Align the signal to briefly double all output.	信号を合わせて一時的に全生産を倍増。
+下一阶段	Next stage	次の段階
+最终撤离	Final evacuation	最終避難
+人抵达火星	arrivals on Mars	人が火星到着
+任务档案	Mission log	任務記録
+行动暂停	Paused	一時停止
+系统设置	Settings	設定
+操作指南	Field manual	操作ガイド
+开始新行动	New mission	新規作戦
+确认重新开始	Restart mission?	最初からやり直す
+任务报告	Mission report	作戦報告
+存档管理	Save data	セーブ管理
+导入存档	Import save	読み込み
+信号校准	Signal calibration	信号調整
+生产运行中	Producing	稼働中
+号」	」	号」
+整备	Turnaround	整備
+航程 8 秒	8 s crossing	飛行8秒
+返回发射台	Return to pad	発射台に戻る
+手动点火	Manual ignition	手動点火
+可登舱	Boarding	搭乗可能
+研发「	Research 「	開発「
+单班载客	Capacity	定員
+人，需	per flight. Requires	人。必要
+人抵达（已有	arrivals (now	人到着（現在
+研发	Develop	開発
+最终舰型研制完成。请为最后一名乘客保留一枚火箭。	Final design ready. Keep one rocket for the last passenger.	最終船型が完成。最後の乗客に1機残してください。
+地区接驳与工程队	Regional routes and crews	地域連絡と工事班
+待命	Ready	待機
+无人调度	Auto-dispatch	自動管制
+资源和床位充足时自动点火。最后一班始终由你发射。	Launch when supplies and beds allow. The final flight is yours.	資材とベッドが揃えば自動発射。最後の便は手動です。
+安装	Install	設置
+引擎整备	Engine service	エンジン整備
+整备时间缩短 1 秒，最快 5 秒。	Cut turnaround by 1 s, down to 5 s.	整備を1秒短縮。最短5秒。
+扩展客舱	Extra cabins	客室拡張
+每级增加基础载客量的 25%。	Add 25% of base capacity per rank.	強化ごとに基本定員の25%を追加。
+三条生产线独立运转。升级使对应产量提升至 2.05 倍。	Three independent production lines. Each upgrade multiplies that line’s output by 2.05.	各ラインは独立稼働。強化すると生産量が2.05倍になります。
+每秒 +	per second +	毎秒 +
+调度能源	Power allocation	電力配分
+火星 ·	Mars ·	火星・
+已抵达	Arrived	到着
+在途	In flight	飛行中
+空床	Free beds	空き
+/ 总床位	/ Total	/ 総数
+新建居住区	Housing district	居住区の新設
+床	beds	床
+含氧气、水和食品配给。新舰型会提高单次扩建规模。	Includes oxygen, food and water. Larger ships allow larger expansions.	酸素、水、食料を含む。船の開発で増設規模が拡大。
+扩建	Expand	増設
+施工无人机已上线。自动发射期间，空床不足一班时自动扩建。	Construction drones online. With auto-launch on, housing expands whenever beds run low.	建設ドローン稼働中。自動発射の際、次の便のベッドが足りなければ増設します。
+施工无人机	Construction drones	建設ドローン
+开启自动发射后，自动为下一班建造住所。	Build housing for the next flight when auto-launch is on.	自動発射中、次の便の住居を建設。
+部署	Deploy	配備
+等待第一座前哨站的消息。	Awaiting word from the first outpost.	最初の前哨基地からの便りを待っています。
+切换供电优先级。选中的生产线提升 80%，其余保持基础效率。	Choose a power priority. That line gains 80% output. The others run at base efficiency.	優先ラインを80%増産。他は通常通りです。
+均衡	Balanced	均等
+反应堆校准	Reactor calibration	原子炉調整
+对准信号，获得一批物资及 35 秒双倍产量。	Align the signal for supplies and 35 s of double output.	信号を合わせて物資と35秒の生産倍増を獲得。
+增幅剩余	Boost left	残り
+校准	Tune	調整
+地核稳定器	Core stabilizer	地核安定器
+每次可将撤离期限延长 3 分钟。	Each reinforcement adds 3 minutes to the deadline.	補強ごとに期限が3分延びます。
+加固	Reinforce	補強
+已收集	Collected	回収済み
+/ 4 份文明档案。靠近甲板四角的金色存储器按 E，每份永久增加本次行动 12% 基础产量。	/ 4 archives. Press E at the gold drives in the corners of the deck. Each one adds 12% to base output this mission.	/ 4。甲板の四隅にある金色の記録に近づきE。1個ごとに今回の基本生産が12%増加。
+查看任务档案	View log	記録を見る
+行动	mission	作戦
+用时	Elapsed	経過
+地球	Earth	地球
+途中	In transit	移動中
+文明记忆加成 +	Legacy bonus +	文明の記憶 +
+航行纪事	Flight history	航行の記録
+赤道发射场	Equatorial pad	赤道発射場
+档案 0	Archive 0	記録 0
+未收集	Missing	未回収
+背向火箭时，甲板右角	Face away from the rocket, right corner	ロケットを背にして右隅
+背向火箭时，甲板左角	Face away from the rocket, left corner	ロケットを背にして左隅
+面向火箭时，甲板左角	Face the rocket, left corner	ロケット側の左隅
+面向火箭时，甲板右角	Face the rocket, right corner	ロケット側の右隅
+移动的光标落入橙色窗口时，按空格或点击下方按钮。	Press Space or click below when the moving marker is in the orange zone.	移動するカーソルが橙の範囲に入ったらスペースか下のボタン。
+锁定信号	Lock signal	信号を固定
+失败后可以立即重试。校准成功后冷却 75 秒。	Retry immediately after a miss. A successful tune recharges in 75 s.	失敗後はすぐ再挑戦。成功後は75秒待ちます。
+档案已装船。所有生产线基础产量 +12%。	Archive aboard. Base production +12% on all lines.	記録を積載。全ラインの基本生産 +12%。
+继续探索	Keep exploring	探索続行
+新行动将继承文明记忆。每次成功撤离可获得 15% 永久生产加成，最多 10 次。	Your legacy carries forward. Each successful evacuation permanently adds 15% production, up to ten times.	文明の記憶を引き継ぎます。避難成功ごとに生産が恒久的に15%増加。最大10回。
+重新开始将替换当前行动。可先在系统设置中导出存档。	Starting over replaces your current mission. You can export a save in Settings first.	現在の作戦が置き換わります。設定から先に保存データを書き出せます。
+自由撤离	Free evacuation	自由避難
+8 章，64 个地区。按自己的节奏，带最后一个人回家。	Eight chapters. Sixty-four regions. Bring everyone home at your own pace.	全8章64地域。自分のペースで最後の一人まで送り届けよう。
+没有倒计时，按自己的节奏迁移 82 亿人。	Evacuate 8.2 billion people without a countdown.	時間制限なしで82億人を移住させる。
+限时撤离	Against the clock	時間制限あり
+10 小时	10 hours	10時間
+45 分钟	45 minutes	45分
+后地核崩溃。可加固地核争取时间，暂停和离线期间不计时。	until core collapse. Reinforce the core to buy time. Pausing or going offline stops the clock.	後に地核崩壊。補強で延長可能。停止中とオフラインは時間が進みません。
+下一步	Next	次へ
+将用新的	Start a new	新しい
+行动替换当前存档。此操作无法撤销。	mission and replace this save? This cannot be undone.	作戦で現在のデータを置き換えます。元に戻せません。
+取消	Cancel	キャンセル
+确认开始	Confirm	開始
+已保存	Saved	保存済み
+到本机	locally	端末
+于本次会话	for this session	このセッションのみ
+继续行动	Resume	再開
+重新开始	Restart	やり直す
+返回标题	Title screen	タイトルに戻る
+保存并退出	Save and quit	保存して終了

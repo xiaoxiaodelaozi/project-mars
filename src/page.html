@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>火星计划 · Project Mars</title>
+<meta name="description" content="走上赤道发射台，亲手发射第一枚火箭。将地球上最后的 82 亿人送往火星。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23ff5b23'/%3E%3Cpath d='M4 51L47 6 27 58 27 34Z' fill='white'/%3E%3C/svg%3E">
+<style>/*css*/</style>
+</head>
+<body>
+<canvas id="world" aria-label="第一人称赤道发射场"></canvas>
+<div id="lens"></div>
+<div id="title" hidden>
+ <div id="atmos" aria-hidden="true"></div>
+ <div class="hero">
+  <div class="wordmark">
+   <h1 aria-label="火星计划">
+    <svg viewBox="0 0 458 102" role="img" aria-label="火星计划">
+     <g transform="translate(11 0) skewX(-7)" fill="currentColor">
+      <path d="M7 16H25L38 51H19ZM44 3H63L62 37Q62 69 100 81V100Q67 91 54 67Q42 91 2 100V82Q44 71 44 35Z"/>
+      <path fill="#ff652e" d="M70 46L85 12H105L87 46Z"/>
+      <path fill-rule="evenodd" d="M120 4H206V45H120ZM139 15V20H187V15ZM139 29V34H187V29Z"/>
+      <path d="M125 48H143L141 53H154V48H173V53H207V65H173V70H203V81H173V86H211V99H112V86H154V81H124V71H112ZM134 65L131 70H154V65Z"/>
+      <path d="M230 4H251L263 24H243ZM224 33H257V75L270 67V85L240 101V49H224ZM261 31H285V3H305V31H324V49H305V100H285V49H261Z"/>
+      <path d="M334 24L352 22L349 3H367L370 20L398 17V32L372 35L377 52L386 38H405L383 68L390 80L402 70V90L386 101L370 81L344 101V82L363 66L354 37L334 40ZM405 16H419V75H405ZM426 3H443V91L435 100H411V84H426Z"/>
+      <path fill="#ff652e" d="M373 3H389L396 14L380 16Z"/>
+     </g>
+    </svg>
+   </h1>
+   <div class="enTitle"><i></i><span>PROJECT</span> <strong>MARS</strong><i></i></div>
+  </div>
+
+  <div class="actions">
+   <button class="primary" data-act="start" id="start"><span>开始撤离</span><i data-icon="arrow"></i></button>
+   <button class="sub" data-act="modes" id="modeButton"><i data-icon="orbit"></i><span>行动模式</span><small id="currentMode">自由</small></button>
+   <button class="sub" data-act="guide"><i data-icon="book"></i>操作指南</button>
+   <button class="sub" data-act="settings"><i data-icon="settings"></i>系统设置</button>
+  </div>
+ </div>
+ <div id="edition"><span id="editionLabel">地球轨道</span><i></i><span id="missionSave"></span></div>
+ <button id="localeMenu" data-act="language"><i data-icon="earth"></i><span lang="zh-CN">简体中文</span></button>
+</div>
+<div id="tools">
+ <button data-act="audio" aria-label="声音" title="声音"></button>
+ <button data-act="fullscreen" title="全屏" aria-label="全屏"><i data-icon="expand"></i></button>
+ <button id="pauseButton" data-act="pause" title="暂停" aria-label="暂停" hidden><i data-icon="pause"></i></button>
+</div>
+<div id="hud" hidden>
+ <div id="overview"><div id="population">
+  <div class="eyebrow"><i data-icon="earth"></i> 地球剩余人口</div>
+  <div id="leftCount"></div>
+  <div class="pops"><span><i data-icon="planet"></i>已抵达 <b id="landed"></b></span><span><i data-icon="rocket"></i>在途 <b id="flying"></b></span></div>
+  <div class="track"><div id="progress"></div></div>
+  <div id="tally"></div>
+ </div>
+ <div id="task"></div>
+ </div>
+ <div id="resources"></div>
+ <div id="heading" hidden aria-hidden="true"><div></div><em></em><b></b></div>
+ <div id="aim"></div>
+ <div id="fieldUI" hidden>
+
+  <div class="expedition">
+   <div id="route" hidden></div>
+   <button id="wish" data-act="journal" hidden></button>
+   <button id="orbitCall" data-act="orbit" hidden></button>
+  </div>
+  <button id="helpNow" data-act="help" aria-label="下一步怎么做"><kbd>F1</kbd><span>指引</span></button>
+  <button id="guideCue" hidden></button>
+  <div id="breadcrumb" hidden><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div id="waypoint"><i></i><span></span></div>
+  <div id="harvest"></div>
+  <div id="statusLine"></div>
+  <div id="skillCards"></div>
+  <div id="reticle"></div>
+  <div id="loot"></div>
+  <button id="orders" data-act="journal" hidden></button>
+  <div id="fieldInfo"></div>
+  <div id="contextHint"></div>
+ </div>
+ <div id="flightKeys" hidden></div>
+ <div id="clock"></div>
+ <div id="wire"></div>
+ <div id="interact"><button data-act="interact"></button><small></small></div>
+ <div id="keys"><kbd>WASD</kbd> 移动　 拖动视角　 <kbd>Q</kbd> 锁定鼠标</div>
+ <div id="stick"><div></div></div>
+ <nav id="dock"></nav>
+ <button id="dispatch" data-act="wheel" hidden><i data-icon="dial"></i>行动轮盘 <kbd>Tab</kbd></button>
+</div>
+<section id="ascentHUD" hidden>
+ <div id="flightDesk">
+   <small id="flightLabel"></small><div id="flightElapsed"></div>
+   <div id="pilotChain"><i></i><i></i><i></i></div>
+   <h2 id="pilotTask"></h2>
+ </div>
+ <div id="engineDial"><i></i><b></b></div>
+ <div id="attitude" hidden><div></div><b></b><i id="courseDot"></i></div>
+ <div id="flightOrder"><span id="pilotResult"></span><div id="commandLine"></div></div>
+ <div class="evaKeys" id="pilotKeys"><kbd>空格</kbd> 点火　<kbd>WASD</kbd> 修正　<kbd>E</kbd> 交接　<kbd>F</kbd> 返回</div>
+ <div id="flightResults" hidden><small id="arrivalRank"></small><strong id="arrivalNumber"></strong><span id="arrivalWork"></span></div>
+</section>
+<section id="rescueHUD" hidden>
+ <div class="driveStats"><small id="rescueRegion"></small><h2 id="rescueGoal"></h2><span id="rescueTeam"></span><div id="rescueVitals"></div></div>
+ <div id="routePin"><i>↑</i><strong></strong></div>
+ <canvas id="streets" width="292" height="406"></canvas>
+ <div id="dispatchHint"></div>
+ <div id="generator"><div><i></i><b></b></div></div>
+ <div id="handoff"></div>
+ <div id="roadKeys" class="evaKeys"></div>
+</section>
+<section id="cityHUD" hidden></section>
+<div id="equipmentHint" hidden></div>
+<section id="landHUD" hidden>
+ <div class="driveStats"><small id="landPayload"></small><h2 id="landHeight"></h2><span id="landSpeed"></span></div>
+ <div id="landTarget"><i></i><b></b></div><div id="landNeedle"></div>
+ <div id="landRadar"><i></i><em></em><b></b><strong></strong></div>
+ <div id="landHint"></div>
+ <div class="evaKeys"><kbd>WASD</kbd> 平移　<kbd>空格</kbd> 制动升高　<kbd>H</kbd> 辅助驾驶　<kbd>N</kbd> 返回甲板</div>
+</section>
+<section id="trainHUD" hidden>
+ <div class="driveStats"><small id="lineName"></small><h2 id="railSpeed"></h2><span id="railDist"></span></div>
+ <div id="railAdvice"></div>
+ <div id="railGuide"><div><span>停车预测</span><b id="railPredict"></b></div><i><span></span><em></em></i></div>
+ <div class="evaKeys"><kbd>E</kbd> 开门　<kbd>W</kbd> 加速　<kbd>S</kbd> 按住制动　<kbd>K</kbd> 返回发射台</div>
+</section>
+<section id="evaHUD" hidden>
+ <div class="driveStats"><small id="evaBand"></small><h2 id="evaTitle"></h2><span id="evaSpeed"></span></div>
+ <div id="evaTarget"><i></i><span></span></div>
+ <div id="yardStats"></div><div id="evaAim"></div><div id="evaAction"></div>
+ <div id="sealControls" class="evaKeys" hidden><kbd>A / D</kbd> 旋转　<kbd>H</kbd> 辅助对准　<kbd>E</kbd> 锁紧　<kbd>R</kbd> 松开　<kbd>L</kbd> 返回</div>
+ <div id="evaControls" class="evaKeys"><kbd>R</kbd> 切换任务　<kbd>H</kbd> 朝向目标　<kbd>WASD</kbd> 推进　<kbd>空格 / C</kbd> 升降　<kbd>Shift</kbd> 制动　<kbd>E</kbd> 连接或交接　<kbd>L</kbd> 返回</div>
+</section>
+<section id="truckHUD" hidden>
+ <div id="drillHUD" hidden><div id="veinName"></div><div id="drillCombo"></div><div id="drillMark"></div><div id="drillSight"></div><div id="drillGain"></div><div id="drillTiming"><i></i><u></u></div><div id="drillStatus"></div></div>
+ <div class="driveStats"><small>火星地表　 /　 勘探车</small><h2 id="sampleCount"></h2><span id="driveSpeed"></span><div class="track"><div id="battery"></div></div></div>
+ <div id="driveNav"></div><div id="carMessage"></div><div id="driveKeys"><kbd>W S</kbd> 前进与倒车　<kbd>A D</kbd> 转向　<kbd>Shift</kbd> 加速　<kbd>R</kbd> 重置路线　<kbd>M</kbd> 返回甲板</div>
+</section>
+<section id="orbitHUD" hidden><div id="pilotScore"></div><div id="radar"></div><div id="pilotAim"></div><div id="pilotMessage"></div><div id="pilotControls"><kbd>WASD</kbd> 驾驶穿过光环　·　每个光环为一班运力翻倍　　<kbd>G</kbd> 返回甲板</div></section>
+<section id="arrivalHUD" hidden>
+ <div class="driveStats"><small>火星　 /　 七号街区</small><h2 id="arrivalPlace"></h2><span id="arrivalCount"></span></div>
+ <div id="arrivalRadio"></div><div id="arrivalAction"></div>
+ <div class="evaKeys"><kbd>WASD</kbd> 漫步　<kbd>H</kbd> 寻找下一处回忆　<kbd>E</kbd> 聆听　<kbd>J</kbd> 返回报告</div>
+ <button data-act="leaveTown">返回报告</button>
+ <button class="townShot" data-act="photo" aria-label="隐藏界面拍照，轻触恢复"><i data-icon="expand"></i></button>
+</section>
+<section id="cinema" hidden><div id="message"></div></section>
+<div id="touchControls" hidden><div id="fingers"></div></div>
+<div id="shade" hidden><section id="panel" role="dialog" aria-modal="true" aria-label="控制面板"></section></div>
+<div id="toast" role="status"></div>
+<div id="boot"><div class="callSign"><i></i> PORT 07 <b id="checkIndex">01 / 10</b></div><div>正在启动发射系统</div><progress id="preflight" aria-label="正在启动发射系统" max="1" value=".08"></progress><a href="?lite=1">打不开？切换兼容渲染</a></div>
+<script>window.addEventListener('error',function(){var e=document.getElementById('boot');if(e&&!e.hidden)e.innerHTML='<div>当前浏览器无法启动游戏</div><a href="?lite=1">切换兼容渲染</a><div>也可用系统浏览器打开</div>'})</script>
+<input type="file" accept=".json" hidden id="import">
+<!--license-->
+<script>/*js*/</script>
+</body>
+</html>

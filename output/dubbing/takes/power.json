@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 321,
+    "voice": {
+      "text": "车队先别动。我去变电站恢复供电。",
+      "speaker": "Ryan",
+      "instruct": "说标准普通话，成熟稳重的男人，深沉而温暖的中低音，语气自然，像电影里的对白。情况紧急，大声发出指令，语速稍快，镇定有力、让队友安心。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 2.533,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

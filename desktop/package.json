@@ -1,0 +1,7 @@
+{
+ "name":"project-mars",
+ "version": "1.4.1",
+ "productName":"Project Mars",
+ "main":"main.cjs",
+ "private":true
+}

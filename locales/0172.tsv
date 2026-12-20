@@ -1,0 +1,165 @@
+补给   /   FUEL	FUEL CELLS	補給　/　FUEL
+注入  /  IN	INLET	注入　/　IN
+03  接驳站  /  TRANSIT	03  SHUTTLE PLATFORM	03　連絡駅　/　TRANSIT
+靠近蓝色对接口，再按 E 交接	Reach the blue dock and press E to hand over the pod.	青いドックに近づき、Eで引き渡す。
+按 H 瞄准，按 W 推进到太空舱附近	Press H to face the capsule and W to thrust toward it.	Hでカプセルに向き、Wで接近する。
+磁索已连接	Tether attached	磁気索を接続
+按 H 面向救援站，W 返回	Press H to face the station, then W to return.	Hで救援基地に向き、Wで帰還。
+太空舱安全对接	Capsule docked	カプセル接続完了
+双倍生产 45 秒	Double output for 45 s	45秒間生産量が倍増
+等待乘客抵达	Awaiting arrivals	到着待ち
+清点所有在途乘客	Account for everyone still in transit.	移動中の全員を確認する。
+磁力回收	Magnetic salvage	磁力回収
+按住左键扫过漂浮残骸，收集 10 个解锁无人调度	Sweep debris with the left button held. Collect 10 to automate launches.	左ボタンを押しながら残骸をなぞる。10個回収で自動発射。
+号」 ·	」 ·	号」 ·
+人 / 班	per flight	人 / 便
+人抵达	arrived	人が到着
+下次呼叫	Next call	次の要請
+秒	s	秒
+向左转	Turn left	左を向く
+向右转	Turn right	右を向く
+抬头	Look up	上を向く
+低头	Look down	下を向く
+按住左键	Hold left mouse	左ボタン長押し
+已满级	Max	最大
+磁力回收器	Collector	磁力回収機
+过热 · 冷却中	Overheated · Cooling	過熱・冷却中
+聚束	Focus	集束
+连锁	Chain	連鎖
+无人机	Drones	ドローン
+回收器升级	Tool upgrade	回収機の強化
+任选一项	Choose one	一つ選択
+松开扳机，等待冷却	Release the trigger to cool down.	トリガーを離して冷却。
+将准星移到菱形信标	Aim at the diamond beacon.	照準をひし形の目印に合わせる。
+连续回收	Salvage combo	連続回収
+工程队自动建设	Auto construction	自動建設
+手动建设	Manual construction	手動建設
+现场任务	Field jobs	現場任務
+回收	Collect	回収
+首航程序	First flight	初飛行
+移动	Move	移動
+互动	Interact	操作
+释放鼠标	Free mouse	カーソル解放
+锁定视角	Lock view	視点固定
+导航	Navigate	誘導
+对准目标	Face target	目標を向く
+阅读火星来信	Read mail from Mars	火星からの便りを読む
+仪表	Instruments	計器
+行动簿	Journal	行動記録
+本章接驳已完成	Chapter complete	本章の輸送完了
+第	No.	第
+章	Ch.	章
+物资	Supplies	物資
+全线通车	All routes open	全線開通
+燃料芯在手 · 前往注入口	Cell acquired · Take it to the inlet	燃料セルを確保、注入口へ
+管线接通 · 瞄准火箭上的信标	Line connected · Aim at the beacon on the rocket	接続完了。ロケットの信標を狙う
+航线确认 · 首航就绪	Course set · Ready for liftoff	航路確認、発射準備完了
+磁力回收器已上线 · 按住左键扫过漂浮残骸	Collector online · Hold left mouse and sweep over debris	回収機起動。左ボタンを押しながら残骸をなぞる
+稀有物资	Rare cargo	希少資材
+合金	Alloy	合金
+燃料	Fuel	燃料
+科研	Research	研究
+接到现场呼叫 ·	New call ·	現場要請・
+港口站	Harbor Station	港駅
+第一座钟楼	First Clock Tower	最初の時計塔
+彩窗车站	Stained Glass Station	色ガラス駅
+高原小学	Highland School	高原小学校
+夜车站台	Night Train Platform	夜行列車のホーム
+声音图书馆	Sound Library	音の図書館
+番茄温室	Tomato Greenhouse	トマト温室
+向日葵园	Sunflower Garden	ヒマワリ畑
+矿工车间	Miners’ Workshop	鉱夫の工房
+时间纪念馆	Time Museum	時間記念館
+太平洋	Pacific	太平洋
+无风湖	Stillwater Lake	無風湖
+出发厅画廊	Departure Gallery	出発ロビー画廊
+抵达厅画廊	Arrival Gallery	到着ロビー画廊
+七号灯塔	Beacon 07	第七灯台
+星光纪念碑	Starlight Memorial	星明かりの碑
+欢迎回家	Welcome home	おかえりなさい
+八章战役	Campaign	全八章
+旧版行动	Legacy mission	旧作戦
+轻量行动	Lite mission	軽量作戦
+已抵达火星	Arrived on Mars	火星到着
+行动结束	Mission over	作戦終了
+等待回信	Reply pending	返信待ち
+班	flights	便
+64 个地区	64 regions	64地域
+单人	Single player	一人用
+自动保存	Autosave	自動保存
+专列	Rail	列車
+驾驶接驳列车，接上乘客	Pick up passengers on the shuttle train.	連絡列車を運転し乗客を迎える。
+出舱	EVA	船外
+飞向太空舱，接回失联的乘客	Bring a lost capsule back to the station.	漂流カプセルを連れ戻す。
+勘探	Rover	探査
+驾驶火星车，收集地表样本	Drive on Mars and gather samples.	火星探査車で試料を集める。
+领航	Pilot	先導
+穿过引导环，提升后续运力	Fly through gates to boost capacity.	リングをくぐり輸送力を増やす。
+工程进度、乘客心愿和纪念品	Routes, requests and keepsakes.	工事、願い事、記念品を確認。
+天赋	Talents	能力
+升级能力或重新分配专精点	Learn skills or reassign points.	能力を学びポイントを振り直す。
+面向下一个目标	Turn to face the next objective.	次の目標に向き直る。
+来信	Mail	便り
+从火星寄回的故事	Stories sent home from Mars.	火星から届いた物語。
+新建八章战役后开放	Start a campaign to unlock.	新たに全八章を開始すると解放。
+需要先完成首航	Complete your first launch.	初飛行を終えると解放。
+先回信确认下一条线路	Reply to confirm the next route.	手紙に返信して次の経路を確認。
+研发白鲸号后开放	Research Beluga first.	白鯨号の開発後に解放。
+领航艇整备中	Pilot ship preparing	先導艇を整備中
+章节结束时解锁来信	Mail arrives at each chapter’s end.	章を終えると便りが届きます。
+现场行动	Field ops	現場行動
+使用鼠标或快捷键	Click or use a hotkey	クリックかキーで選択
+返回甲板	Back to deck	甲板へ戻る
+北	N	北
+东北	NE	北東
+东	E	東
+东南	SE	南東
+南	S	南
+西南	SW	南西
+西	W	西
+西北	NW	北西
+关闭	Close	閉じる
+需要先学习「	Requires 「	前提能力「
+已完全掌握	Mastered	習得済み
+选择以学习	Learn	習得する
+消耗 1 点	1 point	1ポイント消費
+未获得可用点数	No points available	ポイント不足
+级。	rank. 	段階。
+指挥官天赋	Commander talents	指揮官の能力
+可用点数	Available	残り
+全部点数已获得	All points earned	全ポイント獲得済み
+专精已满，继续完成地区	Expertise maxed. Complete more regions.	熟練度上限。地域を完了しよう。
+专精经验	Expertise	熟練度
+免费重置	Respec free	無料でリセット
+移动光标查看能力，选择发光节点学习。提升专精或每完成 3 个地区获得 1 点，最多 32 点。	Hover for details. Choose a lit node to learn it. Gain a point for each expertise level and every three regions, up to 32.	カーソルで詳細を確認し、光る項目を選択。熟練度上昇または3地域の完了ごとに1点、最大32点を獲得。
+救援	Rescues	救援
+光环	Gates	リング
+心愿	Wishes	願い
+乘客心愿	Passenger wish	乗客の願い
+自选	Optional	任意
+在此地区工程结束前完成，获得 35 专精经验、75 秒协作和 6 班双倍运力。错过也能把所有人送走。	Finish before this region closes for 35 expertise, 75 s of teamwork and double capacity on six flights. Everyone can leave even if you skip it.	地域完了までに達成すると熟練度35、連携75秒、6便の定員倍増を獲得。未達でも全員を救助できます。
+尚未抵达	Not reached	未到達
+疏散中	Evacuating	避難中
+全球撤离计划	Global evacuation	世界避難計画
+查看章节来信	Read chapter mail	この章の手紙を読む
+从地球带走的东西	Things we carried from Earth	地球から持ってきたもの
+施工和补给	Construction and supply	建設と物資
+回收、救援、领航和勘探都能补给。优先工作多获得 45% 物资。100 秒内交替工作，获得 55 秒协作加速。专列送达获得 90 秒加速。施工速度上限每秒 1.5。离线期间工程暂停。	Salvage, rescue, flight and exploration all supply the crew. Priority jobs yield 45% more. Change activities within 100 s for 55 s of teamwork, or deliver a train for 90 s. Crews work at up to 1.5 units per second and rest while you are offline.	回収・救援・先導・探査で補給。優先作業は45%増。100秒以内の作業変更で55秒、列車到着で90秒の連携加速。施工速度は毎秒最大1.5。オフライン中は工事停止。
+点可用	points left	ポイント使用可能
+来自火星的信	Mail from Mars	火星からの便り
+最后的指令	Final orders	最後の指令
+专精经验 +65 · 回收器能量 +72	+65 expertise · +72 charge	熟練度 +65・回収機 +72
+双倍生产 180 秒 · 双倍运力 8 班	2× output for 180 s · 8 double flights	生産2倍 180秒・定員2倍 8便
+这次选择会留在行动记录里。按 1 或 2 回信。	Press 1 or 2 to reply. Your answer becomes part of the journal.	1か2で返信。選択は行動記録に残ります。
+新历 0001 年	New Calendar, Year 0001	新暦0001年
+火星来信	Martian mail	火星通信
+林岚	Lin Lan	林蘭
+七号台的第一位乘客	Pad 07’s first passenger	第七発射台の最初の乗客
+已完成	Done	完了
+按 B 收信，选择下一条航线	Press B to reply and choose your next route.	Bで手紙を読み、次の航路を決める。
+所有接驳线已通车	Every shuttle route is open.	全連絡線が開通。
+完成首航，开始疏散	Make your first launch.	初飛行を完了して避難開始。
+物资不足，回收或出勤补给	Out of supplies. Salvage or join a mission.	物資不足。回収か任務で補給。
+优先工作	Priority	優先
+全境疏散	All regions clear	全域避難
+协作	Teamwork	連携

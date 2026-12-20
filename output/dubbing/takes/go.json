@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 772,
+    "voice": {
+      "text": "那我先去。我是工程师，我去把氧气机打开，等你们。",
+      "speaker": "Vivian",
+      "instruct": "她对最亲近的朋友说话，声音轻柔，真挚，语气很坚定。用自然的普通话低声说，保持连贯，带着温暖的笑意，像电影里的对白。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 5.6503,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

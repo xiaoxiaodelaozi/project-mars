@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 617,
+    "voice": {
+      "text": "七号台，能听见我吗？",
+      "speaker": "Vivian",
+      "instruct": "轻声地呼叫远方的朋友，期待他能回应。温柔、清澈，有一点忐忑，像真实的电影对白。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 3.1747,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

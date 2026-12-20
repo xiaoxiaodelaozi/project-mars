@@ -1,0 +1,75 @@
+驾驶救援车，接回居民，护送运输队	Drive a rescue truck, pick up residents and escort the convoy	救援車で住民を救出し、輸送隊を護衛する
+首航后可前往地球救援	Earth rescue opens after the first launch	初便発射後に地球救援を開始
+靠近变电站，消耗一枚电芯立即供电	Use a cell at the substation to restore power instantly	変電所の近くで電池を1つ使い、直ちに電力を復旧
+行动 → 救援、专列或勘探	Actions → Rescue, train or rover	行動 → 救援、列車、探査車
+提前集结	Priority boarding	優先集合
+地球救援	Earth rescue	地球救援
+护送车队	Convoys escorted	輸送隊護衛
+已送登机	Boarded	搭乗済み
+接驳通道已恢复	Transit route restored	移送経路を復旧
+人已接回	rescued	人を救出
+运输队抵达	Convoy arrived	輸送隊が到着
+无碰撞	No collisions	無事故
+双倍运力	Double capacity	輸送力2倍
+点返回，护送下一班火箭	Tap Back to escort the next flight	戻るを押し次の便へ
+变电站	Substation	変電所
+乘客	Crew	乗客
+导航辅助	Steering assist	操舵補助
+运输车	Convoy	輸送車
+点互动	Tap Use	操作を押す
+接入电芯	Use a cell	電池を接続
+驾驶	Drive	運転
+改道	Reroute	迂回
+向前推摇杆，松手减速	Push up to drive. Release to slow.	上に倒して前進。離すと減速。
+按 W 前进，靠近后自动制动	Hold W to drive. Auto brake on approach.	W で前進。接近時は自動制動。
+直达发射场，或点改道救援车队	Head to launch or tap Reroute for the convoy	発射場へ直行、または迂回で輸送隊を救援
+直达发射场	Head to launch	発射場へ直行
+R 绕行救援车队	R to escort the convoy	R で輸送隊を救援
+恢复电力，带运输车一起撤离	Restore power to escort the convoy	電力を復旧し、輸送車と避難
+减速等候运输车	Slow down for the convoy	減速して輸送車を待とう
+沿箭头驾驶，点导航辅助转向	Follow the arrows. Tap Nav to steer.	矢印に沿って運転。ナビで操舵補助。
+沿箭头驾驶	Follow the arrows	矢印に沿って運転
+H 辅助转向	H for steering assist	H 操舵補助
+按住制动，停稳后互动	Hold Brake. Stop, then tap Use.	制動を長押しし、停止後に操作。
+按住空格制动，停稳后按 E	Hold Space to stop, then E	スペース長押しで停止し E
+打开车门，接回居民	Open doors for residents	ドアを開け住民を救出
+接通电源	Restore power	電源接続
+居民登车中	Boarding	乗車中
+松开，重新蓄能	Release to recharge	離して再充電
+进入青色区时松开	Release in the cyan zone	水色の範囲で離す
+再试一次，备用电源已就绪	Try again. Backup power ready.	もう一度。予備電源が使えます。
+按住蓄能，在青色区松开	Hold Charge. Release in cyan.	蓄電を長押し、水色の範囲で離す
+按住空格，在青色区松开	Hold Space. Release in cyan.	スペースを長押し、水色の範囲で離す
+潮水封路	Rising tide	高潮で通行止め
+诊所	Clinic	診療所
+渡轮上的最后一班护士。她手里还有一张没用过的船票。	The last nurse off the ferry is still clutching her unused ticket.	連絡船の最後の看護師が、まだ使っていない乗船券を握っていた。
+高架停电	Viaduct blackout	高架で停電
+气象站	Weather station	気象台
+观测员交来一支风速计。说是去火星还能用。	An observer hands you an anemometer. They reckon it'll still work on Mars.	観測員が風速計をくれた。火星でも使えるはずだそうだ。
+冰雾断路	Ice fog	氷霧で通行止め
+热源站	Heating plant	熱供給所
+他们把保温毯留给了下一个人，最后谁也没有拿。	Everyone saved the blanket for the next person. In the end, no one took it.	次の人のためにと毛布を残し、結局誰も取らなかった。
+河道暴涨	Flash flood	河川の氾濫
+育苗站	Nursery	育苗所
+有人抱着一盘新芽上了车，整车的人都在给它让座。	Someone climbs aboard with a tray of seedlings. Everyone offers it a seat.	苗を抱えた人が乗り込んだ。車内のみんなが苗に席を譲った。
+隧道停风	Ventilation failure	換気停止
+矿井口	Mine entrance	坑口
+安全帽上的灯接连亮起。下井的人都已经回来了。	Helmet lamps light up one by one. Everyone who went down has come back up.	ヘルメットの灯りが一つずつ点く。坑内にいた全員が戻った。
+海堤失压	Seawall breach	防潮堤の破損
+避风港	Sheltered harbor	避難港
+一只旧罗盘留在了驾驶台上，指针还在找北。	An old compass lies on the dash. Its needle is still searching for north.	古い羅針盤が運転台に残っている。針はまだ北を探していた。
+通信瘫痪	Radio silence	通信途絶
+广播台	Radio station	放送局
+最后的播音员关了麦克风。车里有人替他说完那句晚安。	The last announcer switches off the mic. Someone in the truck finishes his goodnight.	最後のアナウンサーがマイクを切った。車内の誰かが、代わりに「おやすみ」を言い終えた。
+连廊封闭	Walkway closed	連絡通路閉鎖
+人群里有人念出你的呼号。这回轮到他们来接你了。	Someone in the crowd calls out your call sign. This time they came for you.	人混みから君のコールサインが聞こえる。今度は彼らが君を迎えに来た。
+运输队已接入，请保持车距	Convoy linked. Keep a safe distance.	輸送隊と合流。車間を保とう。
+正在刹车，停稳后再互动	Braking. Use again when stopped.	制動中。停止してから再度操作。
+等运输车跟上，再交接乘客	Wait for the convoy before handoff.	輸送車を待ってから引き渡そう。
+先到求救点接人	Pick up the residents first	先に救難地点で住民を乗せよう
+跟随导航，在标记区停车	Follow Nav and stop in the marked area	ナビに従いマーカー内で停止
+已回收物资箱	Supplies recovered	物資箱回収
+带领运输队前往发射场	Lead the convoy to launch	輸送隊を発射場まで先導
+求救点已清空，可绕行恢复供电	All aboard. Detour to restore power if you wish.	全員乗車。迂回して電力を復旧できる。
+蓄能	Charge	蓄電
+手动驾驶	Manual driving	手動運転

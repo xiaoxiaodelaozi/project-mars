@@ -1,0 +1,10 @@
+# Launch verification compares the exact bytes, also on Windows.
+* -text
+*.jpg binary
+*.png binary
+*.webp binary
+*.ico binary
+*.wav binary
+*.s16 binary
+*.mp4 binary
+*.mp3 binary

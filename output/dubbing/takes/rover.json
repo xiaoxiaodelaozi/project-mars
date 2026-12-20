@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 201,
+    "voice": {
+      "text": "开车去找矿，咱们得换个喷口。",
+      "speaker": "Ryan",
+      "instruct": "说标准普通话，成熟稳重的男人，深沉而温暖的中低音，给身边的同事分配工作，轻快而连贯。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 3.1724,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

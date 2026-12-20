@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 318,
+    "voice": {
+      "text": "你看，现在路两边，都住满人了。",
+      "speaker": "Vivian",
+      "instruct": "成年女性，清澈温暖的中低音，自然亲切的普通话，有真实的呼吸感。眼里带着笑，温柔地诉说，欣慰、放松，有一点点哽咽，最后几个字收得很轻。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 4.2924,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

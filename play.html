@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050d19">
+<title>火星计划 · Project Mars</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff5e8;background:#040a14;font:15px/1.45 "Segoe UI","Microsoft YaHei",sans-serif}
+#port{min-height:100vh;min-height:100dvh;position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse 72% 80% at 68% 110%,#a3543430,transparent 86%),radial-gradient(ellipse at 84% 72%,#122440,#060d19 62%,#030710)}
+#sky{position:absolute;inset:0;z-index:-2;overflow:hidden}
+#sky i{position:absolute;background:#c3e5ff;border-radius:50%;width:2px;height:2px}
+#port:before{content:"";position:absolute;z-index:-1;top:79%;width:max(175vw,1100px);height:max(90vw,780px);border-radius:50%;transform:rotate(-5deg);border-top:2px solid #ffb76d;background:radial-gradient(ellipse 55% 24% at 49% 1%,#ffb974 0,#d85925 15%,#743426 29%,#261820 39%,#090f1c 55%);box-shadow:0 -6px 16px #ef581c47,0 -15px 65px #ec661c4f,0 -2px 4px #ffbd97}
+#port:after{position:absolute;z-index:-1;content:"";width:max(160vw,1020px);height:max(90vw,680px);border-radius:50%;top:79%;border-top:1px solid #ffb4704f;transform:rotate(-11deg)}
+main{width:min(81vw,426px);padding:40px 0 91px}
+h1{font-size:0;line-height:0;margin:0 auto;width:85%;color:#fff4df}
+h1 svg{width:100%}
+header{width:84%;margin:10px auto 0;display:flex;align-items:center;gap:16px;font:700 clamp(11px,3vw,17px)/1.2 "Segoe UI",sans-serif;letter-spacing:.37em;white-space:nowrap}
+header:before,header:after{content:"";height:1px;background:#b6b9c0;flex:1}
+em{color:#ff8056;font-style:normal}
+#state{display:flex;gap:6px;justify-content:space-between;align-items:baseline;color:#f2ebdc;margin:clamp(36px,7vh,70px) 0 9px;font-weight:500;letter-spacing:.03em}
+#amt{color:#ffae78;font:600 18px/1.3 Consolas,monospace}
+progress{display:block;width:100%;height:4px;appearance:none;border:0;background:#34425b;color:#ffa163;accent-color:#ffa163}
+progress::-webkit-progress-bar{background:#34425b}progress::-webkit-progress-value{background:#ffa163}progress::-moz-progress-bar{background:#ffa163}
+#hint{margin:12px 0;min-height:2.8em;color:#c3cede;font-size:14px}
+nav{min-height:44px;display:flex;gap:16px;align-items:center}
+a,button{font-size:14px;line-height:1.5;padding:11px 0;color:#e7edf9;text-underline-offset:5px}
+button{font:inherit;cursor:pointer;border-radius:4px;background:#ffaf72;color:#11171f;padding:10px 18px;border:0;font-weight:600}
+#edition{position:absolute;bottom:max(12px,env(safe-area-inset-bottom));left:max(5%,env(safe-area-inset-left));font:600 12px monospace;color:#ded9d9;letter-spacing:.12em}
+@media(max-height:540px){main{padding:clamp(16px,8vh,32px) 0 40px;width:min(64vw,380px)}h1,header{width:55%}header{font-size:11px;margin-top:6px;gap:8px}#state{margin:17px 0 5px}#hint{margin:8px 0 0}#edition{font-size:10px}#port:before{top:91%}#port:after{top:98%}}
+</style>
+</head>
+<body>
+<div id="port">
+<div id="sky" aria-hidden="true"></div>
+<main>
+<h1><svg viewBox="0 0 458 102" role="img" aria-label="火星计划">
+     <g transform="translate(11 0) skewX(-7)" fill="currentColor">
+      <path d="M7 16H25L38 51H19ZM44 3H63L62 37Q62 69 100 81V100Q67 91 54 67Q42 91 2 100V82Q44 71 44 35Z"/>
+      <path fill="#ff652e" d="M70 46L85 12H105L87 46Z"/>
+      <path fill-rule="evenodd" d="M120 4H206V45H120ZM139 15V20H187V15ZM139 29V34H187V29Z"/>
+      <path d="M125 48H143L141 53H154V48H173V53H207V65H173V70H203V81H173V86H211V99H112V86H154V81H124V71H112ZM134 65L131 70H154V65Z"/>
+      <path d="M230 4H251L263 24H243ZM224 33H257V75L270 67V85L240 101V49H224ZM261 31H285V3H305V31H324V49H305V100H285V49H261Z"/>
+      <path d="M334 24L352 22L349 3H367L370 20L398 17V32L372 35L377 52L386 38H405L383 68L390 80L402 70V90L386 101L370 81L344 101V82L363 66L354 37L334 40ZM405 16H419V75H405ZM426 3H443V91L435 100H411V84H426Z"/>
+      <path fill="#ff652e" d="M373 3H389L396 14L380 16Z"/>
+     </g>
+    </svg></h1>
+<header><span>PROJECT <em>MARS</em></span></header>
+<div id="state"><span id="status" role="status">连接七号发射台</span><span id="amt"></span></div>
+<progress id="meter" aria-labelledby="status" max="1" value="0"></progress>
+<p id="hint">首次打开会下载游戏，请稍候。</p>
+<nav><button id="again" type="button" hidden>重新连接</button><a id="direct" href="./index.html">直接打开游戏</a></nav>
+</main>
+<div id="edition">PORT 07　/　v1.4.1</div>
+</div>
+<script>
+(()=>{
+  const get=id=>document.getElementById(id)
+  let seed=742
+  const next=()=>((seed=seed*16807%2147483647)/2147483647)
+  const sky=get('sky')
+  for(let i=0;i<145;i++){
+    const star=document.createElement('i')
+    star.style.cssText='left:'+100*next()+'%;top:'+90*next()+'%;opacity:'+(next()*.62+.12)+';transform:scale('+(next()*.77+.22)+')'
+    sky.append(star)
+  }
+  const data={
+   'zh-CN':['连接七号发射台','下载游戏','正在检查本地副本','正在启动','下载中断，请重试','直接打开游戏','重新连接','首次打开会下载游戏，请稍候。','已读取本机副本。','请检查网络，或点下方链接直接进入。','连接较慢，已下载的部分仍在保留。','该设备暂时无法验证游戏文件。','第一次进入，请跟随屏幕上的导航提示。'],
+   'zh-TW':['連線至七號發射臺','下載遊戲','正在檢查本機副本','正在啟動','下載中斷，請重試','直接開啟遊戲','重新連線','第一次開啟會下載遊戲，請稍候。','已讀取本機副本。','請檢查網路，或點選下方連結直接進入。','連線較慢，已下載的部分仍保留中。','這台裝置目前無法驗證遊戲檔案。','首次進入時，請跟隨畫面上的導航提示。'],
+   en:['Connecting to Pad 07','Downloading game','Checking local copy','Starting up','Download interrupted','Open game directly','Retry','The first visit downloads the game.','Loaded from this device.','Check your connection or open the game directly.','Waiting for the next data packet.','This browser could not verify the game files.','Follow the highlighted controls for your first launch.'],
+   ja:['第7発射台に接続中','ダウンロード中','保存したデータを確認中','起動中','ダウンロードが中断されました','直接ゲームを開く','再接続','初回起動時にゲームをダウンロードします。','端末から読み込みました。','通信環境を確認するか、下のリンクからお試しください。','通信に時間がかかっています。','ゲームのデータを確認できませんでした。','初回は画面の案内に従ってください。']
+  }
+  const params=new URL(location.href).searchParams
+  let pref
+  try{pref=localStorage.getItem('mars.locale')}catch{}
+  const lang=[params.get('lang'),pref,/^ja/i.test(navigator.language)?'ja':/^zh-(hk|tw|hant)/i.test(navigator.language)?'zh-TW':'zh-CN'].find(x=>Object.prototype.hasOwnProperty.call(data,x))
+  const tr=data[lang]
+  document.documentElement.lang=lang
+  const direct=get('direct'),retry=get('again'),status=get('status'),meter=get('meter'),amt=get('amt'),hint=get('hint')
+  direct.textContent=tr[5];retry.textContent=tr[6];status.textContent=tr[0];hint.textContent=tr[7]
+  const link=new URL('./index.html',location.href)
+  if(params.has('lang'))link.searchParams.set('lang',lang)
+  if(params.has('lite'))link.searchParams.set('lite','1')
+  direct.href=link.href
+  if(!/^https?:$/.test(location.protocol)||!window.fetch||!window.crypto||!crypto.subtle||!window.TextDecoder){
+    location.replace(link.href);return
+  }
+  const bytes=4094659,digest='4cef8becc7d67665634132b15e06112f38480d10f4d76a87359b1bd052e29251'
+  const file=new URL('./index.html',location.href),slot=file.href+'?mars-local=port07'
+  const loadLocal=async()=>{
+    try{
+      if(!window.caches)return null
+      const c=await caches.open('project-mars-'+location.pathname.split('/').slice(0,-1).join('/')+'-web')
+      const saved=await c.match(slot)
+      return {c,saved}
+    }catch{return null}
+  }
+  async function verified(payload){
+    if(payload.byteLength!==bytes)return false
+    const actual=new Uint8Array(await crypto.subtle.digest('SHA-256',payload))
+    return Array.from(actual,x=>x.toString(16).padStart(2,'0')).join('')===digest
+  }
+  function show(done){
+    meter.value=Math.min(.995,done/bytes)
+    amt.textContent=Math.min(99,Math.floor(100*done/bytes))+'%'
+  }
+  async function openGame(buffer,local){
+    meter.value=1;amt.textContent='100%';status.textContent=tr[3];hint.textContent=tr[local?8:12]
+    const html=new TextDecoder('utf-8',{fatal:true}).decode(buffer)
+    document.open()
+    document.write(html)
+    document.close()
+  }
+  let active=false
+  async function begin(){
+    if(active)return
+    active=true;retry.hidden=true;status.textContent=tr[2];hint.textContent=tr[7];show(0)
+    let stalled,limit,bad=false
+    const cancel=()=>{clearTimeout(stalled);clearTimeout(limit)}
+    try{
+      const local=await Promise.race([loadLocal(),new Promise(resolve=>setTimeout(()=>resolve(null),2500))])
+      if(local&&local.saved){
+        const cached=await local.saved.arrayBuffer().catch(()=>null)
+        if(cached&&await verified(cached))return await openGame(cached,true)
+      }
+      const controller=window.AbortController?new AbortController():null
+      const pulse=()=>{
+        cancel();hint.textContent=tr[7]
+        stalled=setTimeout(()=>hint.textContent=tr[10],6000)
+        if(controller)limit=setTimeout(()=>controller.abort(),40000)
+      }
+      pulse();status.textContent=tr[1]
+      const response=await fetch(file.href+'?v='+digest.slice(0,12),{mode:'same-origin',credentials:'omit',signal:controller?controller.signal:undefined,cache:'no-cache'})
+      if(!response.ok)throw Error('Load failed')
+      let buffer
+      if(response.body&&response.body.getReader){
+        const stream=response.body.getReader()
+        const data=new Uint8Array(bytes)
+        let at=0
+        for(;;){
+          const chunk=await stream.read()
+          if(chunk.done)break
+          if(at+chunk.value.length>bytes){bad=true;await stream.cancel();throw Error('Version')}
+          data.set(chunk.value,at);at+=chunk.value.length;show(at);pulse()
+        }
+        buffer=data.buffer
+      }else buffer=await response.arrayBuffer()
+      cancel()
+      if(!await verified(buffer)){bad=true;throw Error('Version')}
+      if(local&&local.c){
+        try{
+          const entry=new Response(buffer,{headers:{'Content-Type':'text/html; charset=utf-8'}})
+          await Promise.race([local.c.put(slot,entry),new Promise(resolve=>setTimeout(resolve,1300))])
+        }catch{}
+      }
+      return await openGame(buffer,false)
+    }catch{
+      cancel()
+      status.textContent=tr[4];hint.textContent=tr[bad?11:9];active=false;retry.hidden=false
+    }
+  }
+  retry.onclick=begin
+  const online=()=>{if(!active)begin()}
+  window.addEventListener('online',online)
+  begin()
+})()
+</script>
+</body>
+</html>

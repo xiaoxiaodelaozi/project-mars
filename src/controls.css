@@ -1,0 +1,175 @@
+/* Local work orders and in-cab instruments */
+#orders{position:absolute;display:grid;gap:.35em;right:var(--rim);top:calc(var(--pad) + 2.6em);width:clamp(232px,18.4vw,432px);text-align:right;justify-items:end;background:linear-gradient(270deg,#03101b80,transparent);padding:.55em .67em .55em 0;font-size:.95em}
+#orders b{font-weight:525;color:#fff4dd;font-size:1.05em}
+#orders strong{font-weight:520;color:#bdebec}
+#orders.actionNow strong{color:#ffd091}
+#orders small{font-size:.92em;color:#fbefd8}
+#orders .wishFoot{color:#c9d7de;margin-top:.19em}
+#orders .workbar{width:89%;height:3px;display:flex;gap:3px;transform:skewX(-16deg);margin:.22em 0}
+.workbar i{position:relative;display:block;background:#d2e8f452;flex:1}
+.workbar u{display:block;height:100%;background:#a8edea}
+.actionNow .workbar u{background:#ffa260}
+.instruments #orders,.quiet #orders,.photo #equipmentHint,.pausedUI #equipmentHint,.photo #touchControls,.pausedUI #touchControls{display:none!important}
+.orderReport{margin-top:1em}
+#equipmentHint{pointer-events:none;position:absolute;top:var(--pad);right:var(--rim);font-size:1em;line-height:1.85;text-shadow:0 1px 4px #060f14;text-align:right;z-index:1;color:#ffcf93}
+#equipmentHint>svg{width:1.29em;height:1.29em;vertical-align:-.26em}
+#equipmentHint small{display:block;color:#fff;font-size:.9em}
+#landerHUD{font-size:var(--display)}
+#landHint,#landNeedle,#landTarget,#landRadar,#drillSight,#drillMark,#drillStatus,#veinName,#drillCombo{position:absolute}
+#landHint,#drillStatus{bottom:calc(var(--pad) + 3.21em);left:50%;transform:translateX(-50%);background:#03172dc7;border-bottom:2px solid #ffd088;padding:.64em 1.46em;max-width:84%;width:max-content;text-align:center;font-size:1.09em}
+#landHint.danger{background:#762914ef;border-bottom-color:#ff7554}
+#landHint.ready{background:#105659e6;border-bottom-color:#8affe3}
+#landTarget{transform:translate(-50%,-50%);text-align:center;color:#ffda9f;font-size:1.06em}
+#landTarget i{display:block;transform:rotate(45deg);border:2px solid;width:1.56em;height:1.56em;margin:0 auto .62em;box-shadow:0 0 12px #20180080}
+#landTarget.on{color:#83ffe3}
+#landNeedle{width:36px;height:1px;background:white;top:50%;left:50%;transform:translate(-50%,-50%)}
+#landNeedle:before{content:'';position:absolute;top:-17px;left:50%;width:1px;height:35px;background:white}
+#landRadar{width:clamp(125px,16vh,287px);aspect-ratio:1;right:var(--rim);bottom:calc(var(--pad) + 3.59em);background:repeating-linear-gradient(90deg,#bbefff33 0 1px,transparent 1px 25%),repeating-linear-gradient(0deg,#bbefff33 0 1px,transparent 1px 25%),#031427bf;border:1px solid #c1ecff99}
+#landRadar :is(i,b,em){position:absolute;aspect-ratio:1;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);border:1px solid #9defd4}
+#landRadar i{background:#77e0cd26}
+#landRadar b{width:7.5%;background:#ffae56;border-color:#ffe7c7;box-shadow:0 0 10px #f29a41}
+#landRadar em{width:5.8%;border-style:dotted;border-color:#fff}
+#landRadar strong{position:absolute;bottom:100%;right:0;font:600 12px / 2 var(--number);color:#ffe8c1;letter-spacing:.11em}
+#truckHUD.dig>:not(#drillHUD){display:none}
+#drillHUD{position:absolute;inset:0}
+#veinName,#drillCombo{left:var(--rim);top:var(--pad);font-size:1.43em;font-weight:520;color:#fff4dc}
+#drillCombo{top:calc(var(--pad) + 2.26em);font-size:1.05em}
+#drillSight,#drillMark{left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%}
+#drillMark{width:clamp(51px,9vh,129px);aspect-ratio:1;background:conic-gradient(#79f2d7 var(--p),#fec880 var(--p));mask:radial-gradient(closest-side,transparent 86%,black 90%);filter:drop-shadow(0 1px 4px #000)}
+#drillSight{width:26px;height:26px;border:2px solid #e9f6fd;box-shadow:0 1px 6px #101316}
+#drillSight:after{content:'';position:absolute;width:4px;height:4px;background:currentColor;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%)}
+#drillSight.precise{border-color:#7bffe2;background:#05392e66}
+#drillSight.hot{border-color:#ff6946}
+#touchControls{display:none}
+body.touch.pc #touchControls{display:block;position:absolute;inset:0;pointer-events:none;touch-action:none;--btn:clamp(44px,6.9vw,62px);--gap:calc(var(--btn) + 9px);--base:max(15px,var(--bt))}
+#touchControls button{position:absolute;pointer-events:auto;touch-action:none;display:flex;align-items:center;justify-content:center;gap:.27em;min-height:42px;border-radius:50%;width:var(--btn);height:var(--btn);font-size:clamp(11px,1.62vw,15px);background:radial-gradient(ellipse at 35% 15%,#3850618c,#051221d6);border:1px solid #b0cad09e;box-shadow:0 2px 4px #0002;text-shadow:0 1px 3px #030f17;text-align:center;color:#f9f3df;right:var(--rt);bottom:var(--base)}
+#touchControls .pressed,#touchControls button:active{background:#ffad70;color:#11212a;text-shadow:none}
+#touchControls .big{width:calc(var(--btn)*1.38);height:calc(var(--btn)*1.38);background:#bb522bb8;border-color:#ffc799;bottom:calc(var(--base) + 5px);font-weight:560}
+#touchControls .lock{bottom:calc(var(--base) + 1.47*var(--gap));right:calc(var(--rt) + 4px)}
+#touchControls .find{bottom:calc(var(--base) + 1.11*var(--gap));right:calc(var(--rt) + 1.19*var(--gap))}
+#touchControls .use{bottom:var(--base);right:calc(var(--rt) + 1.5*var(--gap));border-color:#ffe0a7}
+#touchControls .burst{bottom:calc(var(--base) + 2.29*var(--gap));right:calc(var(--rt) + 1.1*var(--gap))}
+#touchControls .socket{bottom:calc(var(--base) + 2.54*var(--gap));display:flex;flex-direction:column;font-size:11px}
+#touchControls :is(.home,.surface,.notice,.menu,.return){height:41px;width:auto;padding:0 .9em;min-width:46px;border-radius:3px;bottom:var(--base);gap:.39em}
+#touchControls :is(.menu,.return){right:auto;left:calc(var(--lt) + clamp(99px,23vh,134px) + .91em)}
+#touchControls .home{left:calc(var(--lt) + clamp(99px,23vh,134px) + .91em);right:auto;bottom:calc(var(--base) + 46px)}
+#touchControls .surface{right:auto;left:calc(var(--lt) + clamp(99px,23vh,134px) + 7.1em);border-color:#ffb878;color:#ffe4c5}
+#touchControls .notice{left:calc(var(--lt) + clamp(99px,23vh,134px) + 7.1em);right:auto;bottom:calc(var(--base) + 46px);color:#ffce79}
+.touch.pc #touchControls #stick{width:clamp(99px,23vh,134px);bottom:var(--base);left:var(--lt);pointer-events:auto}
+.touch.pc :is(#interact,#dispatch,#dock,.evaKeys,#pilotControls,#driveKeys,#equipmentHint kbd,#keys,#contextHint,#fieldInfo){display:none!important}
+.touch.pc #tools{display:flex!important;top:var(--tp)}
+.touch.pc:not(.mainMenu) #tools button:not(#pauseButton),.touch.pc.planning #tools{display:none!important}
+.touch.pc:not(.mainMenu) #pauseButton{min-width:39px;min-height:39px;background:#0617278a;border:1px solid #ffffff5e;border-radius:50%}
+body.touch.pc #hud{font-size:12.5px}
+body.touch.pc #hud #task{top:var(--tp);left:calc(var(--lt) + 1.56em);right:auto;bottom:auto;max-width:34%;width:295px}
+body.touch.pc:not(.prologue) #hud #task{top:calc(var(--tp) + 4.4em)}
+body.touch.pc #hud #task button{line-height:1.37;font-size:.94em;padding:0}
+body.touch.pc #hud #task b{font-size:1.17em}
+body.touch.pc #hud #task span{font-size:1em}
+body.touch.pc #hud #population{left:var(--lt);top:var(--tp)}
+body.touch.pc #hud #leftCount{font-size:1.52em;margin:0}
+body.touch.pc #orders{font-size:.97em;top:var(--tp);right:calc(var(--rt) + 43px);width:max-content;max-width:30%;gap:.19em;padding-top:.07em}
+.touch.pc #orders small{line-height:1.28}
+body.touch.pc #hud #clock{top:calc(var(--tp) + 7.4em);right:var(--rt);font-size:.9em}
+body.touch.pc #hud #wire{width:35%;inset:auto auto 16% 50%;font-size:11.8px}
+body.touch.pc #hud #wire span{padding:.5em .83em}
+body.touch.pc #skillCards{top:auto;bottom:calc(var(--bt) + 105px);left:var(--lt);font-size:12px;gap:3px;width:min(52%,356px);flex-direction:row}
+body.touch.pc #skillCards>b,body.touch.pc #skillCards button kbd{display:none}
+body.touch.pc #skillCards button{min-height:39px;background:#142636e6;padding:.51em .65em;border-left:2px solid #ff9e68}
+body.touch.pc #waypoint{font-size:12px}
+body.touch.pc #waypoint span{font-size:1em;white-space:normal;width:max-content;max-width:153px}
+body.touch.pc #toast{font-size:12.5px;top:23%;max-width:51%;line-height:1.39;pointer-events:none}
+body.touch.pc .driveStats,body.touch.pc #pilotScore{font-size:12px;left:var(--lt);top:var(--tp)}
+body.touch.pc .driveStats h2,body.touch.pc #pilotScore b{font-size:1.55em}
+body.touch.pc #equipmentHint{font-size:12px;top:var(--tp);right:calc(var(--rt) + 48px)}
+body.touch.pc :is(#railAdvice,#evaAction,#landHint,#carMessage,#pilotMessage,#drillStatus,#arrivalAction){font-size:12.6px;max-width:49%;bottom:calc(var(--bt) + 57px);padding:.52em .78em}
+body.touch.pc #railGuide{bottom:calc(var(--bt) + 10em);font-size:11.4px;width:36%;min-width:170px}
+body.touch.pc #landRadar{width:96px;bottom:calc(var(--bt) + 125px);right:auto;left:var(--lt)}
+body.touch.pc #radar{width:108px;bottom:calc(var(--bt) + 131px)}
+body.touch.pc #driveNav{font-size:12px;top:var(--tp);padding:.21em .71em}
+body.touch.pc #arrivalHUD [data-act=leaveTown]{font-size:12px;right:var(--rt)}
+body.touch.pc #arrivalRadio{top:25%;padding:.62em .78em;max-width:73%;font-size:13px}
+body.touch.pc #drillHUD{font-size:12.3px}
+body.touch.pc #panel[data-page=wheel]{font-size:12.6px;max-height:calc(100% - var(--tp) - var(--bt));border:none}
+body.touch.pc #panel[data-page=wheel] .body{width:100%;padding:.42em 0;overflow-y:auto;justify-content:safe center}
+body.touch.pc .wheel{aspect-ratio:auto;width:98%;display:grid;grid-template-columns:repeat(5,1fr);gap:.35em;margin:0}
+body.touch.pc .wheel:before,body.touch.pc .wheel:after,body.touch.pc .wheel kbd,body.touch.pc .terminalStrip kbd{display:none}
+body.touch.pc .wheel button{position:static;width:100%;height:auto;min-height:56px;aspect-ratio:auto;transform:none;border-radius:2px;font-size:1.04em;align-items:center;padding:.49em}
+body.touch.pc .wheel button svg{width:1.53em;height:1.53em}
+body.touch.pc .wheelMid{position:static;grid-column:1/-1;flex-direction:row;gap:1em;justify-content:flex-start;min-height:36px;font-size:.93em;padding-bottom:.43em}
+body.touch.pc .terminalStrip{width:98%;display:grid;grid-template-columns:repeat(5,1fr);margin-top:.55em;gap:.24em}
+body.touch.pc .terminalStrip button{justify-content:center;font-size:1em;gap:.39em;padding:.3em}
+body.touch.pc #panel[data-page=wheel] .ret{margin:.45em 0 0}
+body.touch.pc .ret kbd{display:none}
+@media(max-width:670px) and (orientation:portrait){
+ body.touch.pc #touchControls{--btn:clamp(46px,13.5vw,67px);--base:calc(var(--bt) + 54px)}
+ body.touch.pc #touchControls :is(.menu,.return,.home,.notice,.surface){left:var(--lt);bottom:var(--bt);min-width:19%;font-size:12px}
+ body.touch.pc #touchControls .home{left:calc(var(--lt) + 22%)}
+ body.touch.pc #touchControls .surface{left:calc(var(--lt) + 44%)}
+ body.touch.pc #touchControls .notice{left:auto;right:var(--rt)}
+ body.touch.pc #touchControls #stick{width:clamp(102px,29vw,136px)}
+ body.touch.pc #orders{width:80%;max-width:75%;right:var(--rt);top:calc(var(--tp) + 6.2em);gap:.26em}
+ body.touch.pc #hud #task{width:78%;max-width:84%;top:calc(var(--tp) + 2.7em)}
+ body.touch.pc #hud #task b{font-size:1.36em}
+ body.touch.pc:not(.prologue) #hud #task{top:auto;bottom:calc(var(--bt) + 234px);max-width:72%}
+ body.touch.pc #skillCards{top:calc(var(--tp) + 14.5em);bottom:auto;width:94%;font-size:11.8px}
+ body.touch.pc #wire{display:none}
+ body.touch.pc #hud #clock{top:calc(var(--tp) + 4.58em);right:var(--rt)}
+ body.touch.pc #toast{top:31%;max-width:87%}
+ body.touch.pc :is(#railAdvice,#evaAction,#landHint,#carMessage,#pilotMessage,#drillStatus,#arrivalAction){bottom:calc(var(--bt) + 227px);max-width:86%}
+ body.touch.pc #railGuide{width:72%;bottom:calc(var(--bt) + 309px)}
+ body.touch.pc #landRadar{top:calc(var(--tp) + 8.5em);bottom:auto;left:var(--lt);width:119px}
+ body.touch.pc #radar{top:calc(var(--tp) + 8em);bottom:auto}
+ body.touch.pc #driveNav{top:calc(var(--tp) + 8.52em)}
+ body.touch.pc #equipmentHint{top:calc(var(--tp) + 4.2em);right:var(--rt);font-size:11px}
+ body.touch.pc #panel[data-page=wheel] .body{padding:1.3em .77em}
+ body.touch.pc .wheel{grid-template-columns:repeat(2,1fr)}
+ body.touch.pc .wheel button{flex-direction:row;min-height:55px;gap:.8em}
+ body.touch.pc .wheelMid{height:5em;padding:.2em .47em}
+ body.touch.pc .wheelMid small{display:none}
+ body.touch.pc .wheelMid strong{white-space:nowrap}
+ body.touch.pc .terminalStrip button{flex-direction:column;font-size:11.8px;min-width:0}
+ body.touch.pc #panel[data-page=talent]{max-width:100%;height:93%;font-size:12.8px}
+ body.touch.pc #panel[data-page=talent] .body{overflow:auto}
+ body.touch.pc .tree{min-width:734px;height:400px}
+ body.touch.pc .treeTop{flex-wrap:wrap;gap:.46em}
+ body.touch.pc .treeGuide{font-size:11.8px;padding:.67em 1em}
+ body.touch.pc #talentDetail{grid-template-columns:auto 1fr;gap:.62em;padding:.88em}
+ body.touch.pc #talentDetail small{grid-column:1/-1}
+ body.touch.pc #panel[data-page=journal]{max-width:100%;height:92%}
+ body.touch.pc .atlas{display:flex;flex-direction:column;min-height:0}
+ body.touch.pc .missionNav{display:flex;flex-direction:row;overflow:auto;min-height:52px;gap:.52em}
+ body.touch.pc .missionNav button{min-width:max-content;padding:.3em .55em;white-space:nowrap}
+ body.touch.pc .missionNav button svg{display:none}
+ body.touch.pc .deckBox{grid-template-columns:repeat(4,1fr)}
+ body.touch.pc .stampGrid{grid-template-columns:repeat(2,1fr)}
+ body.touch.pc .dispatchInfo{flex-wrap:wrap}
+}
+@media(max-height:510px) and (orientation:landscape){
+ body.touch.pc #hud{font-size:11.9px}
+ body.touch.pc #skillCards{top:var(--tp);left:38%;right:auto;bottom:auto;transform:translateX(-32%);max-width:39%;font-size:10.7px}
+ body.touch.pc #skillCards button{max-width:8.6em;padding:.36em;width:max-content}
+ body.touch.pc #hud #task span{font-size:.97em}
+ body.touch.pc #orders{max-width:33%}
+ body.touch.pc #hud #wire{display:none}
+ body.touch.pc #toast{top:23%;font-size:11.7px}
+ body.touch.pc #touchControls{--btn:clamp(43px,12.7vh,55px);--base:max(9px,env(safe-area-inset-bottom))}
+ body.touch.pc #landRadar{width:85px;bottom:calc(var(--bt) + 97px);left:var(--lt)}
+ body.touch.pc #radar{bottom:calc(var(--bt) + 98px)}
+ body.touch.pc #panel[data-page=talent]{height:94%;font-size:11.8px}
+ body.touch.pc .tree{min-width:670px;height:392px;min-height:392px}
+ body.touch.pc #panel[data-page=journal]{height:94%;font-size:12.3px}
+ body.touch.pc .treeTop{padding-block:.34em}
+ body.touch.pc #talentDetail{padding-block:.46em;min-height:61px}
+ body.touch.pc .treeGuide{display:none}
+ body.touch.pc #panel[data-page=wheel] .ret{min-height:34px}
+}
+#drillMark{background:conic-gradient(#53ffde var(--p),#fff var(--p));filter:drop-shadow(0 0 3px #192d3b)}
+#drillTiming{position:absolute;left:var(--rim);top:calc(var(--pad) + 4.38em);height:6px;width:min(25vw,244px);background:#140c0899}
+#drillTiming>*{display:block;width:100%;height:3px;transform-origin:left;background:#62f3d2}
+#drillTiming u{background:#ff7f52}
+#drillCombo.expire{color:#ffba75}
+#drillGain{position:absolute;left:50%;top:calc(var(--pad) + 1.3em);width:max-content;max-width:80%;text-align:center;transform:translateX(-50%);font-size:1.32em;line-height:1.5;padding:.18em 1em;background:linear-gradient(90deg,transparent,#191515d9 24%,#161211d9 80%,transparent);color:#c3fff5}
+body.touch.pc #drillGain{top:calc(var(--tp) + 6em);font-size:1.11em}
+@media(max-height:460px){body.touch.pc #drillGain{top:calc(var(--tp) + .4em);left:55%;max-width:44%}}
+

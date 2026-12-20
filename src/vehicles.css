@@ -1,0 +1,35 @@
+/* Each vehicle gets a dedicated sight line, speed display and approach instruments. */
+.driveStats,#pilotScore{position:absolute;left:var(--rim);top:var(--pad);line-height:1.45;font-weight:460;letter-spacing:.055em;color:#e8f3ff}
+.driveStats small{color:#ffd39c;letter-spacing:.12em;font-size:.94em}
+.driveStats h2,#pilotScore b{display:block;font-size:2.04em;line-height:1.2;letter-spacing:.01em;margin:.24em 0;font-weight:520;color:white}
+.driveStats span{color:#d6e9f4;font-size:.96em}
+.driveStats .track{height:5px;transform:skewX(-15deg)}
+#battery{background:#ffb25f}
+.evaKeys,#driveKeys,#pilotControls,#railAdvice,#evaAction,#arrivalAction,#pilotMessage,#carMessage,#arrivalRadio,#driveNav,#railGuide{position:absolute;left:50%;transform:translateX(-50%);max-width:86%;width:max-content;text-align:center}
+.evaKeys,#driveKeys,#pilotControls{bottom:var(--pad);color:#e9f3ff;font-size:.97em;line-height:1.85}
+#railAdvice,#evaAction,#arrivalAction,#pilotMessage,#carMessage{bottom:calc(var(--pad) + 3.1em);font-size:1.12em}
+#railAdvice.warn{background:#783421d4;border-bottom-color:#ff905e}
+#railAdvice.hot,#evaAction.near{color:#142335;background:#a0f4e7;border-bottom-color:#8be8ed;text-shadow:none}
+#railGuide{bottom:calc(var(--pad) + 8.8em);width:clamp(296px,32%,638px);font-size:1.03em}
+#railGuide>div{display:flex;justify-content:space-between;margin-bottom:.75em}
+#railGuide b{font-weight:560;color:#ffebc1}
+#railGuide i{display:block;position:relative;height:.62em;background:#c3d4e967;border:1px solid #fff6}
+#railGuide i:before{content:'';position:absolute;inset:-.24em 37.5%;background:#62f2e494;border:1px solid #c1f6ff}
+#railGuide i span{position:absolute;left:50%;width:1px;inset-block:-.41em;background:white}
+#railGuide i em{position:absolute;background:#ff945d;border:1px solid #77421a;width:5px;inset-block:-.53em;box-shadow:0 0 .9em #ffa866}
+#pilotAim{width:12px;height:12px;background:none;border:1px solid #fff}
+#pilotAim:before{border:1px dashed #f1f6ffd0;inset:-14px}
+#pilotMessage{color:#a8fbeb}
+#radar{position:absolute;bottom:calc(var(--pad) + 3.6em);left:var(--rim);width:clamp(142px,15vw,310px);aspect-ratio:1.68;background:linear-gradient(#d0e3f22e 1px,transparent 1px) 0 0/100% 25%,linear-gradient(90deg,#b6d5eb2e 1px,transparent 1px) 0 0/16.66% 100%,#061527ab;border:1px solid #9ec4de8a;clip-path:polygon(0 10%,7% 0,100% 0,100% 90%,93% 100%,0 100%);box-shadow:inset 0 0 1.4em #0f2432}
+#radar b,#radar i{position:absolute;transform:translate(-50%,-50%);border-radius:100%;width:8%;aspect-ratio:1;background:#ff935c;box-shadow:0 0 .58em #ff935c}
+#radar i{width:16%;background:none;border:2px solid #71ffec;box-shadow:0 0 .51em #5bffd1}
+#driveNav{top:var(--pad);display:flex;align-items:center;gap:.84em;padding:.26em 1em;background:#041426a6;border-color:#ffb64d}
+#driveNav i{display:block;font-size:1.6em;font-style:normal;color:#ffcd79}
+#arrivalRadio{top:14%;max-width:57%;padding:.74em 2.9em;line-height:1.9;background:linear-gradient(90deg,transparent,#071323c9 12%,#071323c9 88%,transparent);font-size:1.15em;letter-spacing:.035em}
+#arrivalHUD button{position:absolute;top:var(--pad);right:var(--rim);color:white;border:1px solid #ddf4ff5c;padding:.51em .96em;background:#0b1c30ae}
+#arrivalHUD button:hover{background:#24445b}
+#cinema{box-shadow:inset 0 6.4vh #030405,inset 0 -6.4vh #030405}
+#message{position:absolute;bottom:12%;width:100%;font-size:clamp(18px,2vw,48px);letter-spacing:.21em;text-align:center;text-shadow:0 1px 8px #000}
+.photo :is(#trainHUD,#truckHUD,#arrivalHUD,#evaHUD,#orbitHUD,#cinema){background:none;box-shadow:none}
+@media (max-width:1170px){.driveStats,#pilotScore{font-size:13px}.evaKeys,#driveKeys,#pilotControls{font-size:12px}#railAdvice,#evaAction,#arrivalAction,#pilotMessage,#carMessage{font-size:14px}#driveNav{font-size:13px}}
+

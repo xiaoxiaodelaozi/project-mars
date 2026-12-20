@@ -1,0 +1,38 @@
+点此收信，选择下一条航线	Read the letter to choose a route	手紙を開き次の航路を選択
+点互动，开门接乘客	Tap Interact to open the doors	操作でドアを開き乗客を乗せる
+点互动，送乘客登机	Tap Interact to let passengers off	操作で乗客を降ろす
+距离不足，按住制动	Too close. Hold Brake	距離不足。制動を長押し
+按住制动，直到停稳	Hold Brake until stopped	停止するまで制動を長押し
+即将到站，准备制动	Approaching station. Prepare to brake	まもなく到着。制動の準備
+按住加速，驶向发射场	Hold Power to leave the station	加速を長押しして発射場へ
+点导航，面向「	Tap Navigate to face “	誘導で「
+点互动，聆听「	Tap Interact to listen to “	操作で聴く「
+靠近控制台或金色档案，点互动	Approach a console or gold archive and tap Interact	端末か金色の記録に近づき操作をタップ
+左手推摇杆，推到底奔跑。右手滑动空白处转向。点导航对准目标，推摇杆靠近，再点互动。点归位回到发射台。	Move with the left stick. Push to the edge to run. Drag the view with your right thumb. Tap Navigate, move closer and tap Interact. Home returns you to the launch desk.	左のスティックで移動し、端まで倒すと走ります。右側をスワイプして視点を変えます。誘導で目標を向き、近づいて操作をタップ。帰還で発射卓に戻ります。
+跟随发光按钮，取出燃料芯，接通管线。点导航对准火箭，按住校准。点归位再点互动，发射第一班。	Follow the glowing controls. Take a fuel cell and connect the line. Navigate to face the rocket, hold Tune, then tap Home and Interact to launch.	光るボタンに従い、燃料セルを取り配管を接続。誘導でロケットを向いて調整を長押し。帰還して操作をタップすると初便が出発します。
+点瞄准，按住回收。拖动回收键能边转向边吸取。连续命中可升级工具。接到呼叫后，点导航赶到现场。	Tap Aim, then hold Collect. Drag Collect to turn while salvaging. Chain hits to upgrade the tool. When a call arrives, tap Navigate to respond.	照準を押し回収を長押し。回収をドラッグして視点を動かせます。連続回収で装置を強化。要請が届いたら誘導で現場へ。
+点行动，选勘探。点导航找矿，开近后点调查。长按亮点，或点瞄准再按住开采。采完六处，点熔制改装火箭。	Open mission and choose Rover. Navigate to a vein, approach and tap Scan. Hold a bright spot or tap Aim and hold Mine. Tap Forge after six crystals to refit the rocket.	作戦から探査へ。誘導で鉱脈を選び、近づいて調査。光点の長押し、または照準から採掘を長押し。6か所掘ったら鋳造でロケットを改造します。
+点行动，选驾驶。按住点火，进入青色区松开。用摇杆把橙点移到圈里，点交接。两星计一次出勤。也能在甲板归位后点互动快速发射。	Choose Drive. Hold Ignite, then release in the teal zone. Steer the orange dot into the ring and tap Transfer. Two stars count as a field action. For a quick launch, tap Home and Interact on deck.	運転を選び点火を長押しし、水色で離します。スティックで橙の点を輪の中に入れ引継をタップ。星2つで出動1回。甲板で帰還と操作を押せば即時発射できます。
+点行动，选救援。点导航，沿线开车。停稳后点互动接人。可点改道去变电站，按住蓄能再松开，护送车队到发射场。	Choose Rescues, tap Navigate and follow the route. Stop and tap Interact to pick people up. Reroute to the substation, hold then release charge, and escort the convoy home.	救援で誘導に沿って運転。停車後に操作で住民を乗せます。変電所に迂回し、蓄電を長押しして離すと、車列を発射場まで護衛できます。
+点行动打开所有任务和终端。行动簿记录工程和乘客心愿，来信决定下一段航线，天赋可分配或重置。	Open mission for all vehicles and terminals. Journal tracks projects and wishes. Letters shape the next route. You can assign and reset talents.	作戦から全任務と端末を開けます。行動記録で工事と願いを確認。手紙で次の航路を選び、才能を割り当てたり振り直したりできます。
+在工业终端升级生产线，调节工程队自动建设。收集甲板四角的金色档案可增加产量。	Use the industry terminal to upgrade production and manage automatic construction. Recover the four gold archives on deck to increase output.	産業端末で生産ラインを強化し、自動建設を設定。甲板四隅の金色の記録を集めると生産量が増えます。
+首航后点基地。点左上角目标，再点标记建造。拖动铺路，双指缩放。让设施紧邻连通的道路，点步行进入街道。	Tap Base after the first launch. Select the goal in the upper left and tap its marker to build. Drag to pave, pinch to zoom. Place facilities along connected roads. Tap Walk to visit.	初便の後に基地へ。左上の目標を選び、印をタップして建設。ドラッグで道路を敷き、ピンチで拡大縮小。接続済み道路沿いに施設を建て、歩行で街へ。
+亲自锁定回收或开采矿脉，每区还需两次现场出勤。完成一轮回收获得电芯，可在专列、勘探车、救援和出舱时使用。	Collect debris yourself or drill a vein. Each region also needs two field actions. A full salvage round grants a cell for rail, rover, rescues or EVA.	自分で残骸を回収するか鉱脈を採掘。各地域で出動も2回必要です。回収を一巡するごとに列車・探査車・救援・船外で使える電池を入手。
+点行动，选着陆。摇杆横移，轻按制动减速。触地时距中心不超过 9 米，下降不超过 2.8、漂移不超过 2.6 米每秒。点辅助可托管，手动着陆计出勤。	Choose Land. Steer with the stick and tap Brake. Touch down within 9 m at no more than 2.8 m/s downward and 2.6 m/s sideways. Assist takes over. Manual landings earn field credit.	着陸を選びスティックで移動、制動で減速。中心から9 m以内、降下2.8 m/s以下、横移動2.6 m/s以下で接地。補助で自動操縦、手動着陸なら出動に加算。
+点导航切换勘探目标，靠近后点调查。沿路收集至少四件样本，穿过蓝色门架交付。点增压加速，归位重置路线。	Tap Navigate to cycle targets. Approach and Scan. Collect at least four samples and pass the blue gate. Boost speeds up and Home resets the route.	誘導で目標を切り替え、接近して調査。試料を4個以上集め、青いゲートを通過。加速で速度を上げ、帰還で経路をリセット。
+点行动，选专列。点互动开门，乘客上车后按住加速。停车预测进入青色区时按住制动，停稳再点互动。越准，双倍生产越久。	Choose Rail. Tap Interact to open doors and hold Power once everyone is aboard. Brake when the marker enters the teal band. Stop and tap Interact. Accuracy extends double production.	列車を選択。操作でドアを開き、乗車後に加速を長押し。停止予測が水色の範囲に入ったら制動を長押しし、停止後に操作。正確なほど生産倍増が長続きします。
+点行动，选出舱。点导航，用摇杆推进，右侧按键升降和制动。靠近太空舱点互动，再导航到蓝色救援站交接。	Choose EVA. Tap Navigate, use the stick for thrust and the right controls to rise, descend or brake. Approach the pod and tap Interact, then navigate to the blue station to hand it over.	船外を選択。誘導で方向を合わせ、スティックで推進。右のボタンで昇降と制動。ポッドに接近して操作し、青い救助ステーションに運びます。
+第 2、4、6 章开放新设施。出舱后点工程，拖回卫星。点箭头或辅助对齐，依次锁紧三层接口，再运回货舱。	Facilities unlock in chapters 2, 4 and 6. Tap Build during EVA and tow the satellite. Align with the arrows or Assist. Lock the three contacts and deliver the cargo pod.	第2・4・6章で施設が解禁。船外で建設を選択し衛星を牽引。矢印か補助で合わせて接点を3つ固定し、貨物ポッドを運搬。
+研发白鲸号后点行动，选领航。用摇杆飞过圆环，每个环让一班运力翻倍。连续回收八次也能获得一次双倍班次。	After researching Beluga, choose Pilot. Fly through a ring with the stick to double capacity for one flight. An eight-hit salvage combo does the same.	白鯨号を研究後、先導を選択。スティックで輪を通過すると1便の輸送力が倍増。回収8連続でも同じ効果です。
+点指引查看下一步。暂停后可以拍照或切换详细仪表。在系统设置中切换触屏和键鼠，或导出存档到另一台设备。	Open the guide for your next move. Pause for photo mode and detailed instruments. In settings you can switch inputs or export your save to another device.	ガイドで次の手順を確認。一時停止から撮影と詳細計器を選べます。設定で操作方法を切り替え、他の端末にセーブを移せます。
+隐藏界面拍照，轻触恢复	Photo mode · tap to return	撮影モード　タップで戻る
+隐藏界面拍照，按 F8 恢复	Photo mode · F8 to return	撮影モード　F8で戻る
+返回简洁仪表	Show compact instruments	簡易計器に戻す
+显示详细仪表	Show detailed instruments	詳細計器を表示
+操作方式	Controls	操作方法
+自动	Auto	自動
+触屏	Touch	タッチ
+键鼠	Mouse + keys	キー・マウス
+详细仪表	Detailed instruments	詳細計器
+自动调节分辨率	Dynamic resolution	動的解像度
+先制动，停稳后再开门	Brake to a stop before opening the doors	制動で完全に停止してからドアを開く

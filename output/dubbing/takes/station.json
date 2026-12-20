@@ -1,0 +1,22 @@
+{
+  "params": {
+    "seed": 710,
+    "voice": {
+      "text": "收到，卫星已回收。接口锁紧。货舱对接完成。",
+      "speaker": "Dylan",
+      "instruct": "用标准普通话汇报，专业的年轻男性宇航员，语速适中，简洁干脆，不慌不忙，每说完一句停顿片刻。",
+      "language": "Chinese",
+      "non_streaming_mode": true,
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.96,
+      "top_k": 45,
+      "subtalker_temperature": 0.88,
+      "repetition_penalty": 1.052,
+      "max_new_tokens": 140
+    }
+  },
+  "seconds": 4.4545,
+  "device": "cpu",
+  "dtype": "torch.float32"
+}

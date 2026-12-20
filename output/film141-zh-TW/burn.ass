@@ -1,0 +1,50 @@
+﻿[Script Info]
+Title: Project Mars • Port 07
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Radio,Microsoft JhengHei,66,&H00FAFBFF,&H0069DDFD,&H28120906,&H800C0906,-1,0,0,0,100,100,1.3,0,1,2.75,1.7,5,30,30,0,1
+Style: Credit,Microsoft JhengHei,39,&H00D5D1C8,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,0,0,5,25,25,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.32,0:00:03.74,Radio,,0,0,0,,{\pos(960,919)\fad(65,65)\blur0.22}七號臺，聽得到我嗎？
+Dialogue: 0,0:00:03.81,0:00:07.85,Radio,,0,0,0,,{\pos(960,779)\fad(65,65)\blur0.22}地球上還有 {\1c&H77C2FF&}82 億人{\1c&HFAFBFF&}等著撤離。
+Dialogue: 0,0:00:07.92,0:00:11.36,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}但第一班只有{\1c&H77C2FF&}一個座位{\1c&HFAFBFF&}。
+Dialogue: 0,0:00:11.43,0:00:12.59,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}我先去。
+Dialogue: 0,0:00:12.62,0:00:14.20,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}我是工程師
+Dialogue: 0,0:00:14.23,0:00:16.23,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}我去啟動製氧機
+Dialogue: 0,0:00:16.26,0:00:17.39,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}等你們。
+Dialogue: 0,0:00:17.47,0:00:19.75,Radio,,0,0,0,,{\pos(960,919)\fad(65,65)\blur0.22}准許升空。一路平安。
+Dialogue: 0,0:00:23.70,0:00:26.31,Radio,,0,0,0,,{\pos(960,757)\fad(65,65)\blur0.22}下一班能多載幾個人嗎？
+Dialogue: 0,0:00:26.63,0:00:28.32,Radio,,0,0,0,,{\pos(960,757)\fad(65,65)\blur0.22}開車去找礦
+Dialogue: 0,0:00:28.35,0:00:30.12,Radio,,0,0,0,,{\pos(960,757)\fad(65,65)\blur0.22}得換個新噴嘴。
+Dialogue: 0,0:00:30.79,0:00:32.62,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}瞄準那道光。
+Dialogue: 0,0:00:32.65,0:00:33.72,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}開鑽！
+Dialogue: 0,0:00:35.64,0:00:37.19,Radio,,0,0,0,,{\pos(960,752)\fad(65,65)\blur0.22}新噴嘴裝好了
+Dialogue: 0,0:00:37.22,0:00:39.53,Radio,,0,0,0,,{\pos(960,752)\fad(65,65)\blur0.22}這班能載 {\1c&H77C2FF&}15 個人{\1c&HFAFBFF&}！
+Dialogue: 0,0:00:40.13,0:00:42.47,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}七號臺！這裡停電了！
+Dialogue: 0,0:00:42.71,0:00:44.18,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}車隊先別動。
+Dialogue: 0,0:00:44.21,0:00:46.02,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}我去變電所恢復供電。
+Dialogue: 0,0:00:47.83,0:00:50.03,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}等等！後面還有一輛車！
+Dialogue: 0,0:00:50.41,0:00:52.37,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}看到了，跟緊我！
+Dialogue: 0,0:00:52.98,0:00:54.22,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}點火！
+Dialogue: 0,0:00:54.25,0:00:56.47,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}修正航向，穩住！
+Dialogue: 0,0:00:58.05,0:01:00.17,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}軌道站，交給你了。
+Dialogue: 0,0:01:00.44,0:01:03.12,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}收到，衛星已回收。
+Dialogue: 0,0:01:03.15,0:01:05.35,Radio,,0,0,0,,{\pos(960,755)\fad(65,65)\blur0.22}接頭已鎖緊。
+Dialogue: 0,0:01:05.38,0:01:07.33,Radio,,0,0,0,,{\pos(960,755)\fad(65,65)\blur0.22}貨艙對接完成。
+Dialogue: 0,0:01:07.40,0:01:10.01,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}下一班能提早出發了。
+Dialogue: 0,0:01:10.09,0:01:13.34,Radio,,0,0,0,,{\pos(960,774)\fad(65,65)\blur0.22}七號臺，看得到那盞燈嗎？
+Dialogue: 0,0:01:13.62,0:01:17.21,Radio,,0,0,0,,{\pos(960,718)\fad(65,65)\blur0.22}那時候，這裡只有一條路。
+Dialogue: 0,0:01:17.24,0:01:21.50,Radio,,0,0,0,,{\pos(960,914)\fad(65,65)\blur0.22}現在，路兩旁都住滿人了。
+Dialogue: 0,0:01:22.09,0:01:25.66,Radio,,0,0,0,,{\pos(960,750)\fad(65,65)\blur0.22}地球上，還剩{\1c&H77C2FF&}一個人{\1c&HFAFBFF&}。
+Dialogue: 0,0:01:25.92,0:01:27.97,Radio,,0,0,0,,{\pos(960,836)\fad(65,65)\blur0.22}指揮官……
+Dialogue: 0,0:01:28.00,0:01:30.08,Radio,,0,0,0,,{\pos(960,836)\fad(65,65)\blur0.22}該你回家了。
+Dialogue: 0,0:01:30.25,0:01:33.89,Credit,,0,0,0,,{\pos(960,939)\fad(340,450)}實機畫面　·　AI 合成中文配音
